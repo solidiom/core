@@ -73,22 +73,22 @@ A row becomes `[x]` only when its acceptance boundary is re-checked by the named
 - Initial `v1.0.0-beta.x` on Solid 2 beta. Continuous candidates on `next`; only a gate-approved candidate promotes to `beta`.
 - Phase 3A compile-time work does not block beta but must finish before first RC.
 - Phase 3B generative authoring is an independent unversioned milestone; does not gate v1/v2.
-- Phase 4 starts after Solid 2 GA → stable v1. Phase 5 is strict defaults and sunsets → v2.
+- Solid 2 GA shipped upstream (`solid-js` 2.0.4); the Task 69/79 transition landed 2026-12-02, so Phase 4 is now unblocked and underway (Task 70 gate, Task 73 release remain). Phase 5 is strict defaults and sunsets → v2.
 - Runtime: Nx + pnpm + Changesets, dual `dist/`/`source/` emission, Vitest browser mode.
 - Distribution: npm tarballs + signed immutable Cloudflare R2 catalogs + signed mutable channel pointers.
 
 ### 5.2 Phase and version map
 
-| Phase                            | Version         | Exit                                              |
-| -------------------------------- | --------------- | ------------------------------------------------- |
-| 0 — architectural proof          | v0.6.x          | Complete                                          |
-| 1 — primitive/package alpha      | v0.7.x–v0.8.x   | Complete                                          |
-| 2 — distribution/enterprise beta | v0.9.x–v0.10.x  | Complete                                          |
-| 3 — beta stabilization/release   | `v1.0.0-beta.x` | Complete — gate 21/21, release workflow live      |
-| 3A — compile-time incubation     | later beta.x    | Complete — 21 tests, all transforms verified      |
-| 3B — generative authoring        | unversioned     | Complete — scaffold, sync, drift gate operational |
-| 4 — Solid 2 GA / stable v1       | `v1.0.x`        | Task 70 gate; Task 73 release                     |
-| 5 — strict enforcement / v2      | `v2.0.x`        | Task 78                                           |
+| Phase                            | Version         | Exit                                                          |
+| -------------------------------- | --------------- | ------------------------------------------------------------- |
+| 0 — architectural proof          | v0.6.x          | Complete                                                      |
+| 1 — primitive/package alpha      | v0.7.x–v0.8.x   | Complete                                                      |
+| 2 — distribution/enterprise beta | v0.9.x–v0.10.x  | Complete                                                      |
+| 3 — beta stabilization/release   | `v1.0.0-beta.x` | Complete — gate 21/21, release workflow live                  |
+| 3A — compile-time incubation     | later beta.x    | Complete — 21 tests, all transforms verified                  |
+| 3B — generative authoring        | unversioned     | Complete — scaffold, sync, drift gate operational             |
+| 4 — Solid 2 GA / stable v1       | `v1.0.x`        | In progress — runtime on 2.0.4; Task 70 gate, Task 73 release |
+| 5 — strict enforcement / v2      | `v2.0.x`        | Task 78                                                       |
 
 ### 5.3 Initial-beta blockers
 

@@ -1,8 +1,8 @@
 import { defineConfig } from "vitest/config"
-import solid from "vite-plugin-solid"
+import solid from "@solidjs/vite-plugin"
 
 export default defineConfig({
-  plugins: [solid({ extensions: [".tsx"], refresh: false })],
+  plugins: [solid({ refresh: false })],
   resolve: {
     conditions: ["node"],
   },

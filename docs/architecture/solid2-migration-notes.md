@@ -156,9 +156,9 @@ Current pinned versions (pnpm catalog):
 
 | Package                 | Version                                      |
 | ----------------------- | -------------------------------------------- |
-| `solid-js`              | `2.0.0-rc.21`                                |
-| `@solidjs/signals`      | `2.0.0-rc.21` (transitive via solid-js)      |
-| `@solidjs/web`          | `2.0.0-rc.21`                                |
+| `solid-js`              | `2.0.4`                                      |
+| `@solidjs/signals`      | `2.0.4` (transitive via solid-js)            |
+| `@solidjs/web`          | `2.0.4`                                      |
 | `@solidjs/vite-plugin`  | `3.0.1` (Solid 2's stable plugin)            |
 | `@solidjs/compiler`     | `2.0.3` (watch-list metadata, not installed) |
 | `@solidjs/babel-plugin` | `2.0.3` (watch-list metadata, not installed) |
@@ -167,7 +167,7 @@ The 3-version rolling window (`tools/solid-matrix.json`) tests against `{low, mi
 
 **Prehistory (prerelease line):** `@solidjs/web` gained the `./performance-tracks` subpath export in rc.9, and `@solidjs/testing-library@1.0.0-beta.3` binds a dev-mode `setConsoleFooter` export that only exists from rc.9 — runtimes below rc.9 crash those suites with `setConsoleFooter is not a function` / an unresolved-export error. That is why the prerelease window's floor never went below rc.18 (`>=2.0.0-rc.18 <3.0.0`; rc.16 was the lowest tier ever verified green: build + node + browser). Every stable `2.0.x` is above that threshold, so the constraint is historical on the stable line — the window floor is now the lowest published stable still worth supporting (`tools/solid-matrix.json`'s `peerRange`), not a runtime defect boundary.
 
-**Note:** The `@solidjs/signals` package version tracks the `solid-js` version on the RC line: `solid-js@2.0.0-rc.21` bundles `@solidjs/signals@2.0.0-rc.21`. This differed during the beta line (`solid-js@2.0.0-beta.21` bundled `@solidjs/signals@2.0.0-beta.20`). The earlier `@solidjs/signals@0.11.x` was a pre-beta release with different API surfaces (e.g., `pureWrite` instead of `ownedWrite`).
+**Note:** On the stable line `@solidjs/signals` is a *transitive* dependency — `solid-js` depends on `@solidjs/signals@^2.0.4`, so it resolves to a stable `2.0.x` through `solid-js`'s own dependency. Never pin or override `@solidjs/signals` directly; the transitive row in the table above is a *reported* version, not a pin. (On the earlier RC line the version tracked the RC exactly — `solid-js@2.0.0-rc.21` bundled `@solidjs/signals@2.0.0-rc.21` — and the beta line diverged further, with `solid-js@2.0.0-beta.21` bundling `@solidjs/signals@2.0.0-beta.20`.) The earlier `@solidjs/signals@0.11.x` was a pre-beta release with different API surfaces (e.g., `pureWrite` instead of `ownedWrite`).
 
 ## `JSX` type — import from `@solidjs/web`, not `solid-js`
 

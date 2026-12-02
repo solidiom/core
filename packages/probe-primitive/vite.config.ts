@@ -1,5 +1,5 @@
 import { defineConfig } from "vite"
-import solidPlugin from "vite-plugin-solid"
+import solidPlugin from "@solidjs/vite-plugin"
 import { resolve } from "node:path"
 import { copySourcePlugin } from "../../tools/build/vite.lib.config.ts"
 

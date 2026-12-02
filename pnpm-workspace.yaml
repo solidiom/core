@@ -9,13 +9,20 @@ packages:
 catalog:
   # Solid 2 stable line, tracked exactly: the workspace overrides below and these
   # entries move together on every Solid runtime release.
-  solid-js: "2.0.0-rc.21"
-  "@solidjs/web": "2.0.0-rc.21"
+  solid-js: "2.0.4"
+  "@solidjs/web": "2.0.4"
   "@solidjs/vite-plugin": "3.0.1"
 
 overrides:
-  solid-js: "2.0.0-rc.21"
-  "@solidjs/web": "2.0.0-rc.21"
+  solid-js: "2.0.4"
+  "@solidjs/web": "2.0.4"
+  # Router: overrides-only, deliberately NOT a catalog: key. Templates are the
+  # CLI's install payloads, materialized outside this workspace; materialize.ts
+  # resolves overrides[k] ?? catalog[k] and propagates overrides only, and the
+  # templates keep the literal (structural-gate §14 asserts both). A catalog:
+  # entry would be worse than useless here: §12/CATALOGED_DEPS police catalog
+  # members and would forbid the template literals this scheme requires.
+  "@solidjs/router": "2.0.1"
   "@solidjs/vite-plugin": "3.0.1"
   # Security overrides for transitive dependencies. Each target is bounded to
   # the major its dependents declare, so a floor never becomes an accidental

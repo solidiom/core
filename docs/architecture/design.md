@@ -2708,22 +2708,18 @@ Every legacy facade declares:
 
 Legacy facades use deprecation warnings in development and are excluded from umbrella packages by default.
 
-## 19.3 Solid 2 beta policy
+## 19.3 Solid 2 version policy
 
-Until Solid 2 is stable:
+Solid 2 is stable. Solidiom tracks a rolling 3-version **stable** support window (`tools/solid-matrix.json`: `low`/`mid`/`high`), tested against Node 20/22/24 + Chromium in the nightly matrix:
 
-- Solidiom publishes through a `next` channel.
-- Each package and source item records exact tested runtime and compiler versions.
-- CI runs the supported beta matrix.
+- The runtime pair (`solid-js`, `@solidjs/web`) is pinned **exactly** in the pnpm catalog, workspace overrides, and root devDependencies (all three equal — enforced by `structural-gate.ts` §13/§14). A published `catalog:` peer substitutes that literal pin into the shipped manifest, so the catalog must never hold a range.
+- The compiler is **not** installed on the stable line and is **never** overridden; `@solidjs/vite-plugin` pulls its own compiler transitively. `@solidjs/compiler` / `@solidjs/babel-plugin` appear only as watch-list metadata.
+- CI runs the supported stable matrix; each item records exact tested runtime versions.
 - The CLI checks compatibility before package or source installation.
 - Solid 1 compatibility code is not added to primitives.
-- Breaking Solid beta changes may produce new channels or item versions.
+- `scripts/update-solid-window.mts` rolls the window forward when a new Solid patch/minor ships, keeping the three pin sites and the matrix in lockstep.
 
-After Solid 2 stabilizes:
-
-- Stable Solidiom requires Solid 2.
-- Beta-specific compatibility code is removed.
-- Migration tooling may assist older applications, but the primitive runtime remains Solid 2-only.
+The prerelease-era policy (publishing through a `next` channel against `2.0.0-beta.N` / `rc.N`, a `>=floor <3.0.0` catalog floor, and a beta compatibility matrix) is retired. Migration tooling may assist older applications, but the primitive runtime remains Solid 2-only.
 
 ---
 

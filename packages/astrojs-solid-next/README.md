@@ -6,7 +6,7 @@ Astro integration that renders Solid 2 components as islands using the Solidiom/
 
 This integration registers a Solid 2 renderer with Astro so that `.tsx` Solid
 components can be used as Astro islands (`client:load`, `client:idle`,
-`client:only`, etc.). It wires up `vite-plugin-solid` for SSR and aliases
+`client:only`, etc.). It wires up `@solidjs/vite-plugin` for SSR and aliases
 installed `@solidiom/*` primitive packages to their real Solid JSX source so
 they render correctly across every Vite environment and package manager.
 
@@ -20,12 +20,14 @@ pnpm add @solidiom/astrojs-solid-next
 
 Provide these in your project (they are declared as peer dependencies):
 
-| Package        | Supported range                  |
-| -------------- | -------------------------------- |
-| `astro`        | `^5.0.0 \|\| ^6.0.0 \|\| ^7.0.0` |
-| `solid-js`     | `>=2.0.0-beta.32 <3.0.0`         |
-| `@solidjs/web` | `>=2.0.0-beta.32 <3.0.0`         |
-| `vite`         | `^6.0.0 \|\| ^7.0.0 \|\| ^8.0.0` |
+| Package        | Supported range      |
+| -------------- | -------------------- |
+| `astro`        | `^7.0.0`             |
+| `solid-js`     | `2.0.4`              |
+| `@solidjs/web` | `2.0.4`              |
+| `vite`         | `^8.0.0 \|\| ^9.0.0` |
+
+`@solidjs/vite-plugin@3` peers `vite ^8 || ^9`, and Astro 5/6 pin Vite 6/7, so they cannot satisfy the toolchain — only Astro 7 (which depends on Vite 8) resolves. The `solid-js` / `@solidjs/web` rows are the exact tested pin, not a range: they ship as the concrete version the workspace catalog pins.
 
 Requires Node `>=24`.
 
@@ -45,7 +47,7 @@ export default defineConfig({
 ### Options
 
 The default export accepts an optional `Options` object. Both fields are
-forwarded to `vite-plugin-solid` to scope which modules it transforms:
+forwarded to `@solidjs/vite-plugin` to scope which modules it transforms:
 
 ```ts
 interface Options {
