@@ -2,7 +2,7 @@ import type { AstroIntegration, AstroRenderer } from "astro"
 import { readdirSync, readFileSync, existsSync } from "node:fs"
 import { fileURLToPath } from "node:url"
 import { basename, dirname, resolve } from "node:path"
-import solid from "vite-plugin-solid"
+import solid from "@solidjs/vite-plugin"
 import { getContainerRenderer as getContainerRendererImpl } from "./container-renderer.js"
 
 export function getContainerRenderer(): AstroRenderer {
@@ -11,7 +11,7 @@ export function getContainerRenderer(): AstroRenderer {
 
 /**
  * Options accepted by the integration. `include` / `exclude` are forwarded to
- * `vite-plugin-solid` to scope which modules it transforms. Typed structurally
+ * `@solidjs/vite-plugin` to scope which modules it transforms. Typed structurally
  * (rather than `Pick<ViteSolidPluginOptions, …>`) so this package's public
  * `.d.ts` does not re-export `vite` types — which keeps declaration emit clean
  * in monorepos that hoist more than one `vite` copy.
@@ -58,7 +58,7 @@ export default function (options: Options = {}): AstroIntegration {
  * declaration graph.
  *
  * Under TypeScript 6.0.3, emitting `.d.ts` while the complete `Plugin` type
- * from `vite-plugin-solid` is reachable triggers a compiler internal error
+ * from `@solidjs/vite-plugin` is reachable triggers a compiler internal error
  * ("Debug Failure: parameter should have errors when reporting errors").
  * Typing the plugins by this structural shape severs that link. Runtime
  * behavior is unchanged — Vite consumes the real plugin objects.

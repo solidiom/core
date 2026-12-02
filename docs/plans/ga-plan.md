@@ -12,8 +12,9 @@ date: 2026-08-08
 
 # Solidiom — GA & Post-GA Plan
 
-> Tasks remaining after Phase 3 (beta) completion. Phase 4 and 5 are blocked on
-> Solid 2 reaching a stable GA release upstream. M6 tasks are implementable now.
+> Tasks remaining after Phase 3 (beta) completion. Solid 2 GA shipped upstream
+> (`solid-js` 2.0.4); the Task 69/79 transition landed 2026-12-02. Remaining
+> Phase 4/5 tasks are process (audits, soak, policy), not upstream-blocked.
 >
 > Canonical status lives in [`consolidated-plan.md`](./consolidated-plan.md).
 
@@ -25,17 +26,17 @@ date: 2026-08-08
 
 **Version target:** `v1.0.x`
 
-| Status | ID      | Description                                      | Notes                                                                                                                                                                           |
-| ------ | ------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [~]    | Task 69 | Solid 2 GA transition                            | Tooling ready: `scripts/solid2-stable-transition.mts` rewrites matrix/catalog/overrides/devDeps with npm-verified versions; blocked on Solid 2 GA upstream                      |
-| [ ]    | Task 70 | Stable v1 acceptance gate                        | Extend release-gate.ts with v1-specific checks (no prerelease deps, full docs, AT audit)                                                                                        |
-| [ ]    | Task 71 | External accessibility audit and full AT records | Commission third-party WCAG 2.2 AA audit; record AT results for all 52 primitives                                                                                               |
-| [ ]    | Task 72 | Release candidate hardening                      | Publish RC candidates, soak period, collect ecosystem feedback                                                                                                                  |
-| [ ]    | Task 73 | v1 stable release                                | Final publish to npm `latest` tag, update site, announce                                                                                                                        |
-| [ ]    | Task 74 | Compile-time optimizations GA                    | Graduate vite-plugin-solidiom transforms from opt-in to recommended defaults                                                                                                    |
-| [ ]    | Task 75 | Legacy sunset schedule                           | Document deprecated APIs, set removal timeline for v2                                                                                                                           |
-| [ ]    | Task 76 | v1.x maintenance policy                          | Define backport rules, security patch SLA, EOL timeline                                                                                                                         |
-| [ ]    | Task 79 | Solid Router 2.x template migration              | 30 templates migrated to `@solidjs/router@2.0.0-next.43` (createRouter config API, plain `<a>` links, `jsxImportSource` fix); re-verify and move to the stable router tag at GA |
+| Status | ID      | Description                                      | Notes                                                                                                                                                                                                                                                                                                           |
+| ------ | ------- | ------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [x]    | Task 69 | Solid 2 GA transition                            | Done 2026-12-02: `scripts/solid2-stable-transition.mts 2.0.4` moved catalog/overrides/devDeps to `solid-js`/`@solidjs/web` 2.0.4, retired `babel-preset-solid`, moved the plugin to `@solidjs/vite-plugin@3.0.1`. Window `2.0.0/2.0.2/2.0.4`, `peerRange ^2.0.0`                                                |
+| [ ]    | Task 70 | Stable v1 acceptance gate                        | Extend release-gate.ts with v1-specific checks (no prerelease deps, full docs, AT audit)                                                                                                                                                                                                                        |
+| [ ]    | Task 71 | External accessibility audit and full AT records | Commission third-party WCAG 2.2 AA audit; record AT results for all 52 primitives                                                                                                                                                                                                                               |
+| [ ]    | Task 72 | Release candidate hardening                      | Publish RC candidates, soak period, collect ecosystem feedback                                                                                                                                                                                                                                                  |
+| [ ]    | Task 73 | v1 stable release                                | Final publish to npm `latest` tag, update site, announce                                                                                                                                                                                                                                                        |
+| [ ]    | Task 74 | Compile-time optimizations GA                    | Graduate vite-plugin-solidiom transforms from opt-in to recommended defaults                                                                                                                                                                                                                                    |
+| [ ]    | Task 75 | Legacy sunset schedule                           | Document deprecated APIs, set removal timeline for v2                                                                                                                                                                                                                                                           |
+| [ ]    | Task 76 | v1.x maintenance policy                          | Define backport rules, security patch SLA, EOL timeline                                                                                                                                                                                                                                                         |
+| [x]    | Task 79 | Solid Router 2.x template migration              | Done 2026-12-02: all 30 router templates moved `2.0.0-next.43` → `2.0.1` (stable). Literal kept (not `catalog:`) — templates are CLI install payloads. Workspace carries an `overrides:`-only `"@solidjs/router": "2.0.1"`; structural-gate §14 asserts the 30 literals, the count, and the overrides-only rule |
 
 ### Phase 4 Critical Path
 
@@ -53,7 +54,7 @@ Task 74 (compile-time GA) ──────────────────
 
 ### Phase 4 Acceptance Criteria
 
-- All packages on stable solid-js (no beta/next prerelease)
+- All packages on stable solid-js (no beta/next prerelease) — **runtime achieved 2026-12-02** (`solid-js`/`@solidjs/web` 2.0.4). Two documented dev-only/tooling exceptions remain on prerelease because **no stable upstream exists** for either: `@solidjs/testing-library@^1.0.0-rc.2` (dev-only test dependency) and `@tanstack/*` adapters (no stable 2.x line published; ceiling probe green). Neither ships in a consumer's runtime graph.
 - External accessibility audit completed with zero critical/serious findings
 - RC published and soaked for ≥2 weeks with zero regressions
 - Compile-time transforms graduate to default-on with opt-out

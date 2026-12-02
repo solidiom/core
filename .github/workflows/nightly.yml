@@ -35,7 +35,7 @@ env:
 
 jobs:
   # ─── Solid Compatibility Matrix ────────────────────────────────────────────────
-  # Tests against multiple SolidJS beta versions (low/mid/high) to detect
+  # Tests against multiple SolidJS stable versions (low/mid/high) to detect
   # compatibility regressions before they reach users.
 
   solid-compat:

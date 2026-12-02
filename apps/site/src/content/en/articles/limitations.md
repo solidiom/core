@@ -1,7 +1,7 @@
 ---
 contentSchemaVersion: 1
 title: "Known Limitations"
-description: "Current limitations of Solidiom GA including Solid 2 beta dependency, API stability, browser support, accessibility coverage, and deferred features."
+description: "Current limitations of Solidiom GA including Solid 2 version support, API stability, browser support, accessibility coverage, and deferred features."
 keywords: [limitations, known-issues, browser-support, accessibility, solid-2, api-stability]
 locale: en
 maturity: draft
@@ -18,13 +18,13 @@ tags: [limitations, solid-2, operations]
 
 This page documents current limitations of Solidiom GA. Each limitation includes its severity, target resolution phase, and any available mitigations.
 
-## Solid 2 Beta Dependency
+## Solid 2 Version Support
 
-**Severity:** High — **Target:** Phase 4 (v1.0 stable)
+**Severity:** Low — **Target:** Phase 4 (v1.0 stable)
 
-Solidiom is built on Solid 2.0.0-beta.26, which is not yet GA. API changes in Solid 2 may cascade to Solidiom primitives. This is the primary dependency risk for production deployments.
+Solidiom is built on the Solid 2 stable line (`solid-js` / `@solidjs/web` 2.0.4). Solid 2 reached GA, so the pre-GA cascade risk described here no longer applies — Solid's minor/patch releases are backward compatible, and the Solidiom support window tracks a rolling 3-version stable range tested in nightly CI.
 
-**Mitigation:** Pin Solid 2 to the exact beta version in your project. Monitor the Solid 2 release channel for stable release announcements.
+**Mitigation:** For a pinned deployment, depend on the exact `2.0.x` you validated. The support window (`peerRange` in `tools/solid-matrix.json`) states which stable versions are tested; staying inside it keeps you covered by CI.
 
 ## API Stability
 

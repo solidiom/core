@@ -93,7 +93,7 @@ function generatePackageJson(opts: ScaffoldOptions): string {
           typecheck: "tsc --noEmit",
         },
         peerDependencies: {
-          "@solidjs/web": ">=2.0.0-beta",
+          "@solidjs/web": "catalog:",
           "solid-js": "catalog:",
         },
         dependencies: {

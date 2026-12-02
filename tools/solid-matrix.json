@@ -8,5 +8,5 @@
   "compiler": "2.0.3",
   "compilerPackage": "@solidjs/babel-plugin",
   "peerRange": "^2.0.0",
-  "lastUpdated": "2026-12-01"
+  "lastUpdated": "2026-12-02"
 }

@@ -35,7 +35,7 @@ The primitive owns **semantics and accessibility**. Recipes own **appearance**. 
 
 ## Solid 2 Philosophy — Do's and Don'ts
 
-Solidiom targets Solid 2 beta exclusively. These rules are **enforced by the primitive completion gate** (`pnpm primitive:gate`). Violations fail CI.
+Solidiom targets the Solid 2 stable line. These rules are **enforced by the primitive completion gate** (`pnpm primitive:gate`). Violations fail CI.
 
 ### Do
 
@@ -98,7 +98,7 @@ Create `packages/<name>/` with four files:
     "typecheck": "tsc --noEmit"
   },
   "peerDependencies": {
-    "@solidjs/web": ">=2.0.0-beta",
+    "@solidjs/web": "catalog:",
     "solid-js": "catalog:"
   },
   "dependencies": {

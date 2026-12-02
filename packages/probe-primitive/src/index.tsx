@@ -1,6 +1,6 @@
 /**
  * Probe primitive — validates that JSX packages build correctly
- * with vite-plugin-solid and can import from @solidiom/runtime.
+ * with @solidjs/vite-plugin and can import from @solidiom/runtime.
  */
 import type { Component } from "solid-js"
 
