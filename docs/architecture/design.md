@@ -3089,9 +3089,9 @@ Companion file: `docs/plans/consolidated-plan.md` breaks these decisions into se
 
 ## 27.2 Build tooling
 
-**Decision:** `tsup` for pure-TS packages (runtime kernel, adapters that return data only, CLI, migrations, ESLint plugin). Vite library mode + `vite-plugin-solid` for JSX packages (primitives, component-shaped recipes, umbrella). Both presets dual-emit: `dist/` compiled ESM + `source/` canonical TSX. Package `exports` include the `"solid"` condition alongside `"import"` and `"types"`.
+**Decision:** `tsup` for pure-TS packages (runtime kernel, adapters that return data only, CLI, migrations, ESLint plugin). Vite library mode + `@solidjs/vite-plugin` for JSX packages (primitives, component-shaped recipes, umbrella). Both presets dual-emit: `dist/` compiled ESM + `source/` canonical TSX. Package `exports` include the `"solid"` condition alongside `"import"` and `"types"`.
 
-**Rationale:** Solid libraries require the `"solid"` export condition to hand uncompiled JSX to a downstream compiler when available; `vite-plugin-solid` handles this correctly out of the box. Dual emission is the mechanical enforcement of §13.5 (package/source parity) — one canonical source, two outputs, one build. §13.7 manifests reference the `source/` output for `solidiom add --mode source`. tsup's simplicity is preferred where no JSX is involved (§12.4 adapters return data structures only).
+**Rationale:** Solid libraries require the `"solid"` export condition to hand uncompiled JSX to a downstream compiler when available; `@solidjs/vite-plugin` handles this correctly out of the box. Dual emission is the mechanical enforcement of §13.5 (package/source parity) — one canonical source, two outputs, one build. §13.7 manifests reference the `source/` output for `solidiom add --mode source`. tsup's simplicity is preferred where no JSX is involved (§12.4 adapters return data structures only).
 
 **Rejected:** tsup everywhere (Solid-shape correctness is fiddly under esbuild), pure Rollup (too much boilerplate at 15+ packages), unbuild (community Solid preset, not first-party).
 
@@ -3147,9 +3147,9 @@ Companion file: `docs/plans/consolidated-plan.md` breaks these decisions into se
 
 ## 27.9 Solid 2 targeting
 
-**Decision:** 3-beta rolling window (`{low, mid, high}`) as `peerDependencies` range with CI matrix over `{low, mid, high} × {node 20, node 22} × chromium`. pnpm catalogs enforce a single source of truth for `solid-js` and `babel-preset-solid`. Window rolls forward as Solid ships beta N+3 (deprecate N in the release notes).
+**Decision:** 3-version rolling window over **stable** `2.0.x` releases (`{low, mid, high}`), with a nightly CI matrix over `{low, mid, high} × {node 20, node 22} × chromium`. pnpm catalogs enforce a single source of truth for the runtime pair `solid-js` + `@solidjs/web`, pinned identically in `catalog:`, `overrides:` and the root devDependencies (structural gate §13), and rolled together by `scripts/update-solid-window.mts`. The compiler is not part of the window or the pin set: on the stable line nothing installs a Babel compiler (`@solidjs/vite-plugin` defaults to `@solidjs/compiler`), so `tools/solid-matrix.json` keeps `compiler` + `compilerPackage` as watch-list metadata only. Window rolls forward as Solid ships `2.0.N+1`; `peerRange` in the matrix records the supported floor.
 
-**Rationale:** §19.3 says CI runs the supported beta matrix and each item records exact tested versions — a range window satisfies this literally. §13.14 enterprise mirrors update on their own cadence; a 3-beta window means an internal mirror does not have to move the day after every Solid beta. §13.5 package/source parity applies across the window, so drift is caught in CI, not in production. When Solid 2 stabilizes, this collapses to `solid-js@^2` per §19.3.
+**Rationale:** §19.3 says CI runs the supported matrix and each item records exact tested versions — a range window satisfies this literally. §13.14 enterprise mirrors update on their own cadence; a 3-version window means an internal mirror does not have to move the day after every Solid patch. §13.5 package/source parity applies across the window, so drift is caught in CI, not in production. The prerelease-line version of this decision tracked `2.0.0-beta.N`/`rc.N` and used a `>=floor <3.0.0` catalog floor; the stable line pins exactly instead, because a published `catalog:` peer substitutes the literal pin into the shipped manifest — a floor there would advertise a compatibility promise the artifact does not make.
 
 **Rejected:** single-pin tracking (§19.3 matrix would be trivially one number), two-channel `next` + `canary` (doubles the release surface for every package × 15+ packages).
 

@@ -7,16 +7,16 @@ packages:
   - "templates/*"
 
 catalog:
-  # Solid 2 line, tracked exactly: the workspace overrides below and these
-  # entries move together on every solid-js 2.0.0-rc bump.
+  # Solid 2 stable line, tracked exactly: the workspace overrides below and these
+  # entries move together on every Solid runtime release.
   solid-js: "2.0.0-rc.21"
   "@solidjs/web": "2.0.0-rc.21"
-  babel-preset-solid: "2.0.0-rc.2"
+  "@solidjs/vite-plugin": "3.0.1"
 
 overrides:
   solid-js: "2.0.0-rc.21"
   "@solidjs/web": "2.0.0-rc.21"
-  babel-preset-solid: "2.0.0-rc.2"
+  "@solidjs/vite-plugin": "3.0.1"
   # Security overrides for transitive dependencies. Each target is bounded to
   # the major its dependents declare, so a floor never becomes an accidental
   # major upgrade. Each row lists the advisories it answers; raise the floor
@@ -82,7 +82,6 @@ peerDependencyRules:
   allowAny:
     - "solid-js"
     - "@solidjs/web"
-    - "babel-preset-solid"
 
 onlyBuiltDependencies:
   - "esbuild"

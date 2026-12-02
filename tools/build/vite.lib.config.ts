@@ -1,12 +1,12 @@
 import { defineConfig, type UserConfig } from "vite"
-import solidPlugin from "vite-plugin-solid"
+import solidPlugin from "@solidjs/vite-plugin"
 import { resolve } from "node:path"
 import { copyFileSync, mkdirSync, readdirSync, statSync } from "node:fs"
 import { join } from "node:path"
 
 /**
  * Base Vite library config for JSX packages (primitives, component-shaped recipes, umbrella).
- * Uses vite-plugin-solid for Solid JSX compilation.
+ * Uses @solidjs/vite-plugin for Solid JSX compilation.
  * Dual emission: dist/ compiled ESM + source/ canonical TSX.
  */
 export function createViteLibConfig(root: string, overrides: Partial<UserConfig> = {}): UserConfig {

@@ -4,12 +4,13 @@
     {
       "id": "solid",
       "title": "Solid toolchain",
-      "note": "Rolling prerelease window — see tools/solid-matrix.json",
+      "note": "Stable window — see tools/solid-matrix.json",
       "packages": [
         "solid-js",
         "@solidjs/web",
-        "babel-preset-solid",
-        "vite-plugin-solid",
+        "@solidjs/vite-plugin",
+        "@solidjs/compiler",
+        "@solidjs/babel-plugin",
         "@solidjs/router",
         "@solidjs/testing-library"
       ]

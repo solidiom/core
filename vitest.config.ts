@@ -1,6 +1,6 @@
 import { fileURLToPath } from "node:url"
 import { defineConfig } from "vitest/config"
-import solid from "vite-plugin-solid"
+import solid from "@solidjs/vite-plugin"
 
 /**
  * Default vitest config — runs node-mode unit tests.
@@ -9,7 +9,7 @@ import solid from "vite-plugin-solid"
  *   npx vitest run --config vitest.browser.config.ts
  */
 export default defineConfig({
-  plugins: [solid({ extensions: [".tsx"] })],
+  plugins: [solid()],
   resolve: {
     // Node unit tests exercise client-side reactive state machines without a DOM.
     // Vitest externalizes dependencies through Node's `node` condition, which
