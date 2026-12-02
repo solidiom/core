@@ -1,34 +1,47 @@
 /**
  * Solid 2 stable transition script (Task 69).
  *
- * When Solid 2 hits stable, run this to collapse the rolling prerelease
- * window to a single stable version:
+ * Collapses the rolling prerelease window to a single stable runtime version:
  *
- *   npx tsx scripts/solid2-stable-transition.mts 2.0.0 [--dry-run]
+ *   npx tsx scripts/solid2-stable-transition.mts 2.0.4 [--dry-run]
  *
- * What it rewrites (all values verified against the npm registry first —
- * a pnpm override pointing at a nonexistent version fails *silently*, so
- * an unverified transition would quietly leave the workspace on old bits):
+ * What it rewrites (every runtime version verified against the npm registry
+ * first — a pnpm override pointing at a nonexistent version fails *silently*,
+ * so an unverified transition would quietly leave the workspace on old bits):
  *
- *   1. tools/solid-matrix.json   — stable schema: window {low,mid,high} all
- *      set to the stable version (so set-solid-version.mjs and the nightly
- *      tier matrix keep working unchanged), peerRange ^<major>, and
- *      compiler bumped to the stable babel-preset-solid release — on the
- *      stable line the compiler and runtime versions move together again.
- *   2. pnpm-workspace.yaml       — catalog floors to >=<major>.0.0 <major+1,
- *      overrides pin solid-js / @solidjs/web / babel-preset-solid to the
- *      stable versions.
+ *   1. tools/solid-matrix.json   — window {low,mid,high} all set to the stable
+ *      version (so set-solid-version.mjs and the nightly tier matrix keep
+ *      working unchanged) and peerRange ^<major>. `compiler` /
+ *      `compilerPackage` are **left alone**: on the stable line the compiler is
+ *      watch-list metadata, refreshed by scripts/update-solid-window.mts.
+ *   2. pnpm-workspace.yaml       — catalog AND overrides pin solid-js /
+ *      @solidjs/web to the stable version **exactly**.
  *   3. package.json              — root devDependencies for the runtime
  *      packages.
  *
+ * Exact pins, not a floor: tools/structural-gate.ts §13 requires catalog,
+ * overrides and root devDependencies to hold the identical literal, and that
+ * resolved value is what lands in a published peer dependency (catalog
+ * substitution writes the pin into the shipped manifest). `>=2.0.0 <3.0.0` in
+ * the catalog would break §13 on the first roll and advertise a compatibility
+ * promise the tarball does not make.
+ *
  * What it deliberately does NOT touch:
+ *   - Any compiler override or catalog entry. `babel-preset-solid` has no
+ *     stable 2.x release (its `latest` is the Solid 1 line), so resolving
+ *     `babel-preset-solid@<stable>` is a registry 404, and an override for a
+ *     package nothing installs is dead weight that
+ *     packages/cli/src/create/materialize.ts propagates into every
+ *     `solidiom create` project. On the stable line the compiler is
+ *     `@solidjs/babel-plugin` (@solidjs/compiler by default) and is
+ *     metadata-only: watch list + matrix `compiler`/`compilerPackage`.
  *   - .changeset/config.json — there is no `next` channel configured (the
  *     release pipeline uses dist-tags, see release.yml), so there is nothing
  *     to remove.
  *   - .github/workflows/nightly.yml — after the transition the tier matrix
  *     runs low/mid/high against the same stable version (harmless, keeps the
- *     matrix wiring intact). Drop the `solid-tier` dimension manually once
- *     a real stable window (e.g. 2.0/2.1/2.2 minors) is not in place.
+ *     matrix wiring intact). Drop the `solid-tier` dimension manually once a
+ *     real stable window (e.g. 2.0/2.1/2.2 minors) is not in place.
  *   - Beta compat code — none exists in package sources (no version-gated
  *     branches); nothing to remove.
  */
@@ -37,22 +50,23 @@ import { execFileSync } from "node:child_process"
 import { readFileSync, writeFileSync } from "node:fs"
 import { join } from "node:path"
 
-const ROOT = join(import.meta.dirname!, "..")
+const ROOT = process.env.SOLIDIOM_ROOT ?? join(import.meta.dirname!, "..")
 
 const RUNTIME_PACKAGES = ["solid-js", "@solidjs/web"]
-const COMPILER_PACKAGE = "babel-preset-solid"
 
 interface SolidMatrix {
   description: string
   window: { low: string; mid: string; high: string }
-  /** babel-preset-solid pin; lags the runtime on the prerelease line. */
+  /** Compiler release pinned by `compilerPackage`; watch-list metadata only. */
   compiler: string
+  /** Which package `compiler` versions; defaults to the retired Solid 1 name. */
+  compilerPackage?: string
   peerRange: string
   lastUpdated: string
 }
 
 /** Resolve a version spec on the npm registry (tags like `latest` included). */
-async function resolveNpm(pkg: string, spec: string): Promise<string> {
+export async function resolveNpm(pkg: string, spec: string): Promise<string> {
   const url = `https://registry.npmjs.org/${pkg.replace("/", "%2f")}/${spec}`
   let response: Response
   try {
@@ -89,11 +103,24 @@ function blockRange(file: string, header: string): readonly [number, number] {
   return [bodyStart, endRel === -1 ? file.length : bodyStart + endRel]
 }
 
-export async function transitionToSolid2Stable(options: {
-  stableVersion: string
-  dryRun?: boolean
-}): Promise<string[]> {
-  const { stableVersion, dryRun = false } = options
+/**
+ * Injectable so the guard test can run offline. Deliberately NOT a try/catch
+ * around the real fetch: an unreachable registry must never read as a verified
+ * version (a silently no-op override is worse than a loud failure).
+ */
+export type VersionResolver = (pkg: string, spec: string) => Promise<string>
+
+export async function transitionToSolid2Stable(
+  options: {
+    stableVersion: string
+    dryRun?: boolean
+    /** Skip `pnpm install` (the guard test never installs). */
+    skipInstall?: boolean
+  },
+  deps: { resolveVersion?: VersionResolver } = {},
+): Promise<string[]> {
+  const { stableVersion, dryRun = false, skipInstall = false } = options
+  const resolveVersion = deps.resolveVersion ?? resolveNpm
   const changes: string[] = []
 
   if (!/^\d+\.\d+\.\d+$/.test(stableVersion)) {
@@ -102,11 +129,10 @@ export async function transitionToSolid2Stable(options: {
 
   // Verify every write target on npm BEFORE touching any file.
   for (const pkg of RUNTIME_PACKAGES) {
-    if ((await resolveNpm(pkg, stableVersion)) !== stableVersion) {
+    if ((await resolveVersion(pkg, stableVersion)) !== stableVersion) {
       throw new Error(`${pkg}@${stableVersion} resolved to a different version`)
     }
   }
-  const compilerVersion = await resolveNpm(COMPILER_PACKAGE, stableVersion)
 
   const major = stableVersion.split(".")[0]
   const matrixPath = join(ROOT, "tools/solid-matrix.json")
@@ -115,30 +141,29 @@ export async function transitionToSolid2Stable(options: {
 
   // 1. solid-matrix.json — keep the schema intact (window + compiler keys):
   //    set-solid-version.mjs and nightly.yml read window[tier] and compiler.
+  //    `compiler`/`compilerPackage` are metadata and stay as they are.
   const matrix: SolidMatrix = JSON.parse(readFileSync(matrixPath, "utf8"))
   const nextMatrix: SolidMatrix = {
     ...matrix,
     window: { low: stableVersion, mid: stableVersion, high: stableVersion },
-    compiler: compilerVersion,
     peerRange: `^${major}.0.0`,
     lastUpdated: new Date().toISOString().slice(0, 10),
   }
   changes.push(
-    `tools/solid-matrix.json: window all ${stableVersion}, compiler ${compilerVersion}, peerRange ^${major}.0.0 (was window ${matrix.window.low}/${matrix.window.mid}/${matrix.window.high}, compiler ${matrix.compiler})`,
+    `tools/solid-matrix.json: window all ${stableVersion}, peerRange ^${major}.0.0 (was window ${matrix.window.low}/${matrix.window.mid}/${matrix.window.high}, peerRange ${matrix.peerRange}); compiler metadata unchanged (${matrix.compilerPackage ?? "babel-preset-solid"}@${matrix.compiler})`,
   )
   if (!dryRun) writeFileSync(matrixPath, JSON.stringify(nextMatrix, null, 2) + "\n")
 
-  // 2. pnpm-workspace.yaml — catalog floors and overrides, block-scoped.
+  // 2. pnpm-workspace.yaml — exact pins at both blocks, block-scoped.
   const workspace = readFileSync(workspacePath, "utf8")
   const [catalogStart, catalogEnd] = blockRange(workspace, "catalog:")
   const [overridesStart, overridesEnd] = blockRange(workspace, "overrides:")
-  const floor = `>=${major}.0.0 <${Number(major) + 1}.0.0`
   let nextCatalog = workspace.slice(catalogStart, catalogEnd)
-  for (const pkg of RUNTIME_PACKAGES) nextCatalog = pin(nextCatalog, pkg, floor, "catalog:")
   let nextOverrides = workspace.slice(overridesStart, overridesEnd)
-  for (const pkg of RUNTIME_PACKAGES)
+  for (const pkg of RUNTIME_PACKAGES) {
+    nextCatalog = pin(nextCatalog, pkg, stableVersion, "catalog:")
     nextOverrides = pin(nextOverrides, pkg, stableVersion, "overrides:")
-  nextOverrides = pin(nextOverrides, COMPILER_PACKAGE, compilerVersion, "overrides:")
+  }
   const assembled =
     catalogStart < overridesStart
       ? workspace.slice(0, catalogStart) +
@@ -152,7 +177,7 @@ export async function transitionToSolid2Stable(options: {
         nextCatalog +
         workspace.slice(catalogEnd)
   changes.push(
-    `pnpm-workspace.yaml: catalog ${floor}, overrides ${stableVersion} + ${COMPILER_PACKAGE} ${compilerVersion}`,
+    `pnpm-workspace.yaml: catalog + overrides ${RUNTIME_PACKAGES.join(", ")} -> ${stableVersion} (exact pins, §13 three-site equality)`,
   )
   if (!dryRun) writeFileSync(workspacePath, assembled)
 
@@ -175,7 +200,7 @@ export async function transitionToSolid2Stable(options: {
 
   // 5. Regenerate the lockfile so the transition lands installable (pnpm
   //    refuses a stale lockfile against changed overrides in frozen mode).
-  if (!dryRun) {
+  if (!dryRun && !skipInstall) {
     execFileSync("pnpm", ["install", "--no-frozen-lockfile"], {
       cwd: ROOT,
       stdio: "inherit",
@@ -191,7 +216,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const version = process.argv[2]
   if (!version || version.startsWith("--")) {
     console.error("Usage: npx tsx scripts/solid2-stable-transition.mts <stable-version>")
-    console.error("Example: npx tsx scripts/solid2-stable-transition.mts 2.0.0")
+    console.error("Example: npx tsx scripts/solid2-stable-transition.mts 2.0.4")
     process.exit(1)
   }
   try {

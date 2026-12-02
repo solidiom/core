@@ -803,13 +803,11 @@ function printSummary(results: PackageResult[]): void {
         )
       }
     }
-    const solidUpdates = updates.filter((r) =>
-      ["solid-js", "@solidjs/web", "babel-preset-solid"].includes(r.name),
-    )
+    const solidUpdates = updates.filter((r) => ["solid-js", "@solidjs/web"].includes(r.name))
     if (solidUpdates.length > 0) {
       const newest = maxVersion(solidUpdates.map((r) => r.target ?? "")) ?? ""
       console.log(
-        `\nSolid toolchain moved. Shift the beta window with:\n` +
+        `\nSolid runtime moved. Roll the stable window with:\n` +
           `  pnpm tsx scripts/update-solid-window.mts ${newest} --dry-run`,
       )
     }

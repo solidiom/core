@@ -48,13 +48,17 @@ updates:
           - minor
           - patch
     ignore:
-      # Solid 2 RC is pinned to an exact version by the shared pnpm catalog and
-      # workspace overrides (see pnpm-workspace.yaml). Solid RC advances are
-      # tracked deliberately via `pnpm run deps:check`, not by Dependabot, because
-      # each RC bump needs a coordinated catalog + override + compiler review.
+      # Solid moves are coordinated, never autonomous: the runtime pair is pinned
+      # exactly by the shared pnpm catalog and workspace overrides (see
+      # pnpm-workspace.yaml), the support window rolls through
+      # scripts/update-solid-window.mts, and the compiler line is matrix metadata
+      # only. Tracked via `pnpm run deps:check`, not by Dependabot.
       - dependency-name: solid-js
       - dependency-name: "@solidjs/web"
-      - dependency-name: babel-preset-solid
+      - dependency-name: "@solidjs/vite-plugin"
+      - dependency-name: "@solidjs/compiler"
+      - dependency-name: "@solidjs/babel-plugin"
+      - dependency-name: "@solidjs/router"
       # TypeScript is pinned to ~6.0.x on purpose: @typescript-eslint requires
       # `typescript >=4.8.4 <6.1.0`, so 6.1+ breaks every lint and typecheck task
       # until @typescript-eslint ships TS 7 peer support. See README.

@@ -207,6 +207,10 @@ jobs:
           pnpm run api:generate -- --package combobox
           pnpm run api:generate -- --package data-table
       - run: pnpm run test:tools
+      # Plugin-free config: this guard checks the Solid version tooling and must
+      # pass before `@solidjs/vite-plugin` is installed, so it cannot ride on
+      # test:tools's root config.
+      - run: pnpm run test:tooling-scripts
 
   # ─── Tests (Browser) ──────────────────────────────────────────────────────────
   # Chromium only (full 3-browser matrix runs in nightly).

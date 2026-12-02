@@ -145,7 +145,7 @@ Generated or recorded verification evidence (not hand-edited).
 - [`evidence/ssr-hydration-test-results.md`](evidence/ssr-hydration-test-results.md) — SSR / Hydration Test Results: all primitives render via `renderToString` and hydrate without divergence.
 - [`evidence/visual-regression-results.md`](evidence/visual-regression-results.md) — Visual Regression Test Results: screenshot baselines for all CVA recipe variants, no regressions.
 - [`evidence/compile-time-results.md`](evidence/compile-time-results.md) — Compile-Time Optimization Results: static variant extraction at build time and per-primitive gzipped bundle sizes.
-- [`evidence/no-transform-build-results.md`](evidence/no-transform-build-results.md) — No-Transform Build Results: all primitives build via `tsup` without the vite-plugin-solid compiler transform.
+- [`evidence/no-transform-build-results.md`](evidence/no-transform-build-results.md) — No-Transform Build Results: all primitives build via `tsup` without the Solid JSX compiler transform.
 - [`evidence/recipe-contract-audit.md`](evidence/recipe-contract-audit.md) — Recipe Contract Audit: all recipe CSS uses only semantic `[data-scope][data-part]` / `[data-state]` selectors.
 - [`evidence/adapter-styling-audit.md`](evidence/adapter-styling-audit.md) — Adapter Styling Audit: none of the 7 adapter packages set class/style — all styling-free.
 - [`evidence/dependency-audit.md`](evidence/dependency-audit.md) — Dependency Audit: all dependencies pinned via `pnpm-lock.yaml`, no floating production ranges.

@@ -26,6 +26,9 @@ import {
   readJSON,
 } from "./gate-helpers"
 import { globSync, readFileSync } from "node:fs"
+// Shared sweep + keyed exclusion set: §12 and deps:catalog-gate must never
+// disagree about the same declaration.
+import { CATALOG_EXCLUSIONS, findCatalogViolations } from "./catalog-gate"
 
 console.log("Structural Gate (gate:quick)\n")
 
@@ -158,28 +161,22 @@ check(
 // ─── 12. Solid dependency catalog (single source of truth) ───────────────
 console.log("\n§12 Solid dependency catalog:")
 {
-  const CATALOGED = new Set(["solid-js", "@solidjs/web", "babel-preset-solid"])
-  const SECTIONS = ["dependencies", "devDependencies", "peerDependencies"] as const
-  const offenders: string[] = []
-  for (const rel of globSync("packages/*/package.json").sort()) {
-    const pkg = readJSON<Record<string, Record<string, string>>>(rel)
-    if (!pkg) continue
-    for (const section of SECTIONS) {
-      const deps = pkg[section]
-      if (!deps) continue
-      for (const [name, value] of Object.entries(deps)) {
-        if (CATALOGED.has(name) && !String(value).startsWith("catalog:")) {
-          offenders.push(`${rel} ${section}.${name}="${value}"`)
-        }
-      }
-    }
-  }
+  // Same set, same manifests, same keyed exclusion as deps:catalog-gate — the
+  // sweep is shared so the two surfaces cannot disagree about one declaration.
+  const offenders = findCatalogViolations(globSync("packages/*/package.json").sort()).map(
+    (v) => `${v.file} ${v.section}.${v.name}="${v.value}"`,
+  )
+  const excluded = Object.keys(CATALOG_EXCLUSIONS)
   check(
     "all Solid deps use the shared catalog",
     offenders.length === 0,
     offenders.length
-      ? `Bypasses catalog: ${offenders.join("; ")}`
-      : "Every package references catalog: for solid-js/@solidjs/web/babel-preset-solid",
+      ? `Bypasses catalog: ${offenders.join("; ")}${
+          excluded.length ? ` (excluded by key: ${excluded.join(", ")})` : ""
+        }`
+      : `Every package references catalog: for solid-js/@solidjs/web/@solidjs/vite-plugin${
+          excluded.length ? ` (registered exclusions: ${excluded.length})` : ""
+        }`,
   )
 }
 
