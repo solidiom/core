@@ -73,6 +73,7 @@ const nextLink =
     <div class="changelog-entry__meta">
       <time datetime={entry.data.date.toISOString().split("T")[0]}>
         {entry.data.date.toLocaleDateString("es-ES", {
+          timeZone: "UTC",
           year: "numeric",
           month: "long",
           day: "numeric",

@@ -20,7 +20,7 @@ export function BetaBanner(props: Props) {
   // its content stays reachable as an ordinary link in the document order.
   return (
     <div class="beta-banner">
-      <a href="/changelog/ga-1/" class="beta-banner__link" aria-label={text()}>
+      <a href="/changelog/release-1-0-0/" class="beta-banner__link" aria-label={text()}>
         <span class="beta-banner__badge">v1.0</span>
         <span class="beta-banner__text">{text()}</span>
       </a>

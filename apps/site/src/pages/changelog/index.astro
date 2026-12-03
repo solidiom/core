@@ -17,6 +17,7 @@ const sortedEntries = [...entries].sort(
 const formatDate = (dateVal: Date | string, locale: Locale): string => {
   const d = typeof dateVal === "string" ? new Date(dateVal) : dateVal
   return d.toLocaleDateString(locale === "es" ? "es-ES" : "en-US", {
+    timeZone: "UTC",
     year: "numeric",
     month: "long",
     day: "numeric",

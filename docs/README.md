@@ -28,19 +28,19 @@ For a complete, grouped index of every document under `docs/`, see
 
 ## Directory structure
 
-| Directory           | Purpose                                     | Publishable |
-| ------------------- | ------------------------------------------- | ----------- |
-| `architecture/`     | Stable system design and accepted decisions | yes         |
-| `contracts/`        | Binding schemas, rules, and policies        | yes         |
-| `guides/`           | Task-oriented contributor instructions      | yes         |
-| `operations/`       | Deployment, CI, rollback, and ops runbooks  | no          |
-| `plans/`            | Active status, priorities, and sequencing   | no          |
-| `qa/`               | Quality audits and support/perf matrices    | yes         |
-| `evidence/`         | Generated or recorded verification evidence | yes         |
-| `at-audit-results/` | Per-primitive assistive-technology records  | yes         |
-| `releases/`         | Published release notes                     | yes         |
-| `archive/`          | Pre-GA release history, non-authoritative   | no          |
-| `templates/`        | Fill-in-the-blank records                   | no          |
+| Directory           | Purpose                                                                                                                                                                                     | Publishable |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| `architecture/`     | Stable system design and accepted decisions                                                                                                                                                 | yes         |
+| `contracts/`        | Binding schemas, rules, and policies                                                                                                                                                        | yes         |
+| `guides/`           | Task-oriented contributor instructions                                                                                                                                                      | yes         |
+| `operations/`       | Deployment, CI, rollback, and ops runbooks                                                                                                                                                  | no          |
+| `plans/`            | Active status, priorities, and sequencing                                                                                                                                                   | no          |
+| `qa/`               | Quality audits and support/perf matrices                                                                                                                                                    | yes         |
+| `evidence/`         | Generated or recorded verification evidence                                                                                                                                                 | yes         |
+| `at-audit-results/` | Per-primitive assistive-technology records                                                                                                                                                  | yes         |
+| `releases/`         | Published release notes — source of truth for the website changelog: regenerate `apps/site/src/content/{en,es}/changelog/<slug>.md` from the record and re-run `pnpm run translation:check` | yes         |
+| `archive/`          | Pre-GA release history, non-authoritative                                                                                                                                                   | no          |
+| `templates/`        | Fill-in-the-blank records                                                                                                                                                                   | no          |
 
 The **Publishable** column is the committed decision about which documents reach the
 website under `/docs/<directory>/<slug>/`; the glob it describes lives in

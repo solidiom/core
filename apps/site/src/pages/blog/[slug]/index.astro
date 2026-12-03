@@ -129,6 +129,7 @@ const sidebarGroups: DocsSidebarGroup[] = [
     <div class="blog-entry__meta">
       <time datetime={entryData.date.toISOString().split("T")[0]}>
         {entryData.date.toLocaleDateString(isEs ? "es-ES" : "en-US", {
+          timeZone: "UTC",
           year: "numeric",
           month: "long",
           day: "numeric",
