@@ -1,11 +1,12 @@
 {
-  "description": "Rolling 3-version window for Solid 2. Updated by scripts/update-solid-window.mts.",
+  "description": "Rolling 3-version support window for Solid 2 stable. Updated by scripts/update-solid-window.mts.",
   "window": {
-    "low": "2.0.0-rc.18",
-    "mid": "2.0.0-rc.20",
-    "high": "2.0.0-rc.21"
+    "low": "2.0.0",
+    "mid": "2.0.2",
+    "high": "2.0.4"
   },
-  "compiler": "2.0.0-rc.2",
-  "peerRange": ">=2.0.0-rc.18 <3.0.0",
-  "lastUpdated": "2026-11-09"
+  "compiler": "2.0.3",
+  "compilerPackage": "@solidjs/babel-plugin",
+  "peerRange": "^2.0.0",
+  "lastUpdated": "2026-12-02"
 }

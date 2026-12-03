@@ -7,16 +7,23 @@ packages:
   - "templates/*"
 
 catalog:
-  # Solid 2 line, tracked exactly: the workspace overrides below and these
-  # entries move together on every solid-js 2.0.0-rc bump.
-  solid-js: "2.0.0-rc.21"
-  "@solidjs/web": "2.0.0-rc.21"
-  babel-preset-solid: "2.0.0-rc.2"
+  # Solid 2 stable line, tracked exactly: the workspace overrides below and these
+  # entries move together on every Solid runtime release.
+  solid-js: "2.0.4"
+  "@solidjs/web": "2.0.4"
+  "@solidjs/vite-plugin": "3.0.1"
 
 overrides:
-  solid-js: "2.0.0-rc.21"
-  "@solidjs/web": "2.0.0-rc.21"
-  babel-preset-solid: "2.0.0-rc.2"
+  solid-js: "2.0.4"
+  "@solidjs/web": "2.0.4"
+  # Router: overrides-only, deliberately NOT a catalog: key. Templates are the
+  # CLI's install payloads, materialized outside this workspace; materialize.ts
+  # resolves overrides[k] ?? catalog[k] and propagates overrides only, and the
+  # templates keep the literal (structural-gate §14 asserts both). A catalog:
+  # entry would be worse than useless here: §12/CATALOGED_DEPS police catalog
+  # members and would forbid the template literals this scheme requires.
+  "@solidjs/router": "2.0.1"
+  "@solidjs/vite-plugin": "3.0.1"
   # Security overrides for transitive dependencies. Each target is bounded to
   # the major its dependents declare, so a floor never becomes an accidental
   # major upgrade. Each row lists the advisories it answers; raise the floor
@@ -36,6 +43,8 @@ overrides:
   #                    @tufjs/models ^10 ranges; aliased to 11.0.8 — 10.x has no patched release,
   #                    and minimatch 11 keeps the same API surface these callers use)
   # smol-toml          GHSA-r4xh-jqrq-34v2 / -7w5x-hrqm-74c2 (via nx@23, declares ^1.6.1)
+  # cross-spawn        GHSA-ghv9-86vm-4v8m (critical; command injection on Windows batch spawns; via eslint→cross-spawn, declares ^7.0.6, patched >=7.1.0)
+  # ws                 GHSA-37g9-w4hg-h9qr (high; memory-exhaustion DoS via unbounded pong; via @vitest/browser→ws, declares ^8.22.0, patched >=8.23.0)
   # @tanstack/start-server-core GHSA-qx66-fv34-fjm8 (critical; @tanstack/solid-start pins 1.169.x exactly, patched is >=1.169.39)
   "shell-quote@1": "^1.12.0"
   "undici@8": "^8.12.4"
@@ -50,6 +59,8 @@ overrides:
   "minimatch@10": "npm:minimatch@11.0.8"
   "minimatch@11": "^11.0.8"
   "smol-toml@1": "^1.9.1"
+  "cross-spawn@7": "^7.1.0"
+  "ws@8": "^8.23.0"
   # zod                GHSA-mrhx-c7xc-m3w5 (via @astrojs/sitemap@3.7.4, the newest 3.x; declares ^4.3.6)
   "zod@4": "^4.6.7"
   # TEMP CEILING — remove when the probe goes green. 1.169.41 dropped
@@ -82,7 +93,6 @@ peerDependencyRules:
   allowAny:
     - "solid-js"
     - "@solidjs/web"
-    - "babel-preset-solid"
 
 onlyBuiltDependencies:
   - "esbuild"

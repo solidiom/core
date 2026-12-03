@@ -440,12 +440,12 @@ run_manager_smoke() {
   "version": "1.0.0",
   "private": true,
   "overrides": {
-    "solid-js": "2.0.0-beta.24",
-    "@solidjs/web": "2.0.0-beta.24"
+    "solid-js": "2.0.4",
+    "@solidjs/web": "2.0.4"
   },
   "resolutions": {
-    "solid-js": "2.0.0-beta.24",
-    "@solidjs/web": "2.0.0-beta.24"
+    "solid-js": "2.0.4",
+    "@solidjs/web": "2.0.4"
   }
 }
 EOF
@@ -491,12 +491,12 @@ EOF
   "private": true,
   "packageManager": "$PNPM_PACKAGE_MANAGER",
   "overrides": {
-    "solid-js": "2.0.0-beta.24",
-    "@solidjs/web": "2.0.0-beta.24"
+    "solid-js": "2.0.4",
+    "@solidjs/web": "2.0.4"
   },
   "resolutions": {
-    "solid-js": "2.0.0-beta.24",
-    "@solidjs/web": "2.0.0-beta.24"
+    "solid-js": "2.0.4",
+    "@solidjs/web": "2.0.4"
   }
 }
 EOF
@@ -545,12 +545,12 @@ EOF
   "private": true,
   "packageManager": "yarn@1.22.22",
   "overrides": {
-    "solid-js": "2.0.0-beta.24",
-    "@solidjs/web": "2.0.0-beta.24"
+    "solid-js": "2.0.4",
+    "@solidjs/web": "2.0.4"
   },
   "resolutions": {
-    "solid-js": "2.0.0-beta.24",
-    "@solidjs/web": "2.0.0-beta.24"
+    "solid-js": "2.0.4",
+    "@solidjs/web": "2.0.4"
   }
 }
 EOF
@@ -572,12 +572,12 @@ EOF
   "version": "1.0.0",
   "private": true,
   "overrides": {
-    "solid-js": "2.0.0-beta.24",
-    "@solidjs/web": "2.0.0-beta.24"
+    "solid-js": "2.0.4",
+    "@solidjs/web": "2.0.4"
   },
   "resolutions": {
-    "solid-js": "2.0.0-beta.24",
-    "@solidjs/web": "2.0.0-beta.24"
+    "solid-js": "2.0.4",
+    "@solidjs/web": "2.0.4"
   }
 }
 EOF

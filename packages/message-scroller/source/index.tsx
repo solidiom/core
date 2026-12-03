@@ -14,6 +14,7 @@ import {
   type Accessor,
   onCleanup,
   createSignal,
+  createEffect,
 } from "solid-js"
 import { type JSX } from "@solidjs/web"
 import { applySemanticAttrs, createScrollAnchor, type ScrollAnchor } from "@solidiom/runtime"
@@ -64,13 +65,22 @@ export function Root(props: MessageScrollerRootProps) {
     onNewContentWhileScrolledUp: () => props.onNewContent?.(),
   })
 
-  let detachScrollArea = () => {}
   const setScrollAreaRef = (element: HTMLElement): void => {
-    detachScrollArea()
     setScrollAreaSignal(element)
-    detachScrollArea = scrollAnchor.attach()
   }
-  onCleanup(() => detachScrollArea())
+  // Attach the scroll anchor when the ScrollArea element arrives. This runs in
+  // an effect (owner scope), NOT inside the JSX `ref` callback: on Solid 2
+  // stable, registering onCleanup inside a ref callback throws
+  // [CLEANUP_IN_FORBIDDEN_SCOPE]. The effect re-attaches when the element
+  // identity changes, discarding the previous run's cleanup via its onCleanup.
+  createEffect(
+    () => scrollAreaRef(),
+    (element) => {
+      if (!element) return
+      const detach = scrollAnchor.attach()
+      onCleanup(detach)
+    },
+  )
 
   const ctx: MessageScrollerContextValue = {
     scrollAnchor,

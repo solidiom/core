@@ -20,7 +20,7 @@
     "@solidiom/recipes-tailwind": "workspace:*",
     "@solidiom/switch": "workspace:*",
     "@solidiom/tabs": "workspace:*",
-    "@solidjs/router": "2.0.0-next.43",
+    "@solidjs/router": "2.0.1",
     "@solidjs/web": "catalog:",
     "solid-js": "catalog:"
   },
@@ -29,7 +29,7 @@
     "tailwindcss": "^4.3.3",
     "typescript": "~6.0.3",
     "vite": "^8.3.8",
-    "vite-plugin-solid": "3.0.0-next.27"
+    "@solidjs/vite-plugin": "catalog:"
   },
   "nx": {
     "tags": [

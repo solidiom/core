@@ -1,8 +1,8 @@
 import { describe, it, expect, vi, beforeEach } from "vitest"
 import type { AstroIntegration } from "astro"
 
-// Mock vite-plugin-solid to avoid pulling in the full Vite dependency graph
-vi.mock("vite-plugin-solid", () => ({
+// Mock @solidjs/vite-plugin to avoid pulling in the full Vite dependency graph
+vi.mock("@solidjs/vite-plugin", () => ({
   default: (opts: any) => [{ name: "vite:solid", ...opts }, { name: "solid-refresh" }],
 }))
 
@@ -119,7 +119,7 @@ describe("@solidiom/astrojs-solid-next", () => {
       expect(envPlugin).toBeDefined()
     })
 
-    it("forwards include/exclude to vite-plugin-solid", async () => {
+    it("forwards include/exclude to @solidjs/vite-plugin", async () => {
       const integration = createIntegration({
         include: ["src/**/*.tsx"],
         exclude: /test/,

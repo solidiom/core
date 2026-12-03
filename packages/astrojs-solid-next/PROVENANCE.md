@@ -25,3 +25,14 @@ This private workspace package is a one-time fork of `@astrojs/solid-js@7.0.1`, 
 ## Sync policy
 
 This is a self-contained, one-time import. There is no ongoing upstream sync; individual upstream fixes may be imported only when specifically needed.
+
+## Post-import change log
+
+- **2026-12-02 — Solid 2 stable toolchain.** Swapped the Vite JSX plugin from
+  `vite-plugin-solid@3.0.0-next.27` to `@solidjs/vite-plugin@^3.0.1` (the stable
+  Solid 2 line renamed the plugin; the old package has no stable 3.x — its
+  `latest` is the Solid 1 line). Narrowed peers to what that plugin's own
+  `vite ^8 || ^9` requirement allows: `vite ^6||^7||^8` → `^8||^9` and `astro
+^5||^6||^7` → `^7` (Astro 5/6 depend on Vite 6/7 and can never resolve).
+  `solid-js`/`@solidjs/web` peers stay `catalog:`; the published text is the
+  exact workspace pin (`2.0.4`). Added `README.md` to `files`.

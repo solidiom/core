@@ -4,7 +4,7 @@
  * Uses Vitest v4 Playwright provider factory.
  */
 import { defineConfig } from "vitest/config"
-import solidPlugin from "vite-plugin-solid"
+import solidPlugin from "@solidjs/vite-plugin"
 import { playwright } from "@vitest/browser-playwright"
 
 export default defineConfig({

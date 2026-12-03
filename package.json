@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
-  "description": "Solidiom \u2014 Solid 2-native UI system",
+  "description": "Solidiom — Solid 2-native UI system",
   "license": "Apache-2.0",
   "packageManager": "pnpm@10.34.5+sha512.a4ee05f2f73658255bd6a89859c065a45c28a57daefae2c893a168ee2b73168c37b91e83e57ea67654ad03f03031746430e8bce38e362e042605fb8abc80192e",
   "engines": {
@@ -80,6 +80,7 @@
     "visual:container": "bash tools/visual-container.sh",
     "visual:update:container": "bash tools/visual-container.sh --update",
     "test:tools": "vitest run --config vitest.config.ts --no-file-parallelism tools/",
+    "test:tooling-scripts": "vitest run --config tools/vitest.script-guard.config.ts",
     "audit:adapter-styling": "tsx tools/audit-adapter-styling.ts",
     "beta:artifacts": "tsx tools/generate-beta-artifacts.ts",
     "beta:artifacts:verify": "tsx tools/generate-beta-artifacts.ts --verify",
@@ -105,7 +106,7 @@
     "@nx/js": "^24.0.6",
     "@playwright/test": "1.63.0",
     "@solidjs/testing-library": "^1.0.0-rc.2",
-    "@solidjs/web": "2.0.0-rc.21",
+    "@solidjs/web": "2.0.4",
     "@testing-library/jest-dom": "7.0.1",
     "@vitest/browser": "^5.1.0",
     "@vitest/browser-playwright": "^5.1.0",
@@ -117,13 +118,13 @@
     "playwright": "^1.63.0",
     "prettier": "^3.9.9",
     "prettier-plugin-astro": "1.1.0",
-    "solid-js": "2.0.0-rc.21",
+    "solid-js": "2.0.4",
     "tsup": "^8.5.1",
     "tsx": "^4.23.15",
     "typedoc": "0.28.20",
     "typescript": "~6.0.3",
+    "@solidjs/vite-plugin": "3.0.1",
     "vite": "^8.3.8",
-    "vite-plugin-solid": "3.0.0-next.27",
     "vitest": "^5.1.0"
   }
 }

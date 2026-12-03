@@ -65,10 +65,10 @@ packages/<name>/
     "<external-library>": "^x.y.z"
   },
   "peerDependencies": {
-    "solid-js": ">=2.0.0-beta.32 <3.0.0"
+    "solid-js": "^2.0.4"
   },
   "devDependencies": {
-    "solid-js": "^2.0.0-rc.0",
+    "solid-js": "^2.0.4",
     "typescript": "~6.0.3"
   },
   "engines": {
@@ -92,9 +92,9 @@ packages/<name>/
 
 ### Peer dependencies vs dependencies
 
-- **External libraries** that the consumer also installs: use `peerDependencies` with a broad range (e.g. `"astro": "^5.0.0 || ^6.0.0 || ^7.0.0"`)
+- **External libraries** that the consumer also installs: use `peerDependencies` with a broad range — for Astro integrations, `"astro": "^7.0.0"`. (`@solidjs/vite-plugin@3` peers `vite ^8 || ^9`; Astro 7 depends on Vite 8 and resolves, but Astro 5/6 pin Vite 6/7 and cannot, so they are no longer offered.)
 - **External libraries** that are implementation details: use `dependencies` with a pinned range
-- **`solid-js`**: always `peerDependencies` with `">=2.0.0-beta.32 <3.0.0"` (unless it's not Solid-specific)
+- **`solid-js`**: always `peerDependencies` with `"^2.0.4"` — the stable line (unless it's not Solid-specific)
 - **Internal workspace packages** (e.g. `@solidiom/runtime`): use `"workspace:*"` in `dependencies`
 
 ### Multiple entry points
