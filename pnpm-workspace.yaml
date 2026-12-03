@@ -43,6 +43,8 @@ overrides:
   #                    @tufjs/models ^10 ranges; aliased to 11.0.8 — 10.x has no patched release,
   #                    and minimatch 11 keeps the same API surface these callers use)
   # smol-toml          GHSA-r4xh-jqrq-34v2 / -7w5x-hrqm-74c2 (via nx@23, declares ^1.6.1)
+  # cross-spawn        GHSA-ghv9-86vm-4v8m (critical; command injection on Windows batch spawns; via eslint→cross-spawn, declares ^7.0.6, patched >=7.1.0)
+  # ws                 GHSA-37g9-w4hg-h9qr (high; memory-exhaustion DoS via unbounded pong; via @vitest/browser→ws, declares ^8.22.0, patched >=8.23.0)
   # @tanstack/start-server-core GHSA-qx66-fv34-fjm8 (critical; @tanstack/solid-start pins 1.169.x exactly, patched is >=1.169.39)
   "shell-quote@1": "^1.12.0"
   "undici@8": "^8.12.4"
@@ -57,6 +59,8 @@ overrides:
   "minimatch@10": "npm:minimatch@11.0.8"
   "minimatch@11": "^11.0.8"
   "smol-toml@1": "^1.9.1"
+  "cross-spawn@7": "^7.1.0"
+  "ws@8": "^8.23.0"
   # zod                GHSA-mrhx-c7xc-m3w5 (via @astrojs/sitemap@3.7.4, the newest 3.x; declares ^4.3.6)
   "zod@4": "^4.6.7"
   # TEMP CEILING — remove when the probe goes green. 1.169.41 dropped
