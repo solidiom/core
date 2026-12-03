@@ -17,7 +17,7 @@ source:
   export: BadgeExample
   language: tsx
 runnable: true
-translationSourceHash: "110e2de3e7aa7624a6595867f7ae63479770c410cbf61ad675e2592def77474b"
+translationSourceHash: "a68ce19af351221560b486b8b0e0e720c8abbc5522ba5d98e208ebd4b2dfa374"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

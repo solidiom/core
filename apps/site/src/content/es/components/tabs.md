@@ -4,14 +4,14 @@ title: Tabs
 description: Styled tabs component — the recipe wrapper for the css, tailwind, unocss profile(s) using the tabs primitive.
 keywords: [component, css, tabs, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Tabs
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "tabs"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "5522e271495793b6118a87da78bce6b920b5df0963c77301ff2be8cfb03c3267"
+translationSourceHash: "4e3554a924c6c3db10f3e6d452bc5f59f87130bd065e09d50ac137129569ad05"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -59,4 +59,4 @@ Tabs se renderiza como HTML semántico durante el renderizado en servidor. El co
 
 ## Accesibilidad
 
-Tabs delega la accesibilidad a `@solidiom/tabs`. Consulta el [contrato de accesibilidad del primitivo Tabs](/primitives/tabs/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Tabs delega la accesibilidad a `@solidiom/tabs`. Consulta el [contrato de accesibilidad del primitivo Tabs](/es/primitives/tabs/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

@@ -4,14 +4,14 @@ title: "Security Center"
 description: "Centro de seguridad con dashboard de amenazas, vulnerabilidades y gestión de políticas."
 keywords: [security-center, plantilla, inicio, solid, seguridad, amenazas, enterprise]
 locale: es
-maturity: beta
+maturity: ga
 product: "Security Center"
 productLayer: template
 status: published
 package: "@solidiom/template-security-center"
 stack: vite-solid-router
 portfolios: ["enterprise-platform-governance"]
-translationSourceHash: "328fddfb3986d2083cfb721d6460819be1777449831ad5a363e4929a5de929a3"
+translationSourceHash: "97cf88807c24cd84a1da8105e9b6517e25c1537b7ddb07f033b86fa49aa5bddb"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

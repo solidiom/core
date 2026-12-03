@@ -4,10 +4,10 @@ title: "Inicializar un proyecto"
 description: "Cómo inicializar la configuración de Solidiom en un proyecto existente con solidiom init, incluyendo valores predeterminados y opciones."
 keywords: [init, inicializar, configuración, config.json, proyecto, solidiom]
 locale: es
-maturity: beta
+maturity: ga
 order: 2
 audience: beginner
-translationSourceHash: "f66ed9876099d32ebecadd763d77142cd300fc0fcc492dcd0972fa964d165eb4"
+translationSourceHash: "97798cf9bdae56b9d441ec648fd18d82bd91c5235f2f8a9ef31b562a6605586c"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

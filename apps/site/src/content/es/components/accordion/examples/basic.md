@@ -17,7 +17,7 @@ source:
   export: AccordionExample
   language: tsx
 runnable: true
-translationSourceHash: "22f65eb65229bc7f083749be6fd1dc005c093f28cfa0de0d1b861151bb95a0b5"
+translationSourceHash: "58763d14fbeb2f4d088f0176ffad877a3e334a45f6e5f394e25f2234e0a45f95"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

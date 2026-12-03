@@ -16,7 +16,7 @@ source:
   export: CollapsibleExample
   language: tsx
 runnable: true
-translationSourceHash: "1e24075e3babc0772458978203e308240c30f2315301003201d906a671cefcdb"
+translationSourceHash: "1880e55d653de09ecb7f218e81d4e5e800e271380c5069574ab098decdfc7b83"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

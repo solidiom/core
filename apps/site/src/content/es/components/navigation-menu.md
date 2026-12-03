@@ -4,14 +4,14 @@ title: Navigation Menu
 description: Styled navigation menu component — the recipe wrapper for the css, tailwind, unocss profile(s) using the navigation-menu primitive.
 keywords: [navigation, menu, nav, menu bar, dropdown, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Navigation Menu
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "navigation-menu"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "9279724c2e92432e9b1bf577a8ce359fc5eca62484349246d12146329fc3a010"
+translationSourceHash: "910ea20026ed7abdd812d720c5156e4f9a8ae035eb2195cfd406dfff03da4af8"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -70,4 +70,4 @@ Navigation Menu se renderiza como HTML semántico durante el renderizado en serv
 
 ## Accesibilidad
 
-Navigation Menu delega la accesibilidad a `@solidiom/navigation-menu`. El primitivo implementa el patrón WAI-ARIA navigation menu con navegación por teclado y soporte para lector de pantalla. Consulta el [contrato de accesibilidad del primitivo Navigation Menu](/primitives/navigation-menu/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Navigation Menu delega la accesibilidad a `@solidiom/navigation-menu`. El primitivo implementa el patrón WAI-ARIA navigation menu con navegación por teclado y soporte para lector de pantalla. Consulta el [contrato de accesibilidad del primitivo Navigation Menu](/es/primitives/navigation-menu/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

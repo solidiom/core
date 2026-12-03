@@ -4,12 +4,12 @@ title: Collapsible
 description: Styled collapsible component — the recipe wrapper for the css, tailwind, unocss profile(s) using the collapsible primitive.
 keywords: [collapsible, disclosure, expand, collapse, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Collapsible
 productLayer: component
 status: published
 package: "@solidiom/collapsible"
-translationSourceHash: "e65bf19a03db2b7bf7ba14e518e12f3651de4524c5fab88eb80c242105a3c32e"
+translationSourceHash: "7e22f12d7d2b2bd4dde8836d748a9af0dc61b2f99825ea37a2ff3ffc4fa05480"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -64,4 +64,4 @@ Collapsible se renderiza como HTML semántico durante el renderizado en servidor
 
 ## Accesibilidad
 
-Collapsible delega la accesibilidad a `@solidiom/collapsible`. Consulta el [contrato de accesibilidad del primitivo Collapsible](/primitives/collapsible/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Collapsible delega la accesibilidad a `@solidiom/collapsible`. Consulta el [contrato de accesibilidad del primitivo Collapsible](/es/primitives/collapsible/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

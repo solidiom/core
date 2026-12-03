@@ -4,7 +4,7 @@ title: Virtual List
 description: Styled virtual list component — the recipe wrapper for the css, tailwind, unocss profile(s) using the virtual-list primitive.
 keywords: [virtual-list, virtualization, infinite-scroll, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Virtual List
 productLayer: component
 status: published

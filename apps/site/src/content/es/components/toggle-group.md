@@ -4,12 +4,12 @@ title: Toggle Group
 description: Styled toggle group component — the recipe wrapper for the css, tailwind, unocss profile(s) using the toggle-group primitive.
 keywords: [toggle-group, button-group, segmented, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Toggle Group
 productLayer: component
 status: published
 package: "@solidiom/toggle-group"
-translationSourceHash: "e47b2788ddf9879b9370eaefc0d19db740d94cf8636fb53900cafc8f6debd08e"
+translationSourceHash: "0fccae8ab2fe06136c787c9c59657d354f2a2937b656ea38117ccb53f575a5bf"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -62,4 +62,4 @@ Toggle Group se renderiza como HTML semántico durante el renderizado en servido
 
 ## Accesibilidad
 
-Toggle Group delega la accesibilidad a `@solidiom/toggle-group`. Consulta el [contrato de accesibilidad del primitivo Toggle Group](/primitives/toggle-group/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Toggle Group delega la accesibilidad a `@solidiom/toggle-group`. Consulta el [contrato de accesibilidad del primitivo Toggle Group](/es/primitives/toggle-group/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

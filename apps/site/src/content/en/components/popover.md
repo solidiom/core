@@ -4,7 +4,7 @@ title: Popover
 description: Styled popover component — the recipe wrapper for the css, tailwind, unocss profile(s) using the popover primitive.
 keywords: [component, css, popover, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Popover
 productLayer: component
 status: published

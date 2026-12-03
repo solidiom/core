@@ -4,14 +4,14 @@ title: "Compliance Center"
 description: "Centro de cumplimiento con seguimiento de marcos, evaluación de controles y recopilación de evidencia."
 keywords: [compliance-center, plantilla, inicio, solid, cumplimiento, auditoría, enterprise]
 locale: es
-maturity: beta
+maturity: ga
 product: "Compliance Center"
 productLayer: template
 status: published
 package: "@solidiom/template-compliance-center"
 stack: vite-solid-router
 portfolios: ["enterprise-platform-governance"]
-translationSourceHash: "340a3bc17ebcd858d2428f053ac024322e04063e04c114834f1ff9ae341a88c7"
+translationSourceHash: "33828215863e0795ab3421584abd78a1bd5380efd4af9ac067bad13a9fc7e13d"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

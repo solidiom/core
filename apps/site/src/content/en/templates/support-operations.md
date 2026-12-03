@@ -4,7 +4,7 @@ title: "Support Operations"
 description: "Support operations with ticket queue, knowledge base, and metrics."
 keywords: [support-operations, template, starter, solid, support, tickets, enterprise]
 locale: en
-maturity: beta
+maturity: ga
 product: "Support Operations"
 productLayer: template
 status: published

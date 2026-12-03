@@ -4,7 +4,7 @@ title: "Developer Portal"
 description: "Developer portal with documentation, SDK playground, and app management."
 keywords: [developer-portal, template, starter, solid, developer, sdk, enterprise]
 locale: en
-maturity: beta
+maturity: ga
 product: "Developer Portal"
 productLayer: template
 status: published

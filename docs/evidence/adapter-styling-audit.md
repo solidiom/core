@@ -5,6 +5,10 @@ doc_type: generated
 audience: "Solidiom contributors"
 tags: [adapters, audit, generated]
 lifecycle: current
+maturity: ga
+verified_at: 2026-08-04
+tested_with:
+  - manual review
 ---
 
 # Adapter Styling Audit

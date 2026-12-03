@@ -4,14 +4,14 @@ title: "Billing Portal"
 description: "Portal de facturación con suscripciones, pagos y facturas."
 keywords: [billing-portal, plantilla, inicio, solid, facturacion]
 locale: es
-maturity: beta
+maturity: ga
 product: "Billing Portal"
 productLayer: template
 status: published
 package: "@solidiom/template-billing-portal"
 stack: vite-solid-router
 portfolios: ["balanced-product"]
-translationSourceHash: "e0b2ae65ec9cdcb516630222632741e28e24cbd60f5a7da1a024193129774991"
+translationSourceHash: "eb4bdc76c934647510e98b7e8d3a6dafde12b03497c9bacba6f4304e9f5283b1"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

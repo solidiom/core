@@ -5,6 +5,7 @@ doc_type: plan
 audience: "Solidiom project leads, contributors"
 tags: [solidiom, plan, milestones, library, catalog, production]
 lifecycle: active
+maturity: ga
 authority: canonical status, sequencing, definitions-of-done, defects, queues, counters, and release gates
 volatility: high
 date: 2026-08-08

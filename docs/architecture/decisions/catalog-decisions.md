@@ -5,6 +5,7 @@ doc_type: architecture-decision-record
 audience: "Solidiom project leads, catalog implementers"
 tags: [catalog, components, blocks, registry, decisions]
 lifecycle: accepted
+maturity: ga
 authority: canonical catalog decision rationale
 volatility: low
 ---

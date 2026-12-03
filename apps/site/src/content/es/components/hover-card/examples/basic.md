@@ -16,7 +16,7 @@ source:
   export: HoverCardExample
   language: tsx
   runnable: true
-translationSourceHash: "74e49a7a3163dcfa2c858037b04b826e9d7f6537e4e398cbc300619188bd2e47"
+translationSourceHash: "a0e3386db59ec86ee58a4e0bc42186862ca94cd5e509491bdf2165988dfafb4b"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

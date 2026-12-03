@@ -4,7 +4,7 @@ title: Dialog
 description: Styled dialog component — the recipe wrapper for the css, tailwind, unocss profile(s) using the dialog primitive.
 keywords: [component, css, dialog, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Dialog
 productLayer: component
 status: published

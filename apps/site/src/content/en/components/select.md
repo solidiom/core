@@ -4,7 +4,7 @@ title: Select
 description: Styled select component — the recipe wrapper for the css, tailwind, unocss profile(s) using the select primitive.
 keywords: [component, css, select, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Select
 productLayer: component
 status: published

@@ -23,7 +23,7 @@ status: published
 date: "2026-08-07"
 kind: release
 version: "0.0.1-beta.1"
-translationSourceHash: "beb5fdd0ae0929fcda5488c04da261a72cd01178d42b9f01ee4d344dd37dd182"
+translationSourceHash: "9cec59db4dd3745bec14ffcb8cb431b111b187ebdb8a0bcd9fcba51052cec847"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

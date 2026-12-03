@@ -4,14 +4,14 @@ title: "Settings Portal"
 description: "Portal de configuración con cuenta, notificaciones y zona de peligro."
 keywords: [settings-portal, plantilla, inicio, solid, configuracion]
 locale: es
-maturity: beta
+maturity: ga
 product: "Settings Portal"
 productLayer: template
 status: published
 package: "@solidiom/template-settings-portal"
 stack: vite-solid-router
 portfolios: ["balanced-product"]
-translationSourceHash: "e76a9d5819cfcb1efd17adb4e5c95eaf69ea3208d1bc8159e8f5ea7e448b6c99"
+translationSourceHash: "099aa9befa411ea0cd3b8f84413a253926dd7fc59974dcbd02473aadb7c21a2b"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

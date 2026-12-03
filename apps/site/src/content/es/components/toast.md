@@ -4,14 +4,14 @@ title: Toast
 description: Styled toast component — the recipe wrapper for the css, tailwind, unocss profile(s) using the toast primitive.
 keywords: [component, css, tailwind, toast, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Toast
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "toast"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "bd3b6c7196077c92b57df1d2bad84d4cfd11095546db7d0571ce1493bcefc74d"
+translationSourceHash: "b5b8de458b96868ae174fb4b8656b7a3975e74e82b0b78892c2baaed52a319fd"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -59,4 +59,4 @@ Toast se renderiza como HTML semántico durante el renderizado en servidor. El c
 
 ## Accesibilidad
 
-Toast delega la accesibilidad a `@solidiom/toast`. Consulta el [contrato de accesibilidad del primitivo Toast](/primitives/toast/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Toast delega la accesibilidad a `@solidiom/toast`. Consulta el [contrato de accesibilidad del primitivo Toast](/es/primitives/toast/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

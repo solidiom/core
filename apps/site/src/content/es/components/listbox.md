@@ -4,12 +4,12 @@ title: Listbox
 description: Styled listbox component — the recipe wrapper for the css, tailwind, unocss profile(s) using the listbox primitive.
 keywords: [listbox, list, selection, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Listbox
 productLayer: component
 status: published
 package: "@solidiom/listbox"
-translationSourceHash: "9efab80c0f35ad278872f75d0ea3210afd707f1270b61993ee3d7cc06e5bfeaf"
+translationSourceHash: "1a20c58c73536fd6ce070577fd1e9e5c038c6151c5fe9bd22854669ae400a20c"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -69,4 +69,4 @@ Listbox se renderiza como HTML semántico durante el renderizado en servidor. El
 
 ## Accesibilidad
 
-Listbox delega la accesibilidad a `@solidiom/listbox`. Consulta el [contrato de accesibilidad del primitivo Listbox](/primitives/listbox/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Listbox delega la accesibilidad a `@solidiom/listbox`. Consulta el [contrato de accesibilidad del primitivo Listbox](/es/primitives/listbox/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

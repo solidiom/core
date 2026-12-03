@@ -5,6 +5,7 @@ doc_type: operations
 audience: "Solidiom operations engineers"
 tags: [operations, deployment, rehearsal, OPS-005]
 lifecycle: current
+maturity: ga
 date: 2026-08-07
 ---
 

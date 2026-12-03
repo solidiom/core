@@ -4,14 +4,14 @@ title: Kbd
 description: Styled keyboard display component — the recipe wrapper for the css, tailwind, unocss profile(s) using the kbd primitive.
 keywords: [kbd, keyboard, shortcut, display, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Kbd
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "kbd"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "6d13e46f0787425396cb3eb5898038bdd9abf0ad8ab22cabef7fa40fa7c6ec9f"
+translationSourceHash: "ef5ddda5cf2aa768e2b1836444744063a3fffb53b8de900a19d2850186903a37"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -59,4 +59,4 @@ Kbd se renderiza como HTML semántico durante el renderizado en servidor. La cap
 
 ## Accesibilidad
 
-Kbd delega la accesibilidad a `@solidiom/kbd`. El primitivo utiliza el elemento nativo `<kbd>` para el significado semántico integrado de entrada de teclado. Consulta el [contrato de accesibilidad del primitivo Kbd](/primitives/kbd/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Kbd delega la accesibilidad a `@solidiom/kbd`. El primitivo utiliza el elemento nativo `<kbd>` para el significado semántico integrado de entrada de teclado. Consulta el [contrato de accesibilidad del primitivo Kbd](/es/primitives/kbd/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

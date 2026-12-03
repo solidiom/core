@@ -25,7 +25,7 @@ status: published
 date: "2026-08-07"
 kind: release
 version: "0.0.1-ga"
-translationSourceHash: "7b11de3a3b16bf796d1ae4643e0d683a5b444771ddd455558f9aa13e70c1eaf6"
+translationSourceHash: "71a0694c1cc6130dfb68f934c1a62376e6f65d817d1e3d59a650c32ef473a753"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-22"
@@ -122,7 +122,7 @@ npm update @solidiom/*
 
 ## Limitaciones Conocidas
 
-Solid 2.0.0-beta.26 es la dependencia subyacente y no es GA. Sin garantías de semver hasta v1.0 estable (Fase 4). La cobertura completa de TA (NVDA, JAWS, TalkBack), el playground interactivo, la analítica y el boletín están diferidos a hitos posteriores. Consulta la página de [Limitaciones](/articles/limitations) para más detalles.
+Solidiom 1.0.0 funciona sobre Solid 2 estable (`solid-js` / `@solidjs/web` 2.0.4) y respeta el versionado semántico a partir de esta versión. La cobertura completa de tecnología de asistencia más allá de la matriz automatizada y muestreada, el playground interactivo, la analítica y el boletín siguen como trabajo abierto en GitHub. Consulta la página de [Limitaciones](/es/blog/limitations/) para más detalles.
 
 ## Retroalimentación
 

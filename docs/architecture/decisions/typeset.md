@@ -6,6 +6,7 @@ doc_type: decision
 audience: "Solidiom maintainers, recipe authors, application authors"
 tags: [typeset, prose, recipes, typography, architecture]
 lifecycle: current
+maturity: ga
 authority: canonical
 volatility: low
 date: 2026-08-03

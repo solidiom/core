@@ -5,6 +5,10 @@ doc_type: reference
 audience: "Solidiom contributors, accessibility reviewers"
 tags: [accessibility, keyboard, audit]
 lifecycle: current
+maturity: ga
+verified_at: 2026-08-07
+tested_with:
+  - voiceover
 ---
 
 > **Purpose:** Records keyboard navigation audit results for every public Solidiom primitive.

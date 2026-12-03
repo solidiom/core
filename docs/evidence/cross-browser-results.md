@@ -1,3 +1,17 @@
+---
+id: cross-browser-results
+title: "Cross-Browser Test Results"
+doc_type: evidence
+audience: Solidiom contributors, QA
+tags: [evidence, cross-browser, playwright, qa]
+lifecycle: current
+maturity: ga
+date: 2026-08-07
+verified_at: 2026-08-07
+tested_with:
+  - vitest
+---
+
 # Cross-Browser Test Results
 
 Generated: 2026-08-07

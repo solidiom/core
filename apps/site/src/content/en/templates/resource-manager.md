@@ -4,7 +4,7 @@ title: "Resource Manager"
 description: "Resource manager with list, detail, and creation views."
 keywords: [resource-manager, template, starter, solid, resources, enterprise]
 locale: en
-maturity: beta
+maturity: ga
 product: "Resource Manager"
 productLayer: template
 status: published

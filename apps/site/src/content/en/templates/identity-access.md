@@ -4,7 +4,7 @@ title: "Identity & Access"
 description: "Identity and access management with users, roles, and sessions."
 keywords: [identity-access, template, starter, solid, iam, users, roles, enterprise]
 locale: en
-maturity: beta
+maturity: ga
 product: "Identity & Access"
 productLayer: template
 status: published

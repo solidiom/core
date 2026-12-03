@@ -4,7 +4,7 @@ title: "Documentation Site"
 description: "Documentation and product site with docs reader, API reference, and guides."
 keywords: [documentation-site, template, starter, solid, docs, api, guides]
 locale: en
-maturity: beta
+maturity: ga
 product: "Documentation Site"
 productLayer: template
 status: published

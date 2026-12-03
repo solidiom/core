@@ -4,7 +4,7 @@ title: "Audit Log"
 description: "Audit log viewer with event stream, filters, and export."
 keywords: [audit-log, template, starter, solid, audit, compliance, enterprise]
 locale: en
-maturity: beta
+maturity: ga
 product: "Audit Log"
 productLayer: template
 status: published

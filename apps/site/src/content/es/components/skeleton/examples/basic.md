@@ -17,7 +17,7 @@ source:
   export: SkeletonExample
   language: tsx
 runnable: true
-translationSourceHash: "ee785ae3aab590816c891168cf10dfe626d0ffff4c881473098a39ec48790cb6"
+translationSourceHash: "4a115b43976320d3505523f303d72843805d372fd07672c5bd6973c143377f65"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

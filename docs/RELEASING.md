@@ -1,3 +1,14 @@
+---
+id: releasing
+title: "Releasing"
+doc_type: guide
+audience: Solidiom maintainers, release engineers
+tags: [release, publishing, npm]
+lifecycle: current
+maturity: ga
+date: 2026-12-03
+---
+
 # Releasing
 
 Solidiom uses a **two-step release model** so that a publish run never mutates

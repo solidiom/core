@@ -4,6 +4,14 @@ title: "Beta Accessibility Evidence Index"
 doc_type: evidence
 tags: [accessibility, beta, evidence, C8]
 lifecycle: current
+maturity: ga
+verified_at: 2026-08-07
+tested_with:
+  - jaws
+  - nvda
+  - talkback
+  - voiceover
+audience: Solidiom contributors, accessibility reviewers
 ---
 
 > This evidence index is a historical Beta 1 snapshot. It documents the 52-primitive/30-component release surface at that time; it is not a current catalog inventory. Use `registry/index.json` and the current package metadata for present-day counts.

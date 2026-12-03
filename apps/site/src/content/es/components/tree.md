@@ -4,12 +4,12 @@ title: Tree
 description: Styled tree component — the recipe wrapper for the css, tailwind, unocss profile(s) using the tree primitive.
 keywords: [tree, treeview, hierarchy, file-explorer, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Tree
 productLayer: component
 status: published
 package: "@solidiom/tree"
-translationSourceHash: "b1a283b647b0e75dea341e0bbb49cda75502ac77648a6c1fc4d905eecab03bf9"
+translationSourceHash: "c936b5c4d2a67b759acadda6a4f56bc36e47940ae3d9550386cd25060494b8f6"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -70,4 +70,4 @@ Tree se renderiza como HTML semántico durante el renderizado en servidor. El co
 
 ## Accesibilidad
 
-Tree delega la accesibilidad a `@solidiom/tree`. Consulta el [contrato de accesibilidad del primitivo Tree](/primitives/tree/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Tree delega la accesibilidad a `@solidiom/tree`. Consulta el [contrato de accesibilidad del primitivo Tree](/es/primitives/tree/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

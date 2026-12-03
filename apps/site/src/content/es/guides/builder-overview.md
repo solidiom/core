@@ -13,10 +13,10 @@ keywords:
   - exportar
   - compartir
 locale: es
-maturity: beta
+maturity: ga
 order: 9
 audience: beginner
-translationSourceHash: "7acd2d655551ace500058822d296e5dfb8dbdea262ae3cf697dd0179a564328d"
+translationSourceHash: "40d256a49f2626fe1a984bbdd93fa19396b6080da688833667207076d5b1b4a0"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -83,7 +83,7 @@ Genera una URL compartible que codifica tu tema. La URL usa codificación base64
 
 ## Privacidad
 
-El builder no envía valores de tema, colores ni contenido generado por el usuario a ningún servidor. Los analíticas rastrean solo eventos categóricos (abierto, formato exportado, compartido) sin datos de formulario libre. Consulta la [página de privacidad](/es/privacy) para más detalles.
+El builder no envía valores de tema, colores ni contenido generado por el usuario a ningún servidor. Los analíticas rastrean solo eventos categóricos (abierto, formato exportado, compartido) sin datos de formulario libre. Consulta la [página de privacidad](/es/privacy/) para más detalles.
 
 ## Limitaciones
 
@@ -102,4 +102,4 @@ Los temas usan un esquema versionado (`contentSchemaVersion`). La versión actua
 - El JSON exportado incluye la versión del esquema para compatibilidad futura.
 - El builder soporta migrar entre versiones de esquema cuando se define una cadena de migración.
 
-Para la especificación técnica completa, consulta el [Theme Contract](/es/docs/contracts/theme-contract).
+Para la especificación técnica completa, consulta el [Theme Contract](/es/themes/builder/).

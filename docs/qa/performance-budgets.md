@@ -5,6 +5,7 @@ doc_type: reference
 audience: "Solidiom contributors, QA, platform engineers"
 tags: [performance, bundle, budgets, lighthouse, qa]
 lifecycle: active
+maturity: ga
 date: 2026-08-07
 ---
 

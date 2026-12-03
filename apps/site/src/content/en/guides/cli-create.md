@@ -10,7 +10,7 @@ keywords:
   - vite
   - tanstack
 locale: en
-maturity: beta
+maturity: ga
 order: 4
 audience: beginner
 ---

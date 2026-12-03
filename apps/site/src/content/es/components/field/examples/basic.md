@@ -17,7 +17,7 @@ source:
   export: FieldExample
   language: tsx
   runnable: true
-translationSourceHash: "1a851ac24229b111d236019b4b59cad5a56b4a23d321484f004bdfcefed3c90f"
+translationSourceHash: "2063338b6e0d015b3b5695e8d59fc22ee9743d5f772f3915ad23819dcabd1de9"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

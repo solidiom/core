@@ -4,7 +4,7 @@ title: Toggle
 description: Styled toggle component — the recipe wrapper for the css, tailwind, unocss profile(s) using the toggle primitive.
 keywords: [toggle, button, pressed, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Toggle
 productLayer: component
 status: published

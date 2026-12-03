@@ -10,7 +10,7 @@ keywords:
   - registry
   - integrity
 locale: en
-maturity: beta
+maturity: ga
 order: 6
 audience: advanced
 ---

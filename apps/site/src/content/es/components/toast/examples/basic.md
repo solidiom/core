@@ -17,7 +17,7 @@ source:
   export: ToastExample
   language: tsx
   runnable: true
-translationSourceHash: "47f9dd953876bc6de5923d825f0f76d8c093322a9397df3038ff4982c8c7faa2"
+translationSourceHash: "fb35c316f93d8e3aaa26481e0f7a878fc6eab5b852d007a878248183a98b56e0"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

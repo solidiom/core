@@ -4,14 +4,14 @@ title: "Audit Log"
 description: "Visor de log de auditoría con flujo de eventos, filtros y exportación."
 keywords: [audit-log, plantilla, inicio, solid, auditoría, cumplimiento, enterprise]
 locale: es
-maturity: beta
+maturity: ga
 product: "Audit Log"
 productLayer: template
 status: published
 package: "@solidiom/template-audit-log"
 stack: vite-solid-router
 portfolios: ["enterprise-platform-governance"]
-translationSourceHash: "6555ce5ce4c7db5ea2344f7a385a8af182e8f931deaba14d2bab3037d63a8df7"
+translationSourceHash: "5164ce00c6e1ae1a36e17b32ddeeba52373bbced6ea29faf1d99638626791469"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

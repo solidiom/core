@@ -16,7 +16,7 @@ source:
   export: SliderExample
   language: tsx
 runnable: true
-translationSourceHash: "825cbf13ebef839d112af7342037d206b7ae8ecad49cf8bc5ce0f2fcaa07343e"
+translationSourceHash: "47dd2f5c8ca78406a7b945c2263a5fd0f3e693245b6f7e7041d48c49b671665f"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

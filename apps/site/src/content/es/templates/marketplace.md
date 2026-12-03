@@ -4,14 +4,14 @@ title: "Marketplace"
 description: "Marketplace multi-vendedor con navegación, panel de vendedor y detalle de listado."
 keywords: [marketplace, plantilla, inicio, solid, ecommerce, vendedores, listados]
 locale: es
-maturity: beta
+maturity: ga
 product: "Marketplace"
 productLayer: template
 status: published
 package: "@solidiom/template-marketplace"
 stack: vite-solid-router
 portfolios: ["balanced-product"]
-translationSourceHash: "d53cdd0bd361517e638dbc1b6baeaf5ad24e8b0119c6bfd4495a2f6fe0271b53"
+translationSourceHash: "6194e0540dab9a95d1d3aa32b5e400235a25d6a56abe7be1807bfafe5a39f76b"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -4,7 +4,7 @@ title: "Multi-tenant Admin"
 description: "Multi-tenant admin with team management, RBAC, and audit logging."
 keywords: [multi-tenant-admin, template, starter, solid, admin, enterprise]
 locale: en
-maturity: beta
+maturity: ga
 product: "Multi-tenant Admin"
 productLayer: template
 status: published

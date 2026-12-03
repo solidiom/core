@@ -58,6 +58,11 @@ jobs:
         with:
           persist-credentials: false
       - uses: ./.github/actions/setup
+      # Non-blocking until the GA documentation rewrite drives the 91-baseline
+      # to zero, then drop `continue-on-error` to make links a hard gate.
+      # Punch list: pnpm run docs:links ; baseline in artifacts/docs-links-baseline.json
+      - run: pnpm run docs:links
+        continue-on-error: true
       - run: pnpm --filter @solidiom/site check
       - run: pnpm --filter @solidiom/site run boundaries
       - run: pnpm --filter @solidiom/site run i18n:validate

@@ -4,14 +4,14 @@ title: "AI Operations"
 description: "Operaciones de IA con monitoreo de modelos, despliegues y seguimiento de costos."
 keywords: [ai-operations, plantilla, inicio, solid, mlops, monitoreo, enterprise]
 locale: es
-maturity: beta
+maturity: ga
 product: "AI Operations"
 productLayer: template
 status: published
 package: "@solidiom/template-ai-operations"
 stack: vite-solid-router
 portfolios: ["enterprise-platform-governance"]
-translationSourceHash: "43b1fc816553066efd2e606a307e0f033abc2f0465599aac2d300b1c8bf2569c"
+translationSourceHash: "7d5a3d9cd5e85edde4f21a6df43e25286737abcaf2200c89fc6fb935fce070ec"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

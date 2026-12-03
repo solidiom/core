@@ -4,12 +4,12 @@ title: Carousel
 description: Styled carousel component — the recipe wrapper for the css, tailwind, unocss profile(s) using the carousel primitive.
 keywords: [carousel, slider, slideshow, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Carousel
 productLayer: component
 status: published
 package: "@solidiom/carousel"
-translationSourceHash: "0c7667be4acb9c7c24692c2e03f02393339327a857abd29489d5fa4942430e57"
+translationSourceHash: "b83c5bed6487e31bd10bfd3c9254bdc814fd655424691201d6b5839bc312e05e"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -70,4 +70,4 @@ Carousel se renderiza como HTML semántico durante el renderizado en servidor. E
 
 ## Accesibilidad
 
-Carousel delega la accesibilidad a `@solidiom/carousel`. Consulta el [contrato de accesibilidad del primitivo Carousel](/primitives/carousel/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Carousel delega la accesibilidad a `@solidiom/carousel`. Consulta el [contrato de accesibilidad del primitivo Carousel](/es/primitives/carousel/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

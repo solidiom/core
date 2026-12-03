@@ -4,14 +4,14 @@ title: Command Palette
 description: Styled command palette component — the recipe wrapper for the css, tailwind, unocss profile(s) using the command-palette primitive.
 keywords: [command, palette, kbd, shortcut, search, overlay, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Command Palette
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "command-palette"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "ce37746eba1d1985027bdf0d3260faa679046f465973e0bee1901d57d48c4307"
+translationSourceHash: "efd07f59dcd482d74cad4d3788d174add5fea364de5e1c77344b3fdae99d2674"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -71,4 +71,4 @@ Command Palette se renderiza como HTML semántico durante el renderizado en serv
 
 ## Accesibilidad
 
-Command Palette delega la accesibilidad a `@solidiom/command-palette`. El primitivo implementa el patrón WAI-ARIA combobox/listbox con navegación por teclado y soporte para lector de pantalla. Consulta el [contrato de accesibilidad del primitivo Command Palette](/primitives/command-palette/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Command Palette delega la accesibilidad a `@solidiom/command-palette`. El primitivo implementa el patrón WAI-ARIA combobox/listbox con navegación por teclado y soporte para lector de pantalla. Consulta el [contrato de accesibilidad del primitivo Command Palette](/es/primitives/command-palette/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

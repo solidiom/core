@@ -8,7 +8,7 @@ maturity: draft
 product: "Solidiom"
 productLayer: page
 status: draft
-translationSourceHash: "7b99aef8aea68d83717cf6818d7c4c8696ace3e381d0bfd0b012bc37b26b17be"
+translationSourceHash: "c5be8b90d5d189cba4b25ae6fea46c31935b981479e1969b16c77ceba9fc3ecd"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -97,4 +97,4 @@ Si encuentras una barrera de accesibilidad en Solidiom:
 
 - [Referencia Rápida WCAG 2.2](https://www.w3.org/WAI/WCAG22/quickref/)
 - [Guía de Prácticas de Autoría WAI-ARIA](https://www.w3.org/WAI/ARIA/apg/)
-- [Nuestra auditoría WCAG completa](/docs/qa/wcag-2.2-aa-audit.md)
+- [Nuestra auditoría WCAG completa](/es/accessibility/)

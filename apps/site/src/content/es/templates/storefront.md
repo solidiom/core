@@ -4,14 +4,14 @@ title: "Storefront"
 description: "Tienda en línea con catálogo de productos, carrito y checkout."
 keywords: [storefront, plantilla, inicio, solid, ecommerce, comercio, tienda]
 locale: es
-maturity: beta
+maturity: ga
 product: "Storefront"
 productLayer: template
 status: published
 package: "@solidiom/template-storefront"
 stack: vite-solid-router
 portfolios: ["balanced-product"]
-translationSourceHash: "47f7905c7b106610298ece72e03f3775058005c89f223b6d18c6063d47d5fb12"
+translationSourceHash: "75cb2631ddf6044bf2ce221f6a96f26ece06b10af7879b0103d7c372171b880a"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

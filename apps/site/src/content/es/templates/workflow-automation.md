@@ -4,14 +4,14 @@ title: "Workflow Automation"
 description: "Automatización de flujos de trabajo con diseñador visual, historial de ejecución e integraciones."
 keywords: [workflow-automation, plantilla, inicio, solid, flujos, automatización, enterprise]
 locale: es
-maturity: beta
+maturity: ga
 product: "Workflow Automation"
 productLayer: template
 status: published
 package: "@solidiom/template-workflow-automation"
 stack: vite-solid-router
 portfolios: ["enterprise-platform-governance"]
-translationSourceHash: "40373a060f98405cfe9781708bccf4f9debdcf9defcff28b05efff950a856fab"
+translationSourceHash: "327c3024b947772c70a8bc1dbe79577fdf3d2cc48f4f52a1b0bf1459827c4640"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

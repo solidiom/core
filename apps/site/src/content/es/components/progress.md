@@ -4,14 +4,14 @@ title: Progress
 description: Indicador de progreso lineal con modos determinista e indeterminado.
 keywords: [progress, indicator, loading, determinate, indeterminate, bar]
 locale: es
-maturity: beta
+maturity: ga
 product: Progress
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "progress"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "5ec86277da1b094f45d35755c505946ab7ea579d66e2e30d64911afcf8d00315"
+translationSourceHash: "ee48b54412aaf6441070500cebb9a8434006e5439e115533b7b58621e38bfbb9"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -67,4 +67,4 @@ Progress se renderiza como elementos HTML semánticos `<div>` con `role="progres
 
 ## Accesibilidad
 
-Progress delega la accesibilidad a `@solidiom/progress`. El primitivo se renderiza con los atributos `role="progressbar"`, `aria-valuenow`, `aria-valuemin` y `aria-valuemax`. El envoltorio no añade cambios de comportamiento que afecten la accesibilidad. Consulta el [contrato de accesibilidad del primitivo Progress](/primitives/progress/accessibility/) para el contrato completo de ARIA.
+Progress delega la accesibilidad a `@solidiom/progress`. El primitivo se renderiza con los atributos `role="progressbar"`, `aria-valuenow`, `aria-valuemin` y `aria-valuemax`. El envoltorio no añade cambios de comportamiento que afecten la accesibilidad. Consulta el [contrato de accesibilidad del primitivo Progress](/es/primitives/progress/accessibility/) para el contrato completo de ARIA.

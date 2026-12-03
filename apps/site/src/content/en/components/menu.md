@@ -4,7 +4,7 @@ title: Menu
 description: Styled menu component — the recipe wrapper for the css, tailwind, unocss profile(s) using the menu primitive.
 keywords: [component, css, menu, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Menu
 productLayer: component
 status: published

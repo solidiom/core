@@ -4,7 +4,7 @@ title: "Compliance Center"
 description: "Compliance center with framework tracking, control assessments, and evidence."
 keywords: [compliance-center, template, starter, solid, compliance, audit, enterprise]
 locale: en
-maturity: beta
+maturity: ga
 product: "Compliance Center"
 productLayer: template
 status: published

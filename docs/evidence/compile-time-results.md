@@ -5,6 +5,10 @@ doc_type: generated
 audience: "Solidiom contributors"
 tags: [build, compile-time, performance, generated]
 lifecycle: current
+maturity: ga
+verified_at: 2026-07-22
+tested_with:
+  - manual review
 ---
 
 # Compile-Time Optimization Results

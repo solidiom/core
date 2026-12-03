@@ -4,7 +4,7 @@ title: TanStack Start Solid
 description: "Starter template for tanstack start solid projects."
 keywords: [tanstack-start-solid, template, starter, solid]
 locale: en
-maturity: beta
+maturity: ga
 product: TanStack Start Solid
 productLayer: template
 status: published

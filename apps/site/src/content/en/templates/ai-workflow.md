@@ -4,7 +4,7 @@ title: "AI Workflow"
 description: "AI workflow automation with pipeline builder, model registry, and execution logs."
 keywords: [ai-workflow, template, starter, solid, ai, pipelines, automation]
 locale: en
-maturity: beta
+maturity: ga
 product: "AI Workflow"
 productLayer: template
 status: published

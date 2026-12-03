@@ -4,12 +4,12 @@ title: Drawer
 description: Styled drawer component — the recipe wrapper for the css, tailwind, unocss profile(s) using the drawer primitive.
 keywords: [drawer, panel, slide, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Drawer
 productLayer: component
 status: published
 package: "@solidiom/drawer"
-translationSourceHash: "4dc6ac5f24d156196ca5274be81ef8ac8ebe3ac181d4f9029576469db5eadcb2"
+translationSourceHash: "59705cee8b7ab29d0235297c4086bb95dd9252116340548dbb81938186425141"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -75,4 +75,4 @@ Drawer se renderiza como HTML semántico durante el renderizado en servidor. El 
 
 ## Accesibilidad
 
-Drawer delega la accesibilidad a `@solidiom/drawer`. Consulta el [contrato de accesibilidad del primitivo Drawer](/primitives/drawer/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Drawer delega la accesibilidad a `@solidiom/drawer`. Consulta el [contrato de accesibilidad del primitivo Drawer](/es/primitives/drawer/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

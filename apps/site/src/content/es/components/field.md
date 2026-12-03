@@ -4,14 +4,14 @@ title: Field
 description: Form field wrapper with label, control, description, and error message styling.
 keywords: [field, form, label, validation, error]
 locale: es
-maturity: beta
+maturity: ga
 product: Field
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "field"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "f8fb9242d51121e57cd018209de129d556bf82eb45a44e7d529363b5d8f7235f"
+translationSourceHash: "d43bdbe774cc2ba7fa29af9352ff0ac9fee92c0b4b0a673b769077972615df33"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -77,4 +77,4 @@ Field se renderiza como elementos HTML semánticos `<div>` y `<label>` durante e
 
 ## Accesibilidad
 
-Field delega la accesibilidad a `@solidiom/field`. El primitivo automáticamente cablea relaciones ARIA entre etiqueta, control, descripción y elementos de error usando `createFormControl` desde `@solidiom/runtime`. Los mensajes de error se renderizan con `role="alert"` y `aria-live="assertive"` para anuncios del lector de pantalla. Consulta el [contrato de accesibilidad del primitivo Field](/primitives/field/accessibility/) para el contrato completo de teclado, foco y ARIA.
+Field delega la accesibilidad a `@solidiom/field`. El primitivo automáticamente cablea relaciones ARIA entre etiqueta, control, descripción y elementos de error usando `createFormControl` desde `@solidiom/runtime`. Los mensajes de error se renderizan con `role="alert"` y `aria-live="assertive"` para anuncios del lector de pantalla. Consulta el [contrato de accesibilidad del primitivo Field](/es/primitives/field/accessibility/) para el contrato completo de teclado, foco y ARIA.

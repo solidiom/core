@@ -4,7 +4,7 @@ title: Command Palette
 description: Styled command palette component — the recipe wrapper for the css, tailwind, unocss profile(s) using the command-palette primitive.
 keywords: [command-palette, command, search, modal, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Command Palette
 productLayer: component
 status: published

@@ -9,7 +9,7 @@ keywords:
   - config.json
   - policy.json
 locale: en
-maturity: beta
+maturity: ga
 order: 2
 audience: beginner
 ---

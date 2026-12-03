@@ -4,14 +4,14 @@ title: TanStack Start Solid
 description: "Plantilla de inicio para proyectos tanstack start solid."
 keywords: [tanstack-start-solid, plantilla, inicio, solid]
 locale: es
-maturity: beta
+maturity: ga
 product: TanStack Start Solid
 productLayer: template
 status: published
 package: "@solidiom/template-tanstack-start-solid"
 stack: tanstack-start-solid
 portfolios: ["balanced-product"]
-translationSourceHash: "9027772860fe3979331922422aedd74205e3d88b2899d66ae7d66838079a8b9b"
+translationSourceHash: "a1865736a24889b102194323b3c455c341cfefb5cf2d93b4258107748e8fd0c4"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -4,7 +4,7 @@ title: Collapsible
 description: Styled collapsible component — the recipe wrapper for the css, tailwind, unocss profile(s) using the collapsible primitive.
 keywords: [collapsible, disclosure, expand, collapse, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Collapsible
 productLayer: component
 status: published

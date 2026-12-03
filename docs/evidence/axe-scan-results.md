@@ -5,6 +5,13 @@ doc_type: reference
 audience: "Solidiom contributors, accessibility reviewers"
 tags: [accessibility, axe, automated-testing]
 lifecycle: current
+maturity: ga
+verified_at: 2026-07-27
+tested_with:
+  - axe-core 4.10.2
+  - jaws
+  - nvda
+  - talkback
 ---
 
 > **Purpose:** Records axe-core results emitted by the executable browser suite. This report is rejected when the underlying result artifact is incomplete, duplicated, malformed, or contains violations.

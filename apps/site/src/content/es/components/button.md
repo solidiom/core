@@ -4,14 +4,14 @@ title: Button
 description: Styled button component — the recipe wrapper for the css, tailwind, unocss profile(s) using the button primitive.
 keywords: [button, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Button
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "button"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "eed1b4e427b1de8673e34c0c53eb7ffe2ddadea9b8e198971a3d70126a37f2ac"
+translationSourceHash: "64a445bfca43599af36bb27bb9f5da7314e5231901f8b69541412bc01bf51d4e"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -59,4 +59,4 @@ Button se renderiza como HTML semántico durante el renderizado en servidor. El 
 
 ## Accesibilidad
 
-Button delega la accesibilidad a `@solidiom/button`. Consulta el [contrato de accesibilidad del primitivo Button](/primitives/button/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Button delega la accesibilidad a `@solidiom/button`. Consulta el [contrato de accesibilidad del primitivo Button](/es/primitives/button/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

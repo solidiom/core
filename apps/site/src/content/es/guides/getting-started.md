@@ -4,11 +4,11 @@ title: "Getting Started"
 description: "Install Solidiom and create your first project in under 5 minutes."
 keywords: [getting-started, install, quickstart, tutorial, guide]
 locale: es
-maturity: beta
+maturity: ga
 product: "Solidiom"
 productLayer: guide
 status: draft
-translationSourceHash: "a94327207e59b42d9deebce3cf37abc9641eaa28a9097ef985b9106a237200f8"
+translationSourceHash: "881e553490843db74fd29b8cd854f12b2b2ce06b4af902781214f87979512b14"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -39,7 +39,7 @@ Solidiom incluye 31 plantillas en dos portafolios:
 - **Balanced Product** — Dashboards SaaS, flujos de autenticación, facturación, gestión de contenido
 - **Enterprise** — IAM, registros de auditoría, cumplimiento, gestión de API, seguridad
 
-Explora todas las plantillas en [/templates/](/templates/).
+Explora todas las plantillas en [/templates/](/es/templates/).
 
 ## Agregar componentes
 
@@ -77,7 +77,7 @@ Temas disponibles en el paquete: Solidiom Default, Ocean, Forest, Slate y Aurora
 
 ## Siguientes pasos
 
-- [Explorar primitivos](/primitives/) — 86 bloques de construcción headless
-- [Explorar componentes](/components/) — 32 componentes del catálogo con estilos
-- [Constructor de temas](/themes/builder/) — editor visual de temas
-- [Referencia del CLI](/guides/cli-overview/) — documentación completa de comandos
+- [Explorar primitivos](/es/primitives/) — 86 bloques de construcción headless
+- [Explorar componentes](/es/components/) — 32 componentes del catálogo con estilos
+- [Constructor de temas](/es/themes/builder/) — editor visual de temas
+- [Referencia del CLI](/es/guides/cli-overview/) — documentación completa de comandos

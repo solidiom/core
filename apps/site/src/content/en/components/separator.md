@@ -4,7 +4,7 @@ title: Separator
 description: Headless separator primitive for horizontal or vertical dividers.
 keywords: [separator, divider, primitive, accessibility]
 locale: en
-maturity: beta
+maturity: ga
 product: Separator
 productLayer: component
 status: published

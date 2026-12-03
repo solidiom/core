@@ -11,7 +11,7 @@ keywords:
   - registry mirror
   - lockfile
 locale: en
-maturity: beta
+maturity: ga
 order: 8
 audience: intermediate
 ---

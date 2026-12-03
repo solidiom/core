@@ -4,14 +4,14 @@ title: Avatar
 description: Styled avatar component — the recipe wrapper for the css, tailwind, unocss profile(s) using the avatar primitive.
 keywords: [avatar, image, user, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Avatar
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "avatar"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "f96835a6c7e72959c4a75f87aeedfcc80758ab50cbb2fdd033d19fc0ac0dcb96"
+translationSourceHash: "5f95cee5a4b75f18380f6190618552f9822c13a87e55a6451e2ca8d74c5a70e2"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -61,4 +61,4 @@ Avatar se renderiza como HTML semántico durante el renderizado en servidor. El 
 
 ## Accesibilidad
 
-Avatar delega la accesibilidad a `@solidiom/avatar`. Consulta el [contrato de accesibilidad del primitivo Avatar](/primitives/avatar/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Avatar delega la accesibilidad a `@solidiom/avatar`. Consulta el [contrato de accesibilidad del primitivo Avatar](/es/primitives/avatar/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

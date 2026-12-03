@@ -38,6 +38,7 @@ run = "pnpm run registry:build"
 [tasks."site:validate"]
 description = "Run the local equivalent of CI site validation and build"
 run = [
+  "pnpm run docs:links",
   "pnpm --filter @solidiom/site check",
   "pnpm --filter @solidiom/site run boundaries",
   "pnpm --filter @solidiom/site run i18n:validate",
@@ -50,6 +51,14 @@ run = [
 [tasks."i18n:validate"]
 description = "Validate site translations"
 run = "pnpm --filter @solidiom/site run i18n:validate"
+
+[tasks."docs:links"]
+description = "Check documentation links on both doc surfaces (repo docs + published site routes)"
+run = "pnpm run docs:links"
+
+[tasks."docs:contract"]
+description = "Check only the doc metadata contract (fast pre-commit check)"
+run = "pnpm run docs:contract"
 
 [tasks."dev:site"]
 description = "Start the site development server"

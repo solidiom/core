@@ -1,3 +1,14 @@
+---
+id: solid2-stable-transition-plan
+title: "Solid 2 Stable Transition — Upgrade All Components to Solid 2.0.0+"
+doc_type: plan
+audience: Solidiom contributors and maintainers
+tags: [plan, solid-2, migration]
+lifecycle: active
+maturity: ga
+date: 2026-12-03
+---
+
 # Solid 2 Stable Transition — Upgrade All Components to Solid 2.0.0+
 
 > **Execution**: Before starting implementation, complete the DeepPlan

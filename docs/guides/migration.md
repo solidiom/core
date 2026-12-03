@@ -5,6 +5,7 @@ doc_type: guide
 audience: "developers"
 tags: [migration, CUT-005]
 lifecycle: current
+maturity: ga
 date: 2026-08-07
 ---
 

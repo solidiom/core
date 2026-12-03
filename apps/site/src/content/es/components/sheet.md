@@ -4,14 +4,14 @@ title: Sheet
 description: Styled sheet component — the recipe wrapper for the css, tailwind, unocss profile(s) using the sheet primitive.
 keywords: [sheet, drawer, overlay, dialog, slide, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Sheet
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "sheet"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "055624387439b293dbd372a467a61d24fbe2ace828bcba4e4c3f811aecc806a6"
+translationSourceHash: "fec33fd1883f6c7bca161dce327d18a9e0a1dfcbc697210c80050d0953ddaa70"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -71,4 +71,4 @@ Sheet se renderiza como HTML semántico durante el renderizado en servidor. La c
 
 ## Accesibilidad
 
-Sheet delega la accesibilidad a `@solidiom/sheet`. El primitivo implementa aislamiento modal, gestión de ámbito de foco y bloqueo de desplazamiento para diálogos superpuestos accesibles. Consulta el [contrato de accesibilidad del primitivo Sheet](/primitives/sheet/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Sheet delega la accesibilidad a `@solidiom/sheet`. El primitivo implementa aislamiento modal, gestión de ámbito de foco y bloqueo de desplazamiento para diálogos superpuestos accesibles. Consulta el [contrato de accesibilidad del primitivo Sheet](/es/primitives/sheet/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

@@ -4,7 +4,7 @@ title: "API Management"
 description: "API management with endpoint catalog, key management, and usage analytics."
 keywords: [api-management, template, starter, solid, api, keys, enterprise]
 locale: en
-maturity: beta
+maturity: ga
 product: "API Management"
 productLayer: template
 status: published

@@ -4,14 +4,14 @@ title: "Incident Response"
 description: "Respuesta a incidentes con incidentes activos, runbooks y postmortems."
 keywords: [incident-response, plantilla, inicio, solid, incidentes, runbooks, enterprise]
 locale: es
-maturity: beta
+maturity: ga
 product: "Incident Response"
 productLayer: template
 status: published
 package: "@solidiom/template-incident-response"
 stack: vite-solid-router
 portfolios: ["enterprise-platform-governance"]
-translationSourceHash: "b7e1d536ad54c9d2f58d584c3b70e9619fbcd7ea74177f33d798eebe946b6672"
+translationSourceHash: "fb5b68834f2b18f4c83335b7b4b0cafcd38f792e7705a9c21d6c3755fa164e94"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

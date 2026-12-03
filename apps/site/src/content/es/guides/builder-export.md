@@ -13,10 +13,10 @@ keywords:
   - unocss
   - json
 locale: es
-maturity: beta
+maturity: ga
 order: 10
 audience: intermediate
-translationSourceHash: "9e9ee739b9a04107c78e29edc84fd9030218882ac9093b51cd67b20b7a4fd4ec"
+translationSourceHash: "296eaac1675c30d636843f79bba0c22425edafec1229e91b7f4708d9d3a7ed08"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -120,4 +120,4 @@ El builder usa la notación `ref()` para tokens derivados. Por ejemplo, `--sol-m
 
 Cuando el esquema del tema evolucione, el JSON exportado de una versión anterior puede no ser directamente compatible. El builder rechaza URLs compartidas con versiones de esquema no soportadas. Para migración programática, `@solidiom/themes` proporciona una cadena de migración que transforma entre versiones cuando se define.
 
-Para la especificación técnica completa del esquema y mecanismo de migración, consulta el [Theme Contract](/es/docs/contracts/theme-contract).
+Para la especificación técnica completa del esquema y mecanismo de migración, consulta el [Theme Contract](/es/themes/builder/).

@@ -11,7 +11,7 @@ keywords:
   - unocss
   - json
 locale: en
-maturity: beta
+maturity: ga
 order: 10
 audience: intermediate
 ---
@@ -114,4 +114,4 @@ The builder uses `ref()` notation for derived tokens. For example, `--sol-muted-
 
 When the theme schema evolves, exported JSON from an older version may not be directly compatible. The builder rejects share URLs with unsupported schema versions. For programmatic migration, `@solidiom/themes` provides a migration chain that transforms between versions when defined.
 
-For the full technical specification of the schema and migration mechanism, see the [Theme Contract](/docs/contracts/theme-contract).
+For the full technical specification of the schema and migration mechanism, see the [Theme Contract](/themes/builder/).

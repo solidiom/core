@@ -4,14 +4,14 @@ title: Spinner
 description: Styled spinner component — the recipe wrapper for the css, tailwind, unocss profile(s) using the spinner primitive.
 keywords: [spinner, loading, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Spinner
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "spinner"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "aa4cde00e706a154aafc78f8e5655bcf35a6649121fcba7eefa2b8d1b1b63949"
+translationSourceHash: "4c1fe67cf234cbb7fe29319461f3ea5447f63e5de44d3d42913d561ff1d55e15"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -59,4 +59,4 @@ Spinner se renderiza como HTML semántico durante el renderizado en servidor. El
 
 ## Accesibilidad
 
-Spinner delega la accesibilidad a `@solidiom/spinner`. Consulta el [contrato de accesibilidad del primitivo Spinner](/primitives/spinner/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Spinner delega la accesibilidad a `@solidiom/spinner`. Consulta el [contrato de accesibilidad del primitivo Spinner](/es/primitives/spinner/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

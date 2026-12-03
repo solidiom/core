@@ -4,12 +4,12 @@ title: Virtual List
 description: Styled virtual list component — the recipe wrapper for the css, tailwind, unocss profile(s) using the virtual-list primitive.
 keywords: [virtual-list, virtualization, infinite-scroll, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Virtual List
 productLayer: component
 status: published
 package: "@solidiom/virtual-list"
-translationSourceHash: "b13d63ac2a1993a122184bf761113e7c590966f41e7a66e3f414b83e5fe53016"
+translationSourceHash: "7da120d1977d1af9c3092956627c48e072bc5631153d10e4c7ee022771d93b9e"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -60,4 +60,4 @@ Virtual List se renderiza como HTML semántico durante el renderizado en servido
 
 ## Accesibilidad
 
-Virtual List delega la accesibilidad a `@solidiom/virtual-list`. Consulta el [contrato de accesibilidad del primitivo Virtual List](/primitives/virtual-list/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Virtual List delega la accesibilidad a `@solidiom/virtual-list`. Consulta el [contrato de accesibilidad del primitivo Virtual List](/es/primitives/virtual-list/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

@@ -4,10 +4,10 @@ title: "Planificar la instalación de un primitivo"
 description: "Cómo usar solidiom plan para resolver el grafo de capacidades de un primitivo, validar contra políticas, y obtener un plan estructurado antes de instalar."
 keywords: [plan, planificar, grafo de capacidades, dependencias, política, primitivo, resolución]
 locale: es
-maturity: beta
+maturity: ga
 order: 5
 audience: intermediate
-translationSourceHash: "4a00ece415cd0a032aad4ea454768c56837c48ac317be9139a2dee5de0966cb2"
+translationSourceHash: "c758256262789f2ea20f2873cd7b3650729fa4c981ead4aa134e1a3fe3ed96f4"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

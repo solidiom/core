@@ -17,7 +17,7 @@ source:
   export: RadioGroupExample
   language: tsx
   runnable: true
-translationSourceHash: "44cecb057569808c0d4d5151eca281d9db72a54be007d7e46c36e5b9304bfaf9"
+translationSourceHash: "070ee50952a2edfee6bb123968d346727a604bb641f1afbf25e24b15fea06607"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

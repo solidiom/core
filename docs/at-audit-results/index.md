@@ -4,6 +4,14 @@ title: "Assistive Technology Audit Results"
 doc_type: evidence
 tags: [accessibility, assistive-technology, audit]
 lifecycle: current
+maturity: ga
+verified_at: 2026-08-07
+tested_with:
+  - jaws
+  - nvda
+  - talkback
+  - voiceover
+audience: Solidiom contributors, accessibility reviewers
 ---
 
 # Assistive Technology Audit Results

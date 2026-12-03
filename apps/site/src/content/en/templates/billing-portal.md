@@ -4,7 +4,7 @@ title: "Billing Portal"
 description: "Billing portal with subscriptions, payments, and invoices."
 keywords: [billing-portal, template, starter, solid, billing]
 locale: en
-maturity: beta
+maturity: ga
 product: "Billing Portal"
 productLayer: template
 status: published

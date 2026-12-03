@@ -5,10 +5,10 @@ description: "Cómo verificar la integridad de artefactos y del catálogo del re
 keywords:
   [verify, verificar, firmas, integridad, sigstore, trusted-keys, registro, seguridad, policy]
 locale: es
-maturity: beta
+maturity: ga
 order: 6
 audience: advanced
-translationSourceHash: "de05b75ec0583d42e914173c61d2cab2854e5b97f2edb2f7237ea9b2f1100d3f"
+translationSourceHash: "d8e17445ede065d104ae0138e50c5e7780319dd2cd8f51eee4d4b1192c83b5e0"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

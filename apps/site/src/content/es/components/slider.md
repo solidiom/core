@@ -4,12 +4,12 @@ title: Slider
 description: Styled slider component — the recipe wrapper for the css, tailwind, unocss profile(s) using the slider primitive.
 keywords: [slider, range, input, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Slider
 productLayer: component
 status: published
 package: "@solidiom/slider"
-translationSourceHash: "f1239d2d3d9a4a631825656e8f240578f1f0f330e1944e6de55f56967c0edfc8"
+translationSourceHash: "5d5a7067b1d51e806ebbfd973e7bdfb0e6c3800f2af37da2a05c9ce55b0b838c"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -66,4 +66,4 @@ Slider se renderiza como HTML semántico durante el renderizado en servidor. El 
 
 ## Accesibilidad
 
-Slider delega la accesibilidad a `@solidiom/slider`. Consulta el [contrato de accesibilidad del primitivo Slider](/primitives/slider/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Slider delega la accesibilidad a `@solidiom/slider`. Consulta el [contrato de accesibilidad del primitivo Slider](/es/primitives/slider/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

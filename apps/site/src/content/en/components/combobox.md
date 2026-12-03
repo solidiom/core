@@ -4,7 +4,7 @@ title: Combobox
 description: Styled combobox component — the recipe wrapper for the css, tailwind, unocss profile(s) using the combobox primitive.
 keywords: [combobox, autocomplete, selection, input, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Combobox
 productLayer: component
 status: published

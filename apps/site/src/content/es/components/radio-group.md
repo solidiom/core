@@ -4,14 +4,14 @@ title: Radio Group
 description: Styled radio group component — the recipe wrapper for the css, tailwind, unocss profile(s) using the radio-group primitive.
 keywords: [radio, group, selection, single, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Radio Group
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "radio-group"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "7178571133674df32cb70ae34491c1821928caddd8a5d28db4222803de4a892a"
+translationSourceHash: "f28ac3fc2049ebdfde07cc48717125806d695ed82fe462a612fb020e8cd2bd4d"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -69,4 +69,4 @@ Radio Group se renderiza como HTML semántico durante el renderizado en servidor
 
 ## Accesibilidad
 
-Radio Group delega la accesibilidad a `@solidiom/radio-group`. El primitivo implementa el patrón WAI-ARIA radiogroup con navegación por teclado roving tabindex donde las teclas de flecha mueven el foco y seleccionan. Consulta el [contrato de accesibilidad del primitivo Radio Group](/primitives/radio-group/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Radio Group delega la accesibilidad a `@solidiom/radio-group`. El primitivo implementa el patrón WAI-ARIA radiogroup con navegación por teclado roving tabindex donde las teclas de flecha mueven el foco y seleccionan. Consulta el [contrato de accesibilidad del primitivo Radio Group](/es/primitives/radio-group/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

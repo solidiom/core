@@ -7,6 +7,7 @@ doc_type: how-to
 audience: "component authors, consumers styling overlays"
 tags: [animation, presence, overlay, disclosure]
 lifecycle: current
+maturity: ga
 ---
 
 > **Purpose:** For component authors and consumers styling overlays, explains how Solidiom keeps elements mounted during exit animations using `createPresence` + `data-state`, covering all overlay/disclosure primitives.

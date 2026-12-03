@@ -4,7 +4,7 @@ title: "Onboarding App"
 description: "Onboarding application with multi-step wizards and guided setup."
 keywords: [onboarding-app, template, starter, solid, onboarding]
 locale: en
-maturity: beta
+maturity: ga
 product: "Onboarding App"
 productLayer: template
 status: published

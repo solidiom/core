@@ -4,7 +4,7 @@ title: "CLI Reference"
 description: "Reference for the solidiom command-line interface."
 keywords: [cli, commands, create, add, plan, inspect, guide]
 locale: en
-maturity: beta
+maturity: ga
 product: "Solidiom"
 productLayer: guide
 status: draft

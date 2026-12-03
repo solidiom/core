@@ -4,8 +4,8 @@ title: "Rendimiento"
 description: "Resultados de benchmarks, presupuestos de bundle y métricas de interacción para las primitivas de Solidiom."
 keywords: [performance, benchmark, bundle, metrics, throughput, rendimiento]
 locale: es
-maturity: beta
-translationSourceHash: "119deab17d42413f3eb557be6ef7ed41212c42d31dbae180bd13c54de06209c1"
+maturity: ga
+translationSourceHash: "3df91923d6834f6ecc44fc4bea00bb98bd06ca13e4d3e8824244eb6f4fff4a4d"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

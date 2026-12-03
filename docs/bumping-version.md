@@ -1,3 +1,14 @@
+---
+id: bumping-version
+title: "Bumping Package Versions"
+doc_type: guide
+audience: Solidiom maintainers, release engineers
+tags: [release, versioning, changesets]
+lifecycle: current
+maturity: ga
+date: 2026-12-03
+---
+
 # Bumping Package Versions
 
 > **For releasing to npm, see [RELEASING.md](./RELEASING.md).** That is the

@@ -16,7 +16,7 @@ source:
   export: CalendarExample
   language: tsx
   runnable: true
-translationSourceHash: "b6d0e59e58c8fe9d05075df4f77e745a7514b4c420e1304f156fc51e4f3a6798"
+translationSourceHash: "2ee79d3a590999d0c4e8130f76ce12afc749bd094f9632a441864f74b5a487e7"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

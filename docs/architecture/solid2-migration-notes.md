@@ -7,6 +7,7 @@ doc_type: reference
 audience: "Solidiom contributors, Solid 2 library authors"
 tags: [solid2, migration, typescript, signals]
 lifecycle: current
+maturity: ga
 ---
 
 > **Purpose:** For Solidiom contributors, documents Solid 2 beta API differences and workarounds discovered during runtime kernel implementation.

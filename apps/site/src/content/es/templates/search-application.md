@@ -4,14 +4,14 @@ title: "Search Application"
 description: "Aplicación de búsqueda con resultados, búsquedas guardadas y analítica."
 keywords: [search-application, plantilla, inicio, solid, búsqueda, analítica]
 locale: es
-maturity: beta
+maturity: ga
 product: "Search Application"
 productLayer: template
 status: published
 package: "@solidiom/template-search-application"
 stack: vite-solid-router
 portfolios: ["balanced-product"]
-translationSourceHash: "ea63c4c382b893e13cdaaa99e7914ba896636556c7d734bde8b2be645214f68e"
+translationSourceHash: "06c35d0361abf8f45a80466e938299795a5c633cea46932705a8923f2177f29c"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -17,7 +17,7 @@ source:
   export: ScrollAreaExample
   language: tsx
   runnable: true
-translationSourceHash: "bc86d269236ef181ebd95a2ba10d592cd80903b69810a7c1ce7d5194de8be686"
+translationSourceHash: "8ed849b045515fbab3601218366b9bd1cb48782b0a569d56dba49fa0627d98e5"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -5,6 +5,7 @@ doc_type: reference
 audience: "QA engineers, accessibility specialists"
 tags: [accessibility, AT, verification]
 lifecycle: current
+maturity: ga
 ---
 
 # Assistive Technology Verification Record

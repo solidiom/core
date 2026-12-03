@@ -4,14 +4,14 @@ title: Pagination
 description: Styled pagination component — the recipe wrapper for the css, tailwind, unocss profile(s) using the pagination primitive.
 keywords: [pagination, navigation, page, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Pagination
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "pagination"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "c3f1fedd3d54cdfd4b447b9818a114062e875731dc938c7b9666986142bdb645"
+translationSourceHash: "a126fa75c2fee8d12601ff887fedcedb88564585f9e2dfa38fa18b7dc7a36f49"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -79,4 +79,4 @@ Pagination se renderiza como HTML semántico durante el renderizado en servidor.
 
 ## Accesibilidad
 
-Pagination delega la accesibilidad a `@solidiom/pagination`. Consulta el [contrato de accesibilidad del primitivo Pagination](/primitives/pagination/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Pagination delega la accesibilidad a `@solidiom/pagination`. Consulta el [contrato de accesibilidad del primitivo Pagination](/es/primitives/pagination/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

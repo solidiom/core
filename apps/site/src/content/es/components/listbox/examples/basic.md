@@ -16,7 +16,7 @@ source:
   export: ListboxExample
   language: tsx
   runnable: true
-translationSourceHash: "80b853973a307192db6490444ca5668feb4b658cfd4080fa6afe9333a97a345b"
+translationSourceHash: "ed7e64b52a3195637ed7d2ac6eb5dcaef321140ece387ee71abd7a6cdef85682"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

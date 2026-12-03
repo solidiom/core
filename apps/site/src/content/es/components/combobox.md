@@ -4,14 +4,14 @@ title: Combobox
 description: Styled combobox component — the recipe wrapper for the css, tailwind, unocss profile(s) using the combobox primitive.
 keywords: [combobox, select, input, dropdown, listbox, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Combobox
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "combobox"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "6c4014a458a3747192dddf8bcde9df1220c5e98c5a1f52ff11e534d5cb420eb5"
+translationSourceHash: "4c57107494afae608debaa8fa90675661c5c60f299e7db09677d5e15f4cb35e4"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -62,4 +62,4 @@ Combobox se renderiza como HTML semántico durante el renderizado en servidor. L
 
 ## Accesibilidad
 
-Combobox delega la accesibilidad a `@solidiom/combobox`. El primitivo implementa el patrón WAI-ARIA combobox con navegación por teclado adecuada, gestión de foco y soporte para lector de pantalla. Consulta el [contrato de accesibilidad del primitivo Combobox](/primitives/combobox/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Combobox delega la accesibilidad a `@solidiom/combobox`. El primitivo implementa el patrón WAI-ARIA combobox con navegación por teclado adecuada, gestión de foco y soporte para lector de pantalla. Consulta el [contrato de accesibilidad del primitivo Combobox](/es/primitives/combobox/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

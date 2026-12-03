@@ -4,14 +4,14 @@ title: Card
 description: Container component with header, title, description, content, and footer areas.
 keywords: [card, container, layout, header, footer, content]
 locale: es
-maturity: beta
+maturity: ga
 product: Card
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "card"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "88232c2bf77da84a588d988baa4390f23434221b2425f8f8ee153f0e0ff5eeaa"
+translationSourceHash: "92b98e321c4457e6e7c192e4bf95d349e49359c2091201601270d45bc1cb188d"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -72,4 +72,4 @@ Card se renderiza como elementos HTML semánticos `<div>`, `<h3>` y `<p>` durant
 
 ## Accesibilidad
 
-Card delega la accesibilidad a `@solidiom/card`. El primitivo renderiza elementos HTML semánticos con roles apropiados. El envoltorio no añade cambios de comportamiento que afecten la accesibilidad. Consulta el [contrato de accesibilidad del primitivo Card](/primitives/card/accessibility/) para el contrato completo de teclado, foco y ARIA.
+Card delega la accesibilidad a `@solidiom/card`. El primitivo renderiza elementos HTML semánticos con roles apropiados. El envoltorio no añade cambios de comportamiento que afecten la accesibilidad. Consulta el [contrato de accesibilidad del primitivo Card](/es/primitives/card/accessibility/) para el contrato completo de teclado, foco y ARIA.

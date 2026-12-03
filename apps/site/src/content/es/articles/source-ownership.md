@@ -12,7 +12,7 @@ date: "2026-08-07"
 authors:
   - solidiom-core
 tags: [open-source, architecture]
-translationSourceHash: "5c0881d1b98fc79ea433ed71d764ce95ff577136fc5baeead127e45a1d4360f8"
+translationSourceHash: "45278d597d9b53b35b85264ba817c2af6496f2792ae584bda701539080c8cdef"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

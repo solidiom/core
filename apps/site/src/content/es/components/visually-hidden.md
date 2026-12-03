@@ -4,14 +4,14 @@ title: Visually Hidden
 description: Styled visually hidden component — the recipe wrapper for the css, tailwind, unocss profile(s) using the visually-hidden primitive.
 keywords: [visually-hidden, sr-only, accessibility, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Visually Hidden
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "visually-hidden"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "3ed01974c7f271af7fbb9dbd91d7139fbe49dcf9a3d02de3d32233c300eb088c"
+translationSourceHash: "222640a5cf78755174b81d74a777ae8ed8f3c8f97e8fdbd76b6eb856e3ebfc98"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -62,4 +62,4 @@ Visually Hidden se renderiza como HTML semántico durante el renderizado en serv
 
 ## Accesibilidad
 
-Visually Hidden delega la accesibilidad a `@solidiom/visually-hidden`. Consulta el [contrato de accesibilidad del primitivo Visually Hidden](/primitives/visually-hidden/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Visually Hidden delega la accesibilidad a `@solidiom/visually-hidden`. Consulta el [contrato de accesibilidad del primitivo Visually Hidden](/es/primitives/visually-hidden/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

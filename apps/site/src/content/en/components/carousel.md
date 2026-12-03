@@ -4,7 +4,7 @@ title: Carousel
 description: Styled carousel component — the recipe wrapper for the css, tailwind, unocss profile(s) using the carousel primitive.
 keywords: [carousel, slider, slideshow, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Carousel
 productLayer: component
 status: published

@@ -4,12 +4,12 @@ title: Hover Card
 description: Styled hover card component — the recipe wrapper for the css, tailwind, unocss profile(s) using the hover-card primitive.
 keywords: [hover-card, popover, preview, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Hover Card
 productLayer: component
 status: published
 package: "@solidiom/hover-card"
-translationSourceHash: "793adaf451eaaa24d6786957afb7771fd42b5ea4a3d58cb5cec72ede556961b8"
+translationSourceHash: "8665fbdfd85c57ea7c04526139e537790ddaa6270ef8ce46f1012cece8ff9bf7"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -65,4 +65,4 @@ Hover Card se renderiza como HTML semántico durante el renderizado en servidor.
 
 ## Accesibilidad
 
-Hover Card delega la accesibilidad a `@solidiom/hover-card`. Consulta el [contrato de accesibilidad del primitivo Hover Card](/primitives/hover-card/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Hover Card delega la accesibilidad a `@solidiom/hover-card`. Consulta el [contrato de accesibilidad del primitivo Hover Card](/es/primitives/hover-card/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

@@ -4,14 +4,14 @@ title: Tooltip
 description: Styled tooltip component — the recipe wrapper for the css, tailwind, unocss profile(s) using the tooltip primitive.
 keywords: [component, css, tailwind, tooltip, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Tooltip
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "tooltip"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "89b8c94fff8e6b350625320a541e0477f9c3b38de3a66f74c5ff1acb3e5595e3"
+translationSourceHash: "7f625b8e137a7309c638b2b335278844bfbf5f6622f84d018b8d1306813ed2ac"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -59,4 +59,4 @@ Tooltip se renderiza como HTML semántico durante el renderizado en servidor. El
 
 ## Accesibilidad
 
-Tooltip delega la accesibilidad a `@solidiom/tooltip`. Consulta el [contrato de accesibilidad del primitivo Tooltip](/primitives/tooltip/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Tooltip delega la accesibilidad a `@solidiom/tooltip`. Consulta el [contrato de accesibilidad del primitivo Tooltip](/es/primitives/tooltip/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

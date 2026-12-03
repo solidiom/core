@@ -4,14 +4,14 @@ title: "SaaS Dashboard"
 description: "Panel SaaS con navegación, métricas y gestión de recursos."
 keywords: [saas-dashboard, plantilla, inicio, solid, panel]
 locale: es
-maturity: beta
+maturity: ga
 product: "SaaS Dashboard"
 productLayer: template
 status: published
 package: "@solidiom/template-saas-dashboard"
 stack: vite-solid-router
 portfolios: ["balanced-product"]
-translationSourceHash: "27da56b29b21480d5247675f41e66256cb81734b14b7c88759a56e84f9047830"
+translationSourceHash: "4a08dfeaf1181e665bd04fc1093c2d0b1e48bb610bbcc5c21283e45e28d4a73c"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -4,14 +4,14 @@ title: Meter
 description: Styled meter component — the recipe wrapper for the css, tailwind, unocss profile(s) using the meter primitive.
 keywords: [meter, measurement, gauge, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Meter
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "meter"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "54d273f8b5ed4b69690789ca57416751a38ebd4fd57630a4dfc3cd9e064db2d5"
+translationSourceHash: "ee55768bbeac7f7d35ef8e60628328b39490e754d64798bc484f24baa71d01b0"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -59,4 +59,4 @@ Meter se renderiza como HTML semántico durante el renderizado en servidor. La c
 
 ## Accesibilidad
 
-Meter delega la accesibilidad a `@solidiom/meter`. El primitivo utiliza el elemento nativo `<meter>` para semánticas de accesibilidad integradas. Consulta el [contrato de accesibilidad del primitivo Meter](/primitives/meter/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Meter delega la accesibilidad a `@solidiom/meter`. El primitivo utiliza el elemento nativo `<meter>` para semánticas de accesibilidad integradas. Consulta el [contrato de accesibilidad del primitivo Meter](/es/primitives/meter/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

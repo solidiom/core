@@ -4,7 +4,7 @@ title: Tabs
 description: Styled tabs component — the recipe wrapper for the css, tailwind, unocss profile(s) using the tabs primitive.
 keywords: [component, css, tabs, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Tabs
 productLayer: component
 status: published

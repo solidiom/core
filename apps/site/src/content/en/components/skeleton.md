@@ -4,7 +4,7 @@ title: Skeleton
 description: Headless skeleton loading placeholder primitive.
 keywords: [skeleton, loading, placeholder, primitive]
 locale: en
-maturity: beta
+maturity: ga
 product: Skeleton
 productLayer: component
 status: published

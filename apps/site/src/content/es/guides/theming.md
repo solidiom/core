@@ -4,11 +4,11 @@ title: "Theming"
 description: "Customize colors, typography, and spacing with theme presets or the visual builder."
 keywords: [theming, themes, customization, presets, tokens, guide]
 locale: es
-maturity: beta
+maturity: ga
 product: "Solidiom"
 productLayer: guide
 status: draft
-translationSourceHash: "21419a26f3ad1ec39ac8355946327fe521ac59f17d42d6d69120e9232cf3ba5d"
+translationSourceHash: "107cd6d253e2b0e44825c3885055982d3f44728054d5aa3f41059f977105323b"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -44,7 +44,7 @@ pnpm add @solidiom/themes
 
 ## Constructor de temas
 
-El [Constructor de temas](/themes/builder/) visual te permite:
+El [Constructor de temas](/es/themes/builder/) visual te permite:
 
 - Ajustar colores, tipografía, radio y espaciado en tiempo real
 - Previsualizar los 32 componentes en modos claro y oscuro

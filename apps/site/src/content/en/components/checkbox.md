@@ -4,7 +4,7 @@ title: Checkbox
 description: Styled checkbox component — the recipe wrapper for the css, tailwind, unocss profile(s) using the checkbox primitive.
 keywords: [checkbox, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Checkbox
 productLayer: component
 status: published

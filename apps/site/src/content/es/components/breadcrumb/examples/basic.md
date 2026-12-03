@@ -17,7 +17,7 @@ source:
   export: BreadcrumbExample
   language: tsx
 runnable: true
-translationSourceHash: "2b7ca029d9c72c580ee9161df0aa52d69019ffc6885c0a1b70b860b42c9f106d"
+translationSourceHash: "5911ed2f624dfc9679f854161584b28bd31275d0939ce8944e523829a65658e1"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

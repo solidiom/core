@@ -5,6 +5,7 @@ doc_type: reference
 audience: "Solidiom content authors, translators"
 tags: [website, i18n, translation, policy]
 lifecycle: current
+maturity: ga
 date: 2026-07-29
 ---
 

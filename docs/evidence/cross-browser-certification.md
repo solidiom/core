@@ -4,7 +4,16 @@ title: "Cross-Browser Beta Certification"
 doc_type: evidence
 tags: [cross-browser, beta, certification, Task-65]
 lifecycle: current
+maturity: ga
 date: 2026-08-07
+verified_at: 2026-08-07
+tested_with:
+  - playwright 1.61.1
+  - vitest 4.1.10
+  - chrome 149.0.7827.55
+  - firefox 151.0
+  - webkit 26.5
+audience: Solidiom contributors, QA
 ---
 
 # Cross-Browser Beta Certification

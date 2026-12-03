@@ -4,11 +4,11 @@ title: "Referencia del CLI"
 description: "Referencia de la interfaz de línea de comandos de solidiom."
 keywords: [cli, commands, create, add, plan, inspect, guide]
 locale: es
-maturity: beta
+maturity: ga
 product: "Solidiom"
 productLayer: guide
 status: draft
-translationSourceHash: "c70c45f4ca568d4689bcc0c001988ad85f31fea1774e073ec98f73405828dcc2"
+translationSourceHash: "580056cfc92c06321625b62923a28cc2cd7596dc50ec114316da150febc13b80"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

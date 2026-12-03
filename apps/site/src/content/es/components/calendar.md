@@ -4,12 +4,12 @@ title: Calendar
 description: Styled calendar component — the recipe wrapper for the css, tailwind, unocss profile(s) using the calendar primitive.
 keywords: [calendar, date, picker, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Calendar
 productLayer: component
 status: published
 package: "@solidiom/calendar"
-translationSourceHash: "5915f5c222c587f398cac0596522746da3656d6db25ae2e253b26d2a7449e3ed"
+translationSourceHash: "443890d6d329c70c970087f9b89540e920375a1571b08e47d4b6ab23cfc71b5f"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -74,4 +74,4 @@ Calendar se renderiza como HTML semántico durante el renderizado en servidor. E
 
 ## Accesibilidad
 
-Calendar delega la accesibilidad a `@solidiom/calendar`. Consulta el [contrato de accesibilidad del primitivo Calendar](/primitives/calendar/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Calendar delega la accesibilidad a `@solidiom/calendar`. Consulta el [contrato de accesibilidad del primitivo Calendar](/es/primitives/calendar/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

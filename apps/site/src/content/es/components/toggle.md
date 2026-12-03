@@ -4,14 +4,14 @@ title: Toggle
 description: Styled toggle component — the recipe wrapper for the css, tailwind, unocss profile(s) using the toggle primitive.
 keywords: [toggle, button, pressed, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Toggle
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "toggle"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "9fb3cec98b49dc3608ea79a783cd5e39166778fbcf7b7e3b305cb28e81b406cd"
+translationSourceHash: "872b0403ad224030bd968d97f2a1298f43f810686258acccde7b95919dc43d8a"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -61,4 +61,4 @@ Toggle se renderiza como HTML semántico durante el renderizado en servidor. El 
 
 ## Accesibilidad
 
-Toggle delega la accesibilidad a `@solidiom/toggle`. Consulta el [contrato de accesibilidad del primitivo Toggle](/primitives/toggle/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Toggle delega la accesibilidad a `@solidiom/toggle`. Consulta el [contrato de accesibilidad del primitivo Toggle](/es/primitives/toggle/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

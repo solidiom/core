@@ -4,7 +4,7 @@ title: Pagination
 description: Styled pagination component — the recipe wrapper for the css, tailwind, unocss profile(s) using the pagination primitive.
 keywords: [pagination, navigation, page, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Pagination
 productLayer: component
 status: published

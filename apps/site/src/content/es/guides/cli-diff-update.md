@@ -4,10 +4,10 @@ title: "Comparar y actualizar instalaciones de código fuente"
 description: "Cómo usar solidiom diff y solidiom update para comparar cambios locales y actualizar primitivos instalados como código fuente, con fusión de tres vías y manejo de conflictos."
 keywords: [diff, update, actualizar, comparar, fusión, conflictos, código fuente, lockfile]
 locale: es
-maturity: beta
+maturity: ga
 order: 7
 audience: intermediate
-translationSourceHash: "c29920805312b9afe82cbf4b97e741d4af65dcf7ef2c0db8299088db5aae2f75"
+translationSourceHash: "fa150b2554dc9407a10af7ac77855ef92756ac5b4b4a2db195043c4b131fca53"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

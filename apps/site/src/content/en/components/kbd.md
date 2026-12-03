@@ -4,7 +4,7 @@ title: Kbd
 description: Styled keyboard display component — the recipe wrapper for the css, tailwind, unocss profile(s) using the kbd primitive.
 keywords: [kbd, keyboard, shortcut, display, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Kbd
 productLayer: component
 status: published

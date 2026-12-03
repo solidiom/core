@@ -9,7 +9,7 @@ keywords:
   - configuration
   - overview
 locale: en
-maturity: beta
+maturity: ga
 order: 1
 audience: beginner
 ---

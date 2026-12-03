@@ -4,7 +4,7 @@ title: "Security Center"
 description: "Security center with threat dashboard, vulnerabilities, and policy management."
 keywords: [security-center, template, starter, solid, security, threats, enterprise]
 locale: en
-maturity: beta
+maturity: ga
 product: "Security Center"
 productLayer: template
 status: published

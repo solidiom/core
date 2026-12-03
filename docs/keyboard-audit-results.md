@@ -5,6 +5,7 @@ doc_type: reference
 audience: "Solidiom contributors, accessibility reviewers"
 tags: [accessibility, keyboard, navigation, audit]
 lifecycle: current
+maturity: ga
 ---
 
 # Keyboard Navigation Audit Results

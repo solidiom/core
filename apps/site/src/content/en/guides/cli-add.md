@@ -11,7 +11,7 @@ keywords:
   - conflicts
   - verification
 locale: en
-maturity: beta
+maturity: ga
 order: 3
 audience: intermediate
 ---

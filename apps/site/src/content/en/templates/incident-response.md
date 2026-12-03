@@ -4,7 +4,7 @@ title: "Incident Response"
 description: "Incident response with active incidents, runbooks, and postmortems."
 keywords: [incident-response, template, starter, solid, incidents, runbooks, enterprise]
 locale: en
-maturity: beta
+maturity: ga
 product: "Incident Response"
 productLayer: template
 status: published

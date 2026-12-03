@@ -4,14 +4,14 @@ title: "Enterprise Settings"
 description: "Configuración empresarial con organización, seguridad e integraciones."
 keywords: [enterprise-settings, plantilla, inicio, solid, configuración, enterprise, sso]
 locale: es
-maturity: beta
+maturity: ga
 product: "Enterprise Settings"
 productLayer: template
 status: published
 package: "@solidiom/template-enterprise-settings"
 stack: vite-solid-router
 portfolios: ["enterprise-platform-governance"]
-translationSourceHash: "76639b4777c6d7c712ec23b8590a9c79286986ebfd02a0a58f050912fb69d019"
+translationSourceHash: "83d494dc82a73e9694551bbc47534a7d5284464ab48a87a608dc882e95561bab"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

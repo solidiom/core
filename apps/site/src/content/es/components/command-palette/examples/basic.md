@@ -17,7 +17,7 @@ source:
   export: CommandPaletteExample
   language: tsx
   runnable: true
-translationSourceHash: "c77df4fb9b351d0646e95a954bbf080c2e965b3de63726319b62e5e5f9bd3cbf"
+translationSourceHash: "0826c9835bee07b6420aeeeb4a011db009e789124cbdb7ff0cccad1482509fe9"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

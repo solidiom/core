@@ -4,14 +4,14 @@ title: "Developer Portal"
 description: "Portal de desarrolladores con documentación, playground de SDK y gestión de aplicaciones."
 keywords: [developer-portal, plantilla, inicio, solid, desarrolladores, sdk, enterprise]
 locale: es
-maturity: beta
+maturity: ga
 product: "Developer Portal"
 productLayer: template
 status: published
 package: "@solidiom/template-developer-portal"
 stack: vite-solid-router
 portfolios: ["enterprise-platform-governance"]
-translationSourceHash: "fcf9d435853a360092f9c76ff8cee607950eb9b0ab76fd2ebcd7ae20ace76751"
+translationSourceHash: "5a06d2e380170a8faa561cbbb31c1a9942b163b3a221989c595f0f3bb4f4eaa5"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -5,6 +5,7 @@ doc_type: reference
 audience: "Solidiom contributors, QA, content"
 tags: [seo, i18n, links, structured-data, feeds, qa]
 lifecycle: active
+maturity: ga
 date: 2026-08-07
 ---
 

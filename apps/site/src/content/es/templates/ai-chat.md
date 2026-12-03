@@ -4,14 +4,14 @@ title: "AI Chat"
 description: "Chat IA con interfaz conversacional, prompts y flujos de trabajo."
 keywords: [ai-chat, plantilla, inicio, solid, ia, chat]
 locale: es
-maturity: beta
+maturity: ga
 product: "AI Chat"
 productLayer: template
 status: published
 package: "@solidiom/template-ai-chat"
 stack: vite-solid-router
 portfolios: ["balanced-product"]
-translationSourceHash: "8bec254ac57027f1a30b2f1d54c72494f983f522988bf0408e9514ed63d3bbdb"
+translationSourceHash: "c0f743d0c72e9141ec3ddcaaa71c1e0aa96d4f28d3c488fd41252b2e87c2a77c"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

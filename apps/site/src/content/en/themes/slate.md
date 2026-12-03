@@ -4,7 +4,7 @@ title: Slate Theme
 description: A neutral monochrome palette with stone tones.
 keywords: [slate, theme, preset, tokens, styling]
 locale: en
-maturity: beta
+maturity: ga
 product: Slate
 productLayer: theme
 status: published

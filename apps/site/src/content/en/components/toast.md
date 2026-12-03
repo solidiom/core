@@ -4,7 +4,7 @@ title: Toast
 description: Styled toast component — the recipe wrapper for the css, tailwind, unocss profile(s) using the toast primitive.
 keywords: [component, css, tailwind, toast, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Toast
 productLayer: component
 status: published

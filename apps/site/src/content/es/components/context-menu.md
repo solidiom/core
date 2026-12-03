@@ -4,12 +4,12 @@ title: Context Menu
 description: Styled context menu component — the recipe wrapper for the css, tailwind, unocss profile(s) using the context-menu primitive.
 keywords: [context-menu, right-click, menu, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Context Menu
 productLayer: component
 status: published
 package: "@solidiom/context-menu"
-translationSourceHash: "30d956103831d184d4ce85c877925dfb5ecd3770fb4ef5976a696a17d93d3c20"
+translationSourceHash: "7a9508462bc56de1447568efebe51cd8514d41b6a713ba5891dfaca709baf5a4"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -69,4 +69,4 @@ Context Menu se renderiza como HTML semántico durante el renderizado en servido
 
 ## Accesibilidad
 
-Context Menu delega la accesibilidad a `@solidiom/context-menu`. Consulta el [contrato de accesibilidad del primitivo Context Menu](/primitives/context-menu/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Context Menu delega la accesibilidad a `@solidiom/context-menu`. Consulta el [contrato de accesibilidad del primitivo Context Menu](/es/primitives/context-menu/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

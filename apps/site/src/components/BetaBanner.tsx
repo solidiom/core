@@ -1,4 +1,4 @@
-/** Subtle "Public Beta" announcement banner (BETA-003). */
+/** GA announcement strip: points at the v1.0.0 release notes (BETA-003 lineage). */
 import type { Locale } from "../lib/locale"
 
 interface Props {
@@ -10,13 +10,8 @@ export function BetaBanner(props: Props) {
 
   const text = () =>
     locale() === "es"
-      ? "Beta pública — Consulta las notas de lanzamiento"
-      : "Public beta — Read the release notes"
-
-  const ariaLabel = () =>
-    locale() === "es"
-      ? "Solidiom está en beta pública. Consulta las notas de lanzamiento."
-      : "Solidiom is in public beta. Read the release notes."
+      ? "Solidiom 1.0 ya está disponible — Leer las notas de lanzamiento"
+      : "Solidiom 1.0 is here — Read the release notes"
 
   // No `role="banner"` here. The site shell's <header> is the page's banner landmark,
   // and ARIA allows only one per document — a second one made `getByRole("banner")`
@@ -25,8 +20,8 @@ export function BetaBanner(props: Props) {
   // its content stays reachable as an ordinary link in the document order.
   return (
     <div class="beta-banner">
-      <a href="/docs/releases/beta-2026-08-01/" class="beta-banner__link" aria-label={ariaLabel()}>
-        <span class="beta-banner__badge">Beta</span>
+      <a href="/changelog/ga-1/" class="beta-banner__link" aria-label={text()}>
+        <span class="beta-banner__badge">v1.0</span>
         <span class="beta-banner__text">{text()}</span>
       </a>
     </div>

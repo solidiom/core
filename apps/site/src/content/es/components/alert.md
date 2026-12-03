@@ -4,14 +4,14 @@ title: Alert
 description: Styled alert component — the recipe wrapper for the css, tailwind, unocss profile(s) using the alert primitive.
 keywords: [alert, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Alert
 productLayer: component
 status: published
 package: "@solidiom/recipes-css"
 recipe: "alert"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "d809bcd2045db692daf8c21089db1282a64e817b48677e30ba8492ff5ccd54ba"
+translationSourceHash: "8ff432df797969c02fb626b41bb96be0b0dcaafe4230243521dd4b6dca9ca6b8"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
@@ -59,4 +59,4 @@ Alert se renderiza como HTML semántico durante el renderizado en servidor. El c
 
 ## Accesibilidad
 
-Alert delega la accesibilidad a `@solidiom/alert`. Consulta el [contrato de accesibilidad del primitivo Alert](/primitives/alert/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Alert delega la accesibilidad a `@solidiom/alert`. Consulta el [contrato de accesibilidad del primitivo Alert](/es/primitives/alert/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

@@ -7,6 +7,7 @@ doc_type: how-to
 audience: "Solidiom contributors"
 tags: [adapters, integrations, contributing, guide]
 lifecycle: current
+maturity: ga
 ---
 
 > **Purpose:** For Solidiom contributors, shows how to add a new adapter or integration package — a package that bridges Solidiom primitives with an external library or framework (e.g. Astro, TanStack, Floating UI).

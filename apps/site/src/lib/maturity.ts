@@ -68,15 +68,17 @@ const MATURITY_COPY: Record<MaturityLevel, Record<"en" | "es", MaturityInfo>> = 
 }
 
 /** Canonical platform areas and their maturity levels. */
+// All product areas shipped GA at v1.0.0 (docs/releases/1.0.0.md): the full
+// catalog is published to npm `latest` under semantic versioning.
 export const PLATFORM_MATURITY: Record<string, MaturityLevel> = {
   cli: "stable",
   recipes: "stable",
   themes: "stable",
-  primitives: "beta",
-  builder: "beta",
-  components: "beta",
-  blocks: "beta",
-  templates: "beta",
+  primitives: "stable",
+  builder: "stable",
+  components: "stable",
+  blocks: "stable",
+  templates: "stable",
 }
 
 /**

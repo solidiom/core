@@ -5,6 +5,7 @@ doc_type: reference
 audience: "Solidiom platform engineers, privacy reviewers"
 tags: [governance, posthog, privacy, analytics, GOV-004]
 lifecycle: current
+maturity: ga
 date: 2026-07-27
 ---
 
