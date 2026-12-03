@@ -38,7 +38,7 @@ Screen reader coverage beyond VoiceOver (NVDA, JAWS, TalkBack) and formal extern
 
 ## Vertical-slice primitives (G2)
 
-The G2 vertical slice requires Dialog, Combobox, and Data Table to satisfy the Primitive DoD, so these three are the first to carry a completed manual pass. Remaining primitives are populated incrementally as their contracts (A11Y-002) are authored; an empty row is `—` in every column, not a failing one.
+The G2 vertical slice required Dialog, Combobox, and Data Table to satisfy the Primitive DoD, so these three carry the original manual passes with detailed evidence below. All 52 primitives have since completed the full seven-dimension pass (see the [Full primitive matrix](#full-primitive-matrix-a11y-007)); an empty row would be `—` in every column, not a failing one.
 
 | Primitive  | Keyboard | Focus | Zoom | Contrast | Reduced motion | Screen readers | Touch |
 | ---------- | -------- | ----- | ---- | -------- | -------------- | -------------- | ----- |

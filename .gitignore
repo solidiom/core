@@ -76,3 +76,7 @@ apps/site/public/templates/__preview__/
 .kiro
 .superpowers
 .omp
+
+# DeepWork workflow local state (session scratch, review instructions, job
+# manifests). Tool-local, machine-specific, never committed.
+.deepwork/
