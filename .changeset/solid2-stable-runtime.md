@@ -106,6 +106,10 @@ exists); the compiler is pulled transitively by `@solidjs/vite-plugin` and is
 never pinned or overridden directly. Support window: `2.0.0` / `2.0.2` / `2.0.4`
 (`peerRange ^2.0.0`), tested in nightly CI.
 
-Behaviorally unchanged — this is the prerelease-to-stable pin move, not an API
-change. `@solidiom/astrojs-solid-next` carries its own changeset (compiler dep
-rename + peer narrowing).
+Mostly behavior-preserving: the prerelease-to-stable pin move is not an API change.
+One fix rides along: `@solidiom/message-scroller` no longer attaches its scroll
+anchor from a JSX `ref` callback — Solid 2 stable throws
+`[CLEANUP_IN_FORBIDDEN_SCOPE]` for `onCleanup` registered there, so `MessageScroller.Root`
+crashed on mount. Attachment now happens in a `createEffect` (owner scope). This was
+the single behavior change the stable runtime surfaced across the primitive surface.
+`@solidiom/astrojs-solid-next` carries its own changeset (compiler dep rename + peer narrowing).
