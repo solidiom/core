@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/recipes-css"
 recipe: "tabs"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "5522e271495793b6118a87da78bce6b920b5df0963c77301ff2be8cfb03c3267"
+translationSourceHash: "4e3554a924c6c3db10f3e6d452bc5f59f87130bd065e09d50ac137129569ad05"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

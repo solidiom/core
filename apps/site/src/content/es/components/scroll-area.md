@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/recipes-css"
 recipe: "scroll-area"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "f079d2e3dd9afe850a01c5eed650f2c40377cb93009ccbd4101f192f0080a33a"
+translationSourceHash: "45619faeb183f186f3fb1c9e3e48a22fe95df7022bb1aad27ae6c2c3dc282d02"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

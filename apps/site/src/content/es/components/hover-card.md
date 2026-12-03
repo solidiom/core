@@ -9,7 +9,7 @@ product: Hover Card
 productLayer: component
 status: published
 package: "@solidiom/hover-card"
-translationSourceHash: "793adaf451eaaa24d6786957afb7771fd42b5ea4a3d58cb5cec72ede556961b8"
+translationSourceHash: "8665fbdfd85c57ea7c04526139e537790ddaa6270ef8ce46f1012cece8ff9bf7"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -17,7 +17,7 @@ source:
   export: SwitchExample
   language: tsx
 runnable: true
-translationSourceHash: "1fdecb888c7b71c53668c85aaa9fad308be82929ba16a00f676c416f8a4e374e"
+translationSourceHash: "dc447bd42139a512ac6811b61eff2679c675de53d8b1e3be2e09b5eb93e98243"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

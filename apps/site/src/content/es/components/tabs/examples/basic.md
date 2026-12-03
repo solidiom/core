@@ -17,7 +17,7 @@ source:
   export: TabsExample
   language: tsx
 runnable: true
-translationSourceHash: "0a212c81402cf7677bd551daa985edb5195c6be56412d7fad55ed1fef320bad2"
+translationSourceHash: "fdb89538dee0dc41abdc22a71f4140239a3c529fc88cc78a72882c7a377db115"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/template-ai-workflow"
 stack: vite-solid-router
 portfolios: ["balanced-product"]
-translationSourceHash: "88df17c0670026ad7102e7ec8c95e1d639711976461f79e21ad849f5f5b76674"
+translationSourceHash: "e0b54b1209b472e0a09e136b6b49c365b161e6002c57446405419cab87f294d1"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

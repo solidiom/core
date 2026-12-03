@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/template-api-management"
 stack: vite-solid-router
 portfolios: ["enterprise-platform-governance"]
-translationSourceHash: "64dec767a403c9edf27625e4a2352bbb60c18a83a65e7bb9c7b68737f8ce1615"
+translationSourceHash: "5297174ed61c42c2ad48735d5276cd8074c112c6733385fc5b87ec2c201417db"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

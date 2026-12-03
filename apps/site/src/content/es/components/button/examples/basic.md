@@ -17,7 +17,7 @@ source:
   export: ButtonExample
   language: tsx
 runnable: true
-translationSourceHash: "d44359aa8813d74d65990e7c54076725832aeef75d91561938fb4fdb7564ae42"
+translationSourceHash: "393c7798675f1fe626c103337f4b1f49833f1eb84a744da2656a32a27796e530"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

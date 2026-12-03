@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/recipes-css"
 recipe: "dialog"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "ca4a7cf6d13ee6ca3cb9a3d75e594e20840bfde91b58e13638d886209fe20c08"
+translationSourceHash: "86e3992783343162f93fb1da3debaeadf654840e8e9a24fb96ab697708b4ec68"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

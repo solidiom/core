@@ -16,7 +16,7 @@ source:
   export: EmptyStateExample
   language: tsx
 runnable: true
-translationSourceHash: "b4b8116e5645d9f6d0edd8d69fa7f6b4b2f325561dc42ba9549f6e1f0c90861c"
+translationSourceHash: "3e5c87b1fc1f405c39271ac3d97184eeb2292f4ea45c0c1170a72ef55931cbb4"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

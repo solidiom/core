@@ -12,7 +12,7 @@ date: "2026-08-07"
 authors:
   - solidiom-core
 tags: [styling, tailwind, architecture]
-translationSourceHash: "44f10bc82b67ff8f663b51802cfb70b5096b8ab43afa3c2803c7d42c11ca54b6"
+translationSourceHash: "9076ed301ebdd749f86d068f7e11daada4646b0afeb3bf09090ac1eb5839e735"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

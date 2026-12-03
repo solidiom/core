@@ -9,7 +9,7 @@ product: Context Menu
 productLayer: component
 status: published
 package: "@solidiom/context-menu"
-translationSourceHash: "30d956103831d184d4ce85c877925dfb5ecd3770fb4ef5976a696a17d93d3c20"
+translationSourceHash: "7a9508462bc56de1447568efebe51cd8514d41b6a713ba5891dfaca709baf5a4"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

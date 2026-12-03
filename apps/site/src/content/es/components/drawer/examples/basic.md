@@ -16,7 +16,7 @@ source:
   export: DrawerExample
   language: tsx
   runnable: true
-translationSourceHash: "fcbcc489018317b70eaa11d0d3b1bc04a12ba3fdf601a2a5c5208b5c74f1961b"
+translationSourceHash: "a683bd945c4ee00f5e356625949e642218660a9e348b5c1f77d318f803980077"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -9,7 +9,7 @@ product: Input OTP
 productLayer: component
 status: published
 package: "@solidiom/input-otp"
-translationSourceHash: "d0e37427c71490edf1a74dcdb74b94e4789a697cb4c559d06b0b1547a5564476"
+translationSourceHash: "b867fed2221268ccb2bc85deb2bd21339301409f56a0181c25ea4d3b4ee78abf"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

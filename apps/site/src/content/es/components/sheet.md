@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/recipes-css"
 recipe: "sheet"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "055624387439b293dbd372a467a61d24fbe2ace828bcba4e4c3f811aecc806a6"
+translationSourceHash: "fec33fd1883f6c7bca161dce327d18a9e0a1dfcbc697210c80050d0953ddaa70"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

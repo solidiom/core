@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/recipes-css"
 recipe: "popover"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "59b97dbfc7144ef1456c0b56668148fe2c2675dd6b7a4ed29ac4c5636ae5d43d"
+translationSourceHash: "aecc7645e446b53a97ccd851f67e4d26db2fe84d5029c0c1c7bdd2d0c6328c87"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

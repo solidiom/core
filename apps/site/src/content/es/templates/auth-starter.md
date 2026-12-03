@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/template-auth-starter"
 stack: vite-solid-router
 portfolios: ["balanced-product"]
-translationSourceHash: "6ccbe12fead1e26f5a3d0bc16327341fb26ab22740b04a89ae3d32e93eaa9995"
+translationSourceHash: "6923019e28c8f9bbfb5275c83c731b85c298eca0fe241add406acae3b274273a"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -16,7 +16,7 @@ source:
   export: ContextMenuExample
   language: tsx
 runnable: true
-translationSourceHash: "6fef38a2f0b4e570655ad008e85a198d7130efb40782da9d84d6a1f695abc4e5"
+translationSourceHash: "a9b2e637d12f340df31f8e427137a6b1f25e48c59f82ee659fbc77875f301577"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

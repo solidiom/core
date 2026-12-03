@@ -9,7 +9,7 @@ product: Tree
 productLayer: component
 status: published
 package: "@solidiom/tree"
-translationSourceHash: "b1a283b647b0e75dea341e0bbb49cda75502ac77648a6c1fc4d905eecab03bf9"
+translationSourceHash: "c936b5c4d2a67b759acadda6a4f56bc36e47940ae3d9550386cd25060494b8f6"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

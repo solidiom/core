@@ -10,7 +10,7 @@ productLayer: theme
 status: published
 themeSchemaVersion: 1
 outputs: ["css", "tailwind"]
-translationSourceHash: "0e3d3a70de40623d6c275dd0d20c828974cc065ce6598fbd17db354a9dbb7d08"
+translationSourceHash: "ba0794e2d767c9c1db0f3aef1444afa93e3abd3df6df185501ce77af9396c5f5"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

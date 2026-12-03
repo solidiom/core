@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/recipes-css"
 recipe: "kbd"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "6d13e46f0787425396cb3eb5898038bdd9abf0ad8ab22cabef7fa40fa7c6ec9f"
+translationSourceHash: "ef5ddda5cf2aa768e2b1836444744063a3fffb53b8de900a19d2850186903a37"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

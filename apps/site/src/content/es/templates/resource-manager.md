@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/template-resource-manager"
 stack: vite-solid-router
 portfolios: ["balanced-product", "enterprise-platform-governance"]
-translationSourceHash: "2daa6da28f8d16250cb945e0d77f2fa8f2d800406b4887659c328145060065d0"
+translationSourceHash: "a0319efe8b72d7682d9a9e1b18a29ad62c4764987b5b2d86718235f10d341a10"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

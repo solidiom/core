@@ -9,7 +9,7 @@ product: Label
 productLayer: component
 status: published
 package: "@solidiom/label"
-translationSourceHash: "88a1fc067ee2421e379ec528a446f66b5d6f81d27c7ee6b8fddb24a62f614dde"
+translationSourceHash: "2112725a7d0930d1b9f016b187839d2b7192fcff24e72df070d84cf6bb7fe8de"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

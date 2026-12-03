@@ -17,7 +17,7 @@ source:
   export: ComboboxExample
   language: tsx
   runnable: true
-translationSourceHash: "05cd9113fe185e41ffa61214aa0b15e2fb484ef287c184fd5d68c172ee18de3a"
+translationSourceHash: "1c867dc0f8ea61225b3a89b4514a482c7d091cce5beb4cf85767f24f3b641dcc"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

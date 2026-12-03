@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/astrojs-solid-next"
 stack: astro-solid
 portfolios: ["balanced-product"]
-translationSourceHash: "29467acafd0527bd784f4d8cd9cb461c012bfd9b1e367cf3c9e854895d1f0d81"
+translationSourceHash: "4efcacf688fe03f61dab781aaf153c2c21d56848265aa8fa3160cab8a243f862"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

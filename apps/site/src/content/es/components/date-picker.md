@@ -9,7 +9,7 @@ product: Date Picker
 productLayer: component
 status: published
 package: "@solidiom/date-picker"
-translationSourceHash: "f5dbe73e95515632aefa7d1743ae3c97e705d49198b0a635f92442ae29c8d4c5"
+translationSourceHash: "176b2ede3d6552e19d89efbe3d887976cff2fdfafc62600faae0434cd6f1a4d8"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

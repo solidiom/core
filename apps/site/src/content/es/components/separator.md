@@ -9,7 +9,7 @@ product: Separator
 productLayer: component
 status: published
 package: "@solidiom/separator"
-translationSourceHash: "9e49d76bd5fbb6e1ff3a9096e9a117302ffecd5c75fdb8186dcd03e5ea37781d"
+translationSourceHash: "7257739bcf6d8d429178bd53881ba489ff6f02b99f7f2c6d1474a652555be1d4"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

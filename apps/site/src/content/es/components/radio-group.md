@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/recipes-css"
 recipe: "radio-group"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "7178571133674df32cb70ae34491c1821928caddd8a5d28db4222803de4a892a"
+translationSourceHash: "f28ac3fc2049ebdfde07cc48717125806d695ed82fe462a612fb020e8cd2bd4d"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

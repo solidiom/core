@@ -8,7 +8,7 @@ maturity: draft
 product: "Solidiom"
 productLayer: page
 status: draft
-translationSourceHash: "7b99aef8aea68d83717cf6818d7c4c8696ace3e381d0bfd0b012bc37b26b17be"
+translationSourceHash: "c5be8b90d5d189cba4b25ae6fea46c31935b981479e1969b16c77ceba9fc3ecd"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

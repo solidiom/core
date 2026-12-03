@@ -28,6 +28,6 @@ consumerDuties:
   - "Usa Field.Control cuando el control necesite relaciones reactivas de etiqueta, descripción o error."
 nonApplicableCriteria: []
 reviewStatus: draft
-translationSourceHash: "d504521ef34e199e3495f8872f93ac378f86139903875391cc5d6dbcd707267a"
+translationSourceHash: "ea6cdabeb00ed88af5aa1d5ffe7ee24916a78a1cf32316b175c01bb028e4e7df"
 translationStatus: draft
 ---

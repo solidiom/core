@@ -16,7 +16,7 @@ source:
   export: CarouselExample
   language: tsx
   runnable: true
-translationSourceHash: "c62eba75f252232e303ea8e80669e1d4aec2cb9b11148eb0082be20e5a8c52a5"
+translationSourceHash: "48f2e409f0a5858163ff18740a8afdad5494f2a85b69ade9ced0f0533078492e"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

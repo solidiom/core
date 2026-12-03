@@ -9,7 +9,7 @@ product: Toggle Group
 productLayer: component
 status: published
 package: "@solidiom/toggle-group"
-translationSourceHash: "e47b2788ddf9879b9370eaefc0d19db740d94cf8636fb53900cafc8f6debd08e"
+translationSourceHash: "0fccae8ab2fe06136c787c9c59657d354f2a2937b656ea38117ccb53f575a5bf"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

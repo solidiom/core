@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/template-documentation-site"
 stack: vite-solid-router
 portfolios: ["balanced-product"]
-translationSourceHash: "9524d4618434cfd547df5c65d9d6916bfa7600e11f6da3903746d23514cf0092"
+translationSourceHash: "62dfd8ca821e1dbeb889c28bffed1ee427d9a8879e5d87a3e30d91d1e423986d"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

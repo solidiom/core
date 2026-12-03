@@ -9,7 +9,7 @@ product: Alert Dialog
 productLayer: component
 status: published
 package: "@solidiom/alert-dialog"
-translationSourceHash: "3a70186082f206641156305a4e83fc6e95f00cd28cc5c3b5f9bdf836febff48b"
+translationSourceHash: "4b2f452e55bbcf456eb02f388b04d19b4d019d4398f0e56d2b68c41443699975"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

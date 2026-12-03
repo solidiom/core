@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/recipes-css"
 recipe: "checkbox"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "9d96704753a79d21a27b6649188a74323db742292fd57982c98de8c488ecd62c"
+translationSourceHash: "21b342072b31e04bdc5b059c5b351c2f5fc6db659088fafebccc6fd1e7ce4188"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

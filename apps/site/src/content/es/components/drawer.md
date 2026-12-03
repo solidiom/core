@@ -9,7 +9,7 @@ product: Drawer
 productLayer: component
 status: published
 package: "@solidiom/drawer"
-translationSourceHash: "4dc6ac5f24d156196ca5274be81ef8ac8ebe3ac181d4f9029576469db5eadcb2"
+translationSourceHash: "59705cee8b7ab29d0235297c4086bb95dd9252116340548dbb81938186425141"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

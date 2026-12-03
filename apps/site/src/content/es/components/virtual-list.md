@@ -9,7 +9,7 @@ product: Virtual List
 productLayer: component
 status: published
 package: "@solidiom/virtual-list"
-translationSourceHash: "b13d63ac2a1993a122184bf761113e7c590966f41e7a66e3f414b83e5fe53016"
+translationSourceHash: "7da120d1977d1af9c3092956627c48e072bc5631153d10e4c7ee022771d93b9e"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

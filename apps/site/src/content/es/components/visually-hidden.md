@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/recipes-css"
 recipe: "visually-hidden"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "3ed01974c7f271af7fbb9dbd91d7139fbe49dcf9a3d02de3d32233c300eb088c"
+translationSourceHash: "222640a5cf78755174b81d74a777ae8ed8f3c8f97e8fdbd76b6eb856e3ebfc98"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -17,7 +17,7 @@ source:
   export: CheckboxExample
   language: tsx
 runnable: true
-translationSourceHash: "bb73254b3196f2f4fd0681544560f31e9446d194ac77098bb22619a299376b9a"
+translationSourceHash: "4f6587591fb2a07506f6d4ea2fdcd1ac65f97c4875bddbdc8a45bee2b2898f78"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

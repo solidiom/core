@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/template-support-operations"
 stack: vite-solid-router
 portfolios: ["enterprise-platform-governance"]
-translationSourceHash: "172b6a5fb5b580b6a82fd52bbd21f55e610b7757d526ddcf4070898cb9f9489e"
+translationSourceHash: "0c5fd085ad8ea31677f5dae17a00d62fad90984770d24e667075970b6bc24b2e"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

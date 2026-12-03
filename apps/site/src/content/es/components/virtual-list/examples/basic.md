@@ -16,7 +16,7 @@ source:
   export: VirtualListExample
   language: tsx
   runnable: true
-translationSourceHash: "ec6794a67bbbf4a527cb9e04f113236c0a939544b3d7a8cc33d2f0b7d9e6f756"
+translationSourceHash: "b2ecc89ddc24dc5651052c805a3b153c6b375fcd943c7c9742199ea20b65fbb3"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

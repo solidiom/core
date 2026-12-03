@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/template-multi-tenant-admin"
 stack: vite-solid-router
 portfolios: ["balanced-product", "enterprise-platform-governance"]
-translationSourceHash: "ad8a65637ca548edaeedc40c9123a758001f8170342459119f80c32bb28913af"
+translationSourceHash: "1e0ae8a01bdfe8c26391fcd69246843b21e3f62268ffdc2f0ebd20d4ede9b53f"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

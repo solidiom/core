@@ -8,7 +8,7 @@ maturity: ga
 product: "Solidiom"
 productLayer: guide
 status: draft
-translationSourceHash: "21419a26f3ad1ec39ac8355946327fe521ac59f17d42d6d69120e9232cf3ba5d"
+translationSourceHash: "107cd6d253e2b0e44825c3885055982d3f44728054d5aa3f41059f977105323b"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

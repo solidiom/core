@@ -9,7 +9,7 @@ product: Carousel
 productLayer: component
 status: published
 package: "@solidiom/carousel"
-translationSourceHash: "0c7667be4acb9c7c24692c2e03f02393339327a857abd29489d5fa4942430e57"
+translationSourceHash: "b83c5bed6487e31bd10bfd3c9254bdc814fd655424691201d6b5839bc312e05e"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -17,7 +17,7 @@ source:
   export: PopoverExample
   language: tsx
 runnable: true
-translationSourceHash: "e7eda9411245f33c3eb92ab0c476840553cd97e5bc54eddc0159a5728e85a2e6"
+translationSourceHash: "e7e38268c0254738155f882badda4f48d82421cf6a1368e75f3542244899be70"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

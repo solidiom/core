@@ -9,7 +9,7 @@ product: Empty State
 productLayer: component
 status: published
 package: "@solidiom/empty-state"
-translationSourceHash: "f707ecc423f6b999140d294f58478703c8ba255817464d0335389068759f0b14"
+translationSourceHash: "53b74276a393e6dbff1e5180a3753d7ba6c78799bb9b06968235118fa4ff5790"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

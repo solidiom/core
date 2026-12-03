@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/recipes-css"
 recipe: "command-palette"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "ce37746eba1d1985027bdf0d3260faa679046f465973e0bee1901d57d48c4307"
+translationSourceHash: "efd07f59dcd482d74cad4d3788d174add5fea364de5e1c77344b3fdae99d2674"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

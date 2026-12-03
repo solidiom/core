@@ -9,7 +9,7 @@ product: Skeleton
 productLayer: component
 status: published
 package: "@solidiom/skeleton"
-translationSourceHash: "477ad3d3bd6d4add4035b9489a5a7bf277cae63aed510a6929a850cc7c6b61e9"
+translationSourceHash: "5dff2780388345ed0c631bd53fe367488aa00a436093b1d850e652dc1bc78cca"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

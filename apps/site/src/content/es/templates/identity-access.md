@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/template-identity-access"
 stack: vite-solid-router
 portfolios: ["enterprise-platform-governance"]
-translationSourceHash: "cb72790d174dff98720d552c1dd017c3684190b19bbbac71ebe63c592445222e"
+translationSourceHash: "275d73bff04266f781a0482558819612eddb8978e8cd5a6ed4f24d11ed6fb6dd"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -9,7 +9,7 @@ product: Listbox
 productLayer: component
 status: published
 package: "@solidiom/listbox"
-translationSourceHash: "9efab80c0f35ad278872f75d0ea3210afd707f1270b61993ee3d7cc06e5bfeaf"
+translationSourceHash: "1a20c58c73536fd6ce070577fd1e9e5c038c6151c5fe9bd22854669ae400a20c"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

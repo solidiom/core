@@ -17,7 +17,7 @@ source:
   path: apps/site/src/components/CardExample.tsx
   export: CardExample
   language: tsx
-translationSourceHash: "916e51cf492dcf3fed4117a16d9b01d26b4fff81fbc0a20c46032271f93862be"
+translationSourceHash: "318f70d8bd68af9ea91747121feae0d6d3b28778b2fcc8818b4987f5039fdf8f"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

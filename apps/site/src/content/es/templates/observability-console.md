@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/template-observability-console"
 stack: vite-solid-router
 portfolios: ["balanced-product", "enterprise-platform-governance"]
-translationSourceHash: "b1cb3a69bc907f4bfbc70ac62497c5a73b6d3d5eb46c26762135f40966f96337"
+translationSourceHash: "e13e0776a3f2723917276c530958026da265d4e9c982585c3ce6ff713e6aba71"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

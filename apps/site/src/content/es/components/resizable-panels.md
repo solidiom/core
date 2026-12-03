@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/recipes-css"
 recipe: "resizable-panels"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "10de596d182577369db592d08e06a9defa089ee4550d25e40474e3fbf138f021"
+translationSourceHash: "d8d3f619301b2b8316e9289a09d0664c00ea888348ab7efa57b9b22cb3340c68"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

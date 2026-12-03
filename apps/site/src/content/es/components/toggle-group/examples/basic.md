@@ -16,7 +16,7 @@ source:
   export: ToggleGroupExample
   language: tsx
 runnable: true
-translationSourceHash: "9a9082afd1187811e03eff8e930c1536d2f0dc8fb565ab1f0a4448503e035f02"
+translationSourceHash: "99d4c794674cebebb3f52944f006b33dc2c25854e2f7ed08841208af27347d42"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -25,7 +25,7 @@ status: published
 date: "2026-08-07"
 kind: release
 version: "0.0.1-ga"
-translationSourceHash: "7b11de3a3b16bf796d1ae4643e0d683a5b444771ddd455558f9aa13e70c1eaf6"
+translationSourceHash: "71a0694c1cc6130dfb68f934c1a62376e6f65d817d1e3d59a650c32ef473a753"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-22"

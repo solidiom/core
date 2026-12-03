@@ -16,7 +16,7 @@ source:
   export: InputOtpExample
   language: tsx
 runnable: true
-translationSourceHash: "b8c06cf347438d335dc79d96253c8cb53912bfc9968dffcc3e2ca5da5852cec8"
+translationSourceHash: "1e9d708f5be60d5b75164ba05df5524e3f4f82ba8a439b2eced83d47f9d0bef0"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

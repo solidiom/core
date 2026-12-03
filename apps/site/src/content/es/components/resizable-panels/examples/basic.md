@@ -17,7 +17,7 @@ source:
   export: ResizablePanelsExample
   language: tsx
   runnable: true
-translationSourceHash: "fbb4e225a23f19aaa19f609b3e3dd34922316dc568d3e486473e7bcd86b38a06"
+translationSourceHash: "f804b58088bbc9eea6410adb3233ea9c9ac1c5d022948ad1032e0a15517d94ad"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

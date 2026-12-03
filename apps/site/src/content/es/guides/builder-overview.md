@@ -16,7 +16,7 @@ locale: es
 maturity: ga
 order: 9
 audience: beginner
-translationSourceHash: "7acd2d655551ace500058822d296e5dfb8dbdea262ae3cf697dd0179a564328d"
+translationSourceHash: "40d256a49f2626fe1a984bbdd93fa19396b6080da688833667207076d5b1b4a0"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

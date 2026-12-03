@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/recipes-css"
 recipe: "spinner"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "aa4cde00e706a154aafc78f8e5655bcf35a6649121fcba7eefa2b8d1b1b63949"
+translationSourceHash: "4c1fe67cf234cbb7fe29319461f3ea5447f63e5de44d3d42913d561ff1d55e15"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

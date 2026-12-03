@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/template-onboarding-app"
 stack: vite-solid-router
 portfolios: ["balanced-product"]
-translationSourceHash: "df3cc86cff3e2b18b21cccc73132ece3b562cdb6dd5aefe723044df64ca17fcc"
+translationSourceHash: "c425df8afdad79d85a4518774b6e2201353516f125b430873330f5484900578c"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

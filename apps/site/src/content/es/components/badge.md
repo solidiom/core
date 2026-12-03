@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/recipes-css"
 recipe: "badge"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "6be248162bee42576351a19b61f368217a82e9b4e8943fa785b7ecb1a82bc0fe"
+translationSourceHash: "d59276f6b875410cecc311b0176437333fd0f2a865ed4c01f2d43110cba8f9c5"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

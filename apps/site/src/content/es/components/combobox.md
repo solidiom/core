@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/recipes-css"
 recipe: "combobox"
 stylingOutputs: ["css", "tailwind", "unocss"]
-translationSourceHash: "6c4014a458a3747192dddf8bcde9df1220c5e98c5a1f52ff11e534d5cb420eb5"
+translationSourceHash: "4c57107494afae608debaa8fa90675661c5c60f299e7db09677d5e15f4cb35e4"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

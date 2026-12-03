@@ -16,7 +16,7 @@ source:
   export: DatePickerExample
   language: tsx
 runnable: true
-translationSourceHash: "4ba3f7a7ea20104370b52948b5bfc622564dafee75a18eba367c3b32bb2ad4bf"
+translationSourceHash: "1e339320f9349fefb1d63f786c75b3718c82edb69dca326acb31bba7f074f920"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

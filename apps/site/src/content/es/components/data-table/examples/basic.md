@@ -17,7 +17,7 @@ source:
   export: DataTableExample
   language: tsx
 runnable: true
-translationSourceHash: "352bd574fdd546ce08d451f66a89e6e213413bc212d33d12dc22f066f19ef1b8"
+translationSourceHash: "f313fcff0ac3135bb2ff77d34f001a2f4625b1f17e411c853644b3dc415175fe"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -11,7 +11,7 @@ status: published
 package: "@solidiom/template-billing-operations"
 stack: vite-solid-router
 portfolios: ["enterprise-platform-governance"]
-translationSourceHash: "9a0f685be8ea0668204f2890386596825eb36186a8b96525e4707b50b89383e4"
+translationSourceHash: "94bebfcdad58a487cc47a43af72984b25892a7ccfaa823872ca10ffad373c717"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

@@ -9,7 +9,7 @@ product: Slider
 productLayer: component
 status: published
 package: "@solidiom/slider"
-translationSourceHash: "f1239d2d3d9a4a631825656e8f240578f1f0f330e1944e6de55f56967c0edfc8"
+translationSourceHash: "5d5a7067b1d51e806ebbfd973e7bdfb0e6c3800f2af37da2a05c9ce55b0b838c"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"

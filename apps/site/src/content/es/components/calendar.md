@@ -9,7 +9,7 @@ product: Calendar
 productLayer: component
 status: published
 package: "@solidiom/calendar"
-translationSourceHash: "5915f5c222c587f398cac0596522746da3656d6db25ae2e253b26d2a7449e3ed"
+translationSourceHash: "443890d6d329c70c970087f9b89540e920375a1571b08e47d4b6ab23cfc71b5f"
 translationStatus: "human-reviewed"
 translationReviewedBy: "solidiom-team"
 translationReviewedAt: "2026-08-18"
