@@ -423,6 +423,19 @@
   opacity: 1;
 }
 
+/* The logo is a black wordmark on transparency; Erebine publishes no white
+   variant, so the ink is adapted to near-white wherever the dark palette is
+   active — explicit theme choice or OS preference with no choice made. */
+:root[data-theme="dark"] .supporters__logo-img {
+  filter: invert(95%) sepia(3%) saturate(90%) hue-rotate(178deg) brightness(98%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) .supporters__logo-img {
+    filter: invert(95%) sepia(3%) saturate(90%) hue-rotate(178deg) brightness(98%);
+  }
+}
+
 /* ─── OWNERSHIP ─── */
 .ownership {
   max-width: 72rem;
