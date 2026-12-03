@@ -1,0 +1,10 @@
+name: solidiom-github-runner
+runtime:
+  name: nodejs
+  options:
+    packagemanager: pnpm
+    typescript: true
+description: Self-hosted GitHub Actions runner pool on OpenStack for solidiom/core (Ubuntu 26.04, native Podman)
+backend:
+  url: file://./.pulumi-state
+main: src/index.ts

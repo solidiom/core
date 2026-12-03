@@ -232,19 +232,17 @@ describe("release workflow policy", () => {
 
     for (const workflow of [packages, site, nightly, release]) {
       expect(workflow).not.toMatch(/^\s+playwright:\s/m)
-      // A job container cannot run on the self-hosted pool: that runner agent
-      // is itself containerized, so its externals mount (/__e) is absent on the
-      // container host and every JavaScript action fails to start.
+      // Trusted Playwright container jobs run on the native-Podman OpenStack VM
+      // pool (`self-hosted-dfw-flex`, provisioned by `tools/github-runner`).
       for (const [, runner] of workflow.matchAll(
         /^ {4}runs-on:\s*(.+?)\s*\n(?:^ {4}#.*\n)*^ {4}container:/gm,
       )) {
-        expect(runner).toBe("ubuntu-latest")
+        expect(runner).toBe("self-hosted-dfw-flex")
       }
-      expect(workflow).not.toMatch(/^ {4}runs-on:.*self-hosted.*\n(?:^ {4}#.*\n)*^ {4}container:/m)
     }
 
     expect(read("tools/ci/validate-workflows.mjs")).toContain(
-      "declares a job container and must set runs-on:",
+      "declares a job container and must run on an approved container-capable runner",
     )
   })
 
@@ -303,9 +301,9 @@ describe("release workflow policy", () => {
       required.indexOf("\n  required:"),
     )
 
-    expect(required.split(trustedMainRunner)).toHaveLength(7)
+    expect(required.split(trustedMainRunner)).toHaveLength(8)
     expect(policy).toContain("actions/setup-node@")
-    expect(secretScan).toContain("runs-on: ubuntu-latest")
+    expect(secretScan).toContain(trustedMainRunner)
     expect(qualification).toContain("runs-on: ubuntu-latest")
     expect(tag).toContain("types: [closed]")
     expect(tag).toContain("github.event.pull_request.merged == true")

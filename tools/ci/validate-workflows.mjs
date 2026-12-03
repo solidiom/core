@@ -18,9 +18,15 @@ const files = [...workflowFiles, ...actionFiles]
 const errors = []
 const thirdPartyAction = /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+(?:\/[A-Za-z0-9_.-]+)*$/
 const selfHostedLabel = /\bself-hosted(?:[-\w]*)?\b/
+const selfHostedPoolRunner = "self-hosted-dfw-flex"
 const trustedPullRequestRunner =
   "${{ github.event_name == 'pull_request' && 'ubuntu-latest' || 'self-hosted-dfw-flex' }}"
 const hostedRunner = "ubuntu-latest"
+const containerCapableRunners = new Set([
+  hostedRunner,
+  selfHostedPoolRunner,
+  trustedPullRequestRunner,
+])
 const runnerValues = (text) =>
   [...text.matchAll(/^\s*runs-on:\s*(.+?)\s*$/gm)].map(([, value]) => value)
 
@@ -70,16 +76,16 @@ for (const file of files) {
       errors.push(`${display}: workflow container image must be pinned by digest`)
     }
   }
-  // The self-hosted pool runs the runner agent itself inside a container, so a
-  // job container's externals mount (/__e) resolves to a path that does not
-  // exist on the container host and no JavaScript action can start. Job
-  // containers must therefore run on hosted runners.
+  // The OpenStack VM runner pool (`tools/github-runner`) runs the runner agent
+  // natively on Ubuntu 26.04 with rootless Podman, so trusted container jobs
+  // can target `self-hosted-dfw-flex` (untrusted PRs still stay on `ubuntu-latest`
+  // per the pull_request policy check below).
   for (const job of jobBlocks(text)) {
     if (!/^ {4}container:/m.test(job.text)) continue
     const jobRunners = runnerValues(job.text)
-    if (jobRunners.length !== 1 || jobRunners[0] !== hostedRunner) {
+    if (jobRunners.length !== 1 || !containerCapableRunners.has(jobRunners[0])) {
       errors.push(
-        `${display}: job '${job.name}' declares a job container and must set runs-on: ${hostedRunner} (self-hosted runners cannot mount runner externals into a job container)`,
+        `${display}: job '${job.name}' declares a job container and must run on an approved container-capable runner (${[...containerCapableRunners].join(", ")})`,
       )
     }
   }

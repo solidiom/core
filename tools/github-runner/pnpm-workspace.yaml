@@ -1,0 +1,7 @@
+# Standalone pnpm workspace root so tools/github-runner stays isolated from
+# the parent @solidiom/monorepo workspace and lockfile.
+packages:
+  - "."
+
+allowBuilds:
+  protobufjs: false

@@ -1,0 +1,27 @@
+{
+  "name": "@solidiom/github-runner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pulumi OpenStack infrastructure for solidiom/core self-hosted GitHub Actions runners (Ubuntu 26.04, native Podman)",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "preview": "pulumi preview",
+    "up": "pulumi up",
+    "destroy": "pulumi destroy"
+  },
+  "dependencies": {
+    "@pulumi/openstack": "^5.6.0",
+    "@pulumi/pulumi": "^3.279.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.0"
+  }
+}

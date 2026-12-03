@@ -80,3 +80,10 @@ apps/site/public/templates/__preview__/
 # DeepWork workflow local state (session scratch, review instructions, job
 # manifests). Tool-local, machine-specific, never committed.
 .deepwork/
+
+# Pulumi self-hosted runner infrastructure (isolated standalone project + local state)
+tools/github-runner/node_modules/
+tools/github-runner/dist/
+tools/github-runner/.pulumi/
+tools/github-runner/.pulumi-state/
+tools/github-runner/Pulumi.*.local.yaml

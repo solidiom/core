@@ -32,7 +32,12 @@ export default defineConfig({
       "tools/**/*.{test,spec}.ts",
       "apps/site/src/**/*.{test,spec}.ts",
     ],
-    exclude: ["**/*.browser.{test,spec}.*", "packages/*/source/**", "**/node_modules/**"],
+    exclude: [
+      "**/*.browser.{test,spec}.*",
+      "packages/*/source/**",
+      "tools/github-runner/**",
+      "**/node_modules/**",
+    ],
     environment: "node",
     // Several tools tests drive real generators against the real tree —
     // registry-build.test.ts shells out to registry-build.ts, which hashes

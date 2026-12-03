@@ -1,0 +1,53 @@
+# Example Pulumi stack configuration for solidiom/core OpenStack GitHub runners.
+#
+# Copy to Pulumi.prod.yaml (or initialize a stack with `pulumi stack init prod`),
+# then set sensitive values via `pulumi config set --secret`:
+#
+#   pulumi config set --secret solidiom-github-runner:githubAppPrivateKey -- "$(cat /path/to/app.private-key.pem)"
+#
+# OpenStack credentials are read from standard OS_* environment variables or
+# ~/.config/openstack/clouds.yaml (export OS_CLOUD=<cloud-name>).
+
+config:
+  solidiom-github-runner:namePrefix: solidiom-gh-runner
+  solidiom-github-runner:runnerCount: "2"
+  solidiom-github-runner:flavorName: gp.0.8.16
+  solidiom-github-runner:imageName: Ubuntu 26.04
+  solidiom-github-runner:rootVolumeSizeGb: "40"
+  solidiom-github-runner:dataVolumeSizeGb: "120"
+  # Optional Cinder volume type (e.g. ssd, nvme, __DEFAULT__)
+  # solidiom-github-runner:volumeType: ssd
+  # Optional OpenStack availability zone
+  # solidiom-github-runner:availabilityZone: nova
+
+  # Managed Neutron network/subnet/router provisioned by Pulumi.
+  # Set externalNetworkName to your OpenStack cloud's external/public network.
+  solidiom-github-runner:externalNetworkName: public
+  solidiom-github-runner:subnetCidr: 10.42.0.0/24
+  solidiom-github-runner:dnsNameservers:
+    - 1.1.1.1
+    - 8.8.8.8
+  solidiom-github-runner:assignFloatingIp: "false"
+
+  # Security: zero inbound traffic by default. Set both keys to allow break-glass SSH.
+  # solidiom-github-runner:sshAllowedCidrs:
+  #   - 203.0.113.10/32
+  # solidiom-github-runner:sshPublicKey: ssh-ed25519 AAAA...
+
+  # GitHub App authentication (mints short-lived 1h registration tokens per --ephemeral job)
+  solidiom-github-runner:githubScope: repo
+  solidiom-github-runner:githubOwner: solidiom
+  solidiom-github-runner:githubRepo: core
+  solidiom-github-runner:githubAppId: "123456"
+  solidiom-github-runner:githubAppInstallationId: "12345678"
+  # Set via: pulumi config set --secret solidiom-github-runner:githubAppPrivateKey -- "$(cat app.pem)"
+  solidiom-github-runner:runnerLabels:
+    - self-hosted-dfw-flex
+    - openstack
+    - ubuntu-26.04
+    - podman
+
+  # Reliability & cache retention
+  solidiom-github-runner:enableAntiAffinity: "true"
+  solidiom-github-runner:nxCacheMaxGb: "15"
+  solidiom-github-runner:pnpmStoreMaxGb: "15"
