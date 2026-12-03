@@ -4,7 +4,7 @@ title: "Crear un proyecto desde una plantilla"
 description: "Cómo generar un nuevo proyecto Solidiom desde una plantilla con solidiom create, incluyendo opciones de estilo, gestor de paquetes, y validaciones de seguridad."
 keywords: [create, crear, plantilla, proyecto, scaffolding, template, solidiom]
 locale: es
-maturity: beta
+maturity: ga
 order: 4
 audience: beginner
 translationSourceHash: "1c416ecf8ecb74b0bc142ec150494518adea1a4ed5d40c5649a6f5bb41e25d4e"

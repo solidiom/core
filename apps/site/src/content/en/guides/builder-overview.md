@@ -11,7 +11,7 @@ keywords:
   - export
   - share
 locale: en
-maturity: beta
+maturity: ga
 order: 9
 audience: beginner
 ---
@@ -77,7 +77,7 @@ Generate a shareable URL that encodes your theme. The URL uses base64url encodin
 
 ## Privacy
 
-The builder does not send theme values, colors, or user-generated content to any server. Analytics track only categorical events (opened, exported format, shared) without free-form data. See the [Privacy page](/privacy) for details.
+The builder does not send theme values, colors, or user-generated content to any server. Analytics track only categorical events (opened, exported format, shared) without free-form data. See the [Privacy page](/privacy/) for details.
 
 ## Limitations
 
@@ -96,4 +96,4 @@ Themes use a versioned schema (`contentSchemaVersion`). The current schema versi
 - Exported JSON includes the schema version for forward compatibility.
 - The builder supports migrating between schema versions when a migration chain is defined.
 
-For the full technical specification, see the [Theme Contract](/docs/contracts/theme-contract).
+For the full technical specification, see the [Theme Contract](/themes/builder/).

@@ -5,6 +5,7 @@ doc_type: plan
 audience: "Solidiom project leads, contributors"
 tags: [solidiom, plan, ga, v1, v2, post-ga, growth]
 lifecycle: active
+maturity: ga
 authority: task definitions for Phase 4, Phase 5, and M6
 volatility: medium
 date: 2026-08-08

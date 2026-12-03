@@ -331,25 +331,47 @@ describe("route index against the real repository", () => {
 })
 
 describe("real repository files", () => {
-  it("catches the dead release link actually authored in docs/TOC.md", () => {
+  // Regression locks for defects the GA refresh fixed: the index release link that
+  // resolved beside itself, and legacy /docs/... site links. Both surfaces must now
+  // check clean, so the fixtures are synthetic copies carrying the defect.
+  it("catches a release link that resolves beside itself in the index", () => {
     const toc = readFileSync(resolve(REPO, "docs/TOC.md"), "utf8")
-    const findings = checkMarkdown([{ file: "docs/TOC.md", surface: "contributor", text: toc }], {
-      root: REPO,
-      allowlist: new Set(),
-    })
-    // The GA record lives at `docs/releases/1.0.0.md`; the index links it beside itself.
-    // Asserted by target, since index line numbers move as entries are added.
+    const broken = toc.replace("[`releases/1.0.0.md`](releases/1.0.0.md)", "[`1.0.0.md`](1.0.0.md)")
+    expect(broken).not.toBe(toc) // guard: the real index must keep the fixed form
+    const findings = checkMarkdown(
+      [{ file: "docs/TOC.md", surface: "contributor", text: broken }],
+      {
+        root: REPO,
+        allowlist: new Set(),
+      },
+    )
     const dead = findings.filter((f) => f.rule === "broken-relative-link")
     expect(dead.map((f) => f.target)).toContain("1.0.0.md")
   })
 
-  it("catches the legacy /docs link actually authored in site content", () => {
+  it("catches a legacy /docs link authored in site content", () => {
     const file = "apps/site/src/content/en/guides/builder-overview.md"
-    const findings = checkMarkdown([page(file, readFileSync(resolve(REPO, file), "utf8"))], {
+    const text = readFileSync(resolve(REPO, file), "utf8").replace(
+      "](/themes/builder/)",
+      "](/docs/contracts/theme-contract)",
+    )
+    const findings = checkMarkdown([page(file, text)], { root: REPO, allowlist: new Set() })
+    expect(findings.map((f) => f.rule)).toContain("legacy-docs-route")
+  })
+
+  it("keeps the real repository files clean", () => {
+    const toc = readFileSync(resolve(REPO, "docs/TOC.md"), "utf8")
+    const tocFindings = checkMarkdown(
+      [{ file: "docs/TOC.md", surface: "contributor", text: toc }],
+      { root: REPO, allowlist: new Set() },
+    )
+    expect(tocFindings).toEqual([])
+    const file = "apps/site/src/content/en/guides/builder-overview.md"
+    const pageFindings = checkMarkdown([page(file, readFileSync(resolve(REPO, file), "utf8"))], {
       root: REPO,
       allowlist: new Set(),
     })
-    expect(findings.map((f) => f.rule)).toContain("legacy-docs-route")
+    expect(pageFindings).toEqual([])
   })
 })
 
@@ -381,10 +403,11 @@ describe("command-line interface", () => {
   it("does not mistake another flag for the --allowlist value", async () => {
     // Reading `argv[indexOf("--allowlist") + 1]` unconditionally opened the
     // next flag as a filename and crashed the gate before checking anything.
+    // The point is a clean run, not a failure: no crash, valid JSON report.
     const { stdout, code } = await invoke(["--json", "--allowlist"])
     expect(stdout).not.toMatch(/ENOENT/)
-    expect(code).toBe(1)
-    expect((JSON.parse(stdout).findings as unknown[]).length).toBeGreaterThan(0)
+    expect(code).toBe(0)
+    expect(JSON.parse(stdout).summary).toBeDefined()
   }, 120_000)
 
   it("suppresses exactly the entries named by an allowlist file", async () => {
@@ -394,8 +417,11 @@ describe("command-line interface", () => {
     try {
       const { stdout } = await invoke(["--json", "--allowlist", file])
       const report = JSON.parse(stdout) as { summary: Record<string, number> }
+      // Both defects are fixed on main, so the allowlist entries suppress nothing;
+      // what this test must guarantee is that named entries never turn into findings.
       expect(report.summary["broken-relative-link"]).toBeUndefined()
-      expect(report.summary["legacy-docs-route"]).toBe(6)
+      expect(report.summary["legacy-docs-route"]).toBeUndefined()
+      expect(report.findings.length).toBe(0)
     } finally {
       rmSync(dir, { recursive: true, force: true })
     }

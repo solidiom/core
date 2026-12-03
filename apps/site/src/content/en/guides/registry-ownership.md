@@ -12,7 +12,7 @@ keywords:
   - lockfile
   - provenance
 locale: en
-maturity: beta
+maturity: ga
 order: 11
 audience: intermediate
 ---
@@ -112,6 +112,6 @@ Verification is disabled. Source files are still hashed and compared against the
 
 ## Related Guides
 
-- [CLI Overview](/guides/cli-overview) — Commands, flags, and configuration
-- [Verify Artifacts and Registry](/guides/cli-verify) — `solidiom verify` in detail
-- [Add a Primitive](/guides/cli-add) — Package and source mode
+- [CLI Overview](/guides/cli-overview/) — Commands, flags, and configuration
+- [Verify Artifacts and Registry](/guides/cli-verify/) — `solidiom verify` in detail
+- [Add a Primitive](/guides/cli-add/) — Package and source mode

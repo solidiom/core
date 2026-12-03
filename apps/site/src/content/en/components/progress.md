@@ -4,7 +4,7 @@ title: Progress
 description: Linear progress indicator with determinate and indeterminate modes.
 keywords: [progress, indicator, loading, determinate, indeterminate, bar]
 locale: en
-maturity: beta
+maturity: ga
 product: Progress
 productLayer: component
 status: published

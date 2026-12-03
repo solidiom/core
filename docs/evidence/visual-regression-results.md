@@ -5,6 +5,10 @@ doc_type: generated
 audience: "Solidiom QA engineers"
 tags: [visual, regression, testing, generated]
 lifecycle: current
+maturity: ga
+verified_at: 2026-07-22
+tested_with:
+  - manual review
 ---
 
 # Visual Regression Test Results

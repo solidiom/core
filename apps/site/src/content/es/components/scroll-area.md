@@ -4,7 +4,7 @@ title: Scroll Area
 description: Styled scroll area component — the recipe wrapper for the css, tailwind, unocss profile(s) using the scroll-area primitive.
 keywords: [scroll, area, scrollbar, overflow, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Scroll Area
 productLayer: component
 status: published
@@ -64,4 +64,4 @@ Scroll Area se renderiza como HTML semántico durante el renderizado en servidor
 
 ## Accesibilidad
 
-Scroll Area delega la accesibilidad a `@solidiom/scroll-area`. El primitivo mantiene el comportamiento nativo de desplazamiento para plena compatibilidad con teclado y lector de pantalla. Consulta el [contrato de accesibilidad del primitivo Scroll Area](/primitives/scroll-area/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Scroll Area delega la accesibilidad a `@solidiom/scroll-area`. El primitivo mantiene el comportamiento nativo de desplazamiento para plena compatibilidad con teclado y lector de pantalla. Consulta el [contrato de accesibilidad del primitivo Scroll Area](/es/primitives/scroll-area/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

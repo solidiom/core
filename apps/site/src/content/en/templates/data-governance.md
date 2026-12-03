@@ -4,7 +4,7 @@ title: "Data Governance"
 description: "Data governance with catalog, lineage, and classification policies."
 keywords: [data-governance, template, starter, solid, data, catalog, lineage, enterprise]
 locale: en
-maturity: beta
+maturity: ga
 product: "Data Governance"
 productLayer: template
 status: published

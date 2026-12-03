@@ -7,6 +7,7 @@ doc_type: reference
 audience: "Solidiom contributors, theme-generator and theme-builder authors"
 tags: [themes, contract, tokens, styling, light-dark, css, tailwind, unocss]
 lifecycle: current
+maturity: ga
 ---
 
 > **Purpose:** the normative reference for the canonical theme definition schema and its generated output. `PRESET-001..004`'s shipped presets and `BUILDER-004/005`'s import/export/share-link mechanisms consume this shape; the CSS, Tailwind, and UnoCSS emitters here produce every installable theme artifact from it.

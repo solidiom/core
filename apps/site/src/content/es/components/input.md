@@ -4,7 +4,7 @@ title: Input
 description: Styled text input and textarea component — the recipe wrapper for the css, tailwind, unocss profile(s) using the input primitive.
 keywords: [input, textarea, form, text, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Input
 productLayer: component
 status: published
@@ -66,4 +66,4 @@ Input se renderiza como HTML semántico `<input>` o `<textarea>` durante el rend
 
 ## Accesibilidad
 
-Input delega la accesibilidad a `@solidiom/input`. Consulta el [contrato de accesibilidad del primitivo Input](/primitives/input/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Input delega la accesibilidad a `@solidiom/input`. Consulta el [contrato de accesibilidad del primitivo Input](/es/primitives/input/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

@@ -4,7 +4,7 @@ title: Tabs
 description: Styled tabs component — the recipe wrapper for the css, tailwind, unocss profile(s) using the tabs primitive.
 keywords: [component, css, tabs, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Tabs
 productLayer: component
 status: published
@@ -59,4 +59,4 @@ Tabs se renderiza como HTML semántico durante el renderizado en servidor. El co
 
 ## Accesibilidad
 
-Tabs delega la accesibilidad a `@solidiom/tabs`. Consulta el [contrato de accesibilidad del primitivo Tabs](/primitives/tabs/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Tabs delega la accesibilidad a `@solidiom/tabs`. Consulta el [contrato de accesibilidad del primitivo Tabs](/es/primitives/tabs/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

@@ -4,7 +4,7 @@ title: "Workflow Automation"
 description: "Workflow automation with visual designer, run history, and integrations."
 keywords: [workflow-automation, template, starter, solid, workflows, automation, enterprise]
 locale: en
-maturity: beta
+maturity: ga
 product: "Workflow Automation"
 productLayer: template
 status: published

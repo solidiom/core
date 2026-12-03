@@ -4,7 +4,7 @@ title: Calendar
 description: Styled calendar component — the recipe wrapper for the css, tailwind, unocss profile(s) using the calendar primitive.
 keywords: [calendar, date, picker, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Calendar
 productLayer: component
 status: published

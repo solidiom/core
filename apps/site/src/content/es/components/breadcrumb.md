@@ -4,7 +4,7 @@ title: Breadcrumb
 description: Styled breadcrumb component — the recipe wrapper for the css, tailwind, unocss profile(s) using the breadcrumb primitive.
 keywords: [breadcrumb, navigation, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Breadcrumb
 productLayer: component
 status: published
@@ -81,4 +81,4 @@ Breadcrumb se renderiza como HTML semántico durante el renderizado en servidor.
 
 ## Accesibilidad
 
-Breadcrumb delega la accesibilidad a `@solidiom/breadcrumb`. Consulta el [contrato de accesibilidad del primitivo Breadcrumb](/primitives/breadcrumb/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Breadcrumb delega la accesibilidad a `@solidiom/breadcrumb`. Consulta el [contrato de accesibilidad del primitivo Breadcrumb](/es/primitives/breadcrumb/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

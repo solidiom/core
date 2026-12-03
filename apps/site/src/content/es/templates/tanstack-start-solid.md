@@ -4,7 +4,7 @@ title: TanStack Start Solid
 description: "Plantilla de inicio para proyectos tanstack start solid."
 keywords: [tanstack-start-solid, plantilla, inicio, solid]
 locale: es
-maturity: beta
+maturity: ga
 product: TanStack Start Solid
 productLayer: template
 status: published

@@ -4,7 +4,7 @@ title: Field
 description: Form field wrapper with label, control, description, and error message styling.
 keywords: [field, form, label, validation, error]
 locale: en
-maturity: beta
+maturity: ga
 product: Field
 productLayer: component
 status: published

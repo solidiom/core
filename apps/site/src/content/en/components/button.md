@@ -4,7 +4,7 @@ title: Button
 description: Styled button component — the recipe wrapper for the css, tailwind, unocss profile(s) using the button primitive.
 keywords: [button, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Button
 productLayer: component
 status: published

@@ -5,6 +5,7 @@ doc_type: reference
 audience: "Solidiom contributors, QA engineers"
 tags: [testing, cross-browser, chromium, firefox, webkit]
 lifecycle: current
+maturity: ga
 ---
 
 # Cross-Browser Test Results

@@ -4,7 +4,7 @@ title: Popover
 description: Styled popover component — the recipe wrapper for the css, tailwind, unocss profile(s) using the popover primitive.
 keywords: [component, css, popover, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Popover
 productLayer: component
 status: published
@@ -59,4 +59,4 @@ Popover se renderiza como HTML semántico durante el renderizado en servidor. El
 
 ## Accesibilidad
 
-Popover delega la accesibilidad a `@solidiom/popover`. Consulta el [contrato de accesibilidad del primitivo Popover](/primitives/popover/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Popover delega la accesibilidad a `@solidiom/popover`. Consulta el [contrato de accesibilidad del primitivo Popover](/es/primitives/popover/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

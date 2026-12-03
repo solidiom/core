@@ -5,6 +5,13 @@ doc_type: reference
 audience: "Solidiom contributors, accessibility reviewers"
 tags: [accessibility, manual-verification, evidence]
 lifecycle: current
+maturity: ga
+verified_at: 2026-07-29
+tested_with:
+  - jaws
+  - nvda
+  - talkback
+  - voiceover
 ---
 
 > **Purpose (A11Y-005):** Defines the seven manual verification dimensions that automated tooling (`docs/evidence/axe-scan-results.md`) cannot establish, and records completed manual passes per primitive. A primitive's authored accessibility contract (`packages/<name>/docs/{accessibility,es/accessibility}/contract.md`, rendered by `AccessibilityEvidence.astro`) states what it guarantees; this matrix is the evidence that each dimension of that guarantee was actually exercised by a human reviewer.

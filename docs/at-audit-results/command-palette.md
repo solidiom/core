@@ -5,6 +5,10 @@ doc_type: reference
 audience: "Solidiom contributors, accessibility reviewers"
 tags: [accessibility, AT, verification, command-palette]
 lifecycle: current
+maturity: ga
+verified_at: 2026-08-03
+tested_with:
+  - voiceover
 ---
 
 # AT Verification Record: Command palette

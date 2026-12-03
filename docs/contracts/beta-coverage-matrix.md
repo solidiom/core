@@ -1,10 +1,20 @@
 ---
 id: beta-coverage-matrix
 title: "Beta Coverage Matrix"
-description: Defines what "beta" means for Solidiom — what is included, what is excluded, and where the platform stands on its path to GA.
+description: Historical beta-era definition of "beta" — what was included, excluded, and the path to GA. Superseded at v1.0.0 by apps/site/src/lib/maturity.ts and per-doc maturity frontmatter.
 tags: [beta, maturity, coverage, ga, platform]
-lifecycle: current
+lifecycle: superseded
+superseded_by: apps/site/src/lib/maturity.ts
+maturity: ga
+doc_type: reference
+audience: Solidiom contributors and maintainers
 ---
+
+> **Superseded at v1.0.0.** Every platform area shipped GA on 2026-12-03
+> ([`docs/releases/1.0.0.md`](../releases/1.0.0.md)); the maturity labels below are the
+> beta-era state, retained for provenance of the maturity vocabulary. The live source of
+> truth for maturity labels is `apps/site/src/lib/maturity.ts` plus per-document
+> `maturity` frontmatter.
 
 > **Purpose:** establish clear boundaries between "beta-ready" and "in-progress" features. This document is the source of truth for maturity labels displayed across the site.
 

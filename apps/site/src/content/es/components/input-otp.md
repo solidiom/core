@@ -4,7 +4,7 @@ title: Input OTP
 description: Styled input OTP component — the recipe wrapper for the css, tailwind, unocss profile(s) using the input-otp primitive.
 keywords: [input-otp, otp, verification, code, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Input OTP
 productLayer: component
 status: published
@@ -72,4 +72,4 @@ Input OTP se renderiza como HTML semántico durante el renderizado en servidor. 
 
 ## Accesibilidad
 
-Input OTP delega la accesibilidad a `@solidiom/input-otp`. Consulta el [contrato de accesibilidad del primitivo Input OTP](/primitives/input-otp/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Input OTP delega la accesibilidad a `@solidiom/input-otp`. Consulta el [contrato de accesibilidad del primitivo Input OTP](/es/primitives/input-otp/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

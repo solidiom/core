@@ -4,7 +4,7 @@ title: Skeleton
 description: Primitiva de marcador de carga sin estilos.
 keywords: [skeleton, loading, placeholder, primitive]
 locale: es
-maturity: beta
+maturity: ga
 product: Skeleton
 productLayer: component
 status: published
@@ -41,4 +41,4 @@ pnpm add @solidiom/skeleton
 
 La primitiva emite atributos `data-*` semánticos, acepta las propiedades `class` y `style`, y renderiza el marcador con `aria-hidden="true"`. Actualmente no se exporta una receta para esta primitiva.
 
-Consulta el [contrato de accesibilidad de la primitiva Skeleton](/primitives/skeleton/accessibility/).
+Consulta el [contrato de accesibilidad de la primitiva Skeleton](/es/primitives/skeleton/accessibility/).

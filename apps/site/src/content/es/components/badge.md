@@ -4,7 +4,7 @@ title: Badge
 description: Styled badge component — the recipe wrapper for the css, tailwind, unocss profile(s) using the badge primitive.
 keywords: [badge, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Badge
 productLayer: component
 status: published
@@ -59,4 +59,4 @@ Badge se renderiza como HTML semántico durante el renderizado en servidor. El c
 
 ## Accesibilidad
 
-Badge delega la accesibilidad a `@solidiom/badge`. Consulta el [contrato de accesibilidad del primitivo Badge](/primitives/badge/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Badge delega la accesibilidad a `@solidiom/badge`. Consulta el [contrato de accesibilidad del primitivo Badge](/es/primitives/badge/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

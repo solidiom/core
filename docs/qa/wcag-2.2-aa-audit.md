@@ -5,6 +5,7 @@ doc_type: reference
 audience: "Solidiom contributors, accessibility reviewers, QA"
 tags: [accessibility, wcag, apg, audit, qa]
 lifecycle: active
+maturity: ga
 date: 2026-08-07
 ---
 

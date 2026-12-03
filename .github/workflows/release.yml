@@ -226,6 +226,8 @@ jobs:
           persist-credentials: false
       - uses: ./.github/actions/setup
       - run: pnpm nx run-many -t build --exclude=@solidiom/site
+      - name: Doc metadata contract
+        run: pnpm run docs:contract
       - name: Run gate
         env:
           SOLIDIOM_GATE_REPORT_DIR: artifacts/gate-reports

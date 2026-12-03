@@ -97,4 +97,4 @@ Si encuentras una barrera de accesibilidad en Solidiom:
 
 - [Referencia Rápida WCAG 2.2](https://www.w3.org/WAI/WCAG22/quickref/)
 - [Guía de Prácticas de Autoría WAI-ARIA](https://www.w3.org/WAI/ARIA/apg/)
-- [Nuestra auditoría WCAG completa](/docs/qa/wcag-2.2-aa-audit.md)
+- [Nuestra auditoría WCAG completa](/es/accessibility/)

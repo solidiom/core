@@ -4,7 +4,7 @@ title: "Billing Operations"
 description: "Billing operations with invoices, reconciliation, and financial reports."
 keywords: [billing-operations, template, starter, solid, billing, invoices, enterprise]
 locale: en
-maturity: beta
+maturity: ga
 product: "Billing Operations"
 productLayer: template
 status: published

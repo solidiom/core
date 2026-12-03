@@ -4,7 +4,7 @@ title: "Agregar un primitivo"
 description: "Cómo agregar primitivos a tu proyecto con solidiom add en modo paquete o código fuente, incluyendo opciones de entregables, perfiles de estilo, y verificación."
 keywords: [add, agregar, primitivo, instalación, paquete, código fuente, entregable, styling]
 locale: es
-maturity: beta
+maturity: ga
 order: 3
 audience: intermediate
 translationSourceHash: "3bf1065cdc03b61940aa3b5d27a5528b4937be8bfdce395dc1771c81d28ee8f5"

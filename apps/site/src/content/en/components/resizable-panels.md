@@ -4,7 +4,7 @@ title: Resizable Panels
 description: Styled resizable panels component — the recipe wrapper for the css, tailwind, unocss profile(s) using the resizable-panels primitive.
 keywords: [resizable-panels, panel, layout, resize, split, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Resizable Panels
 productLayer: component
 status: published

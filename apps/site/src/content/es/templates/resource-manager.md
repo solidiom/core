@@ -4,7 +4,7 @@ title: "Resource Manager"
 description: "Gestor de recursos con vistas de lista, detalle y creación."
 keywords: [resource-manager, plantilla, inicio, solid, recursos, enterprise]
 locale: es
-maturity: beta
+maturity: ga
 product: "Resource Manager"
 productLayer: template
 status: published

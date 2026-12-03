@@ -4,7 +4,7 @@ title: Tabla de Datos
 description: Componente de tabla de datos estilizado — el envoltorio de receta para los perfiles css, tailwind, unocss usando el primitivo data-table.
 keywords: [data-table, table, sortable, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Data Table
 productLayer: component
 status: published
@@ -83,4 +83,4 @@ Data Table se renderiza como HTML semántico durante el renderizado en servidor.
 
 ## Accesibilidad
 
-Data Table delega la accesibilidad a `@solidiom/data-table`. Consulta el [contrato de accesibilidad del primitivo Data Table](/primitives/data-table/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Data Table delega la accesibilidad a `@solidiom/data-table`. Consulta el [contrato de accesibilidad del primitivo Data Table](/es/primitives/data-table/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

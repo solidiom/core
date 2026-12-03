@@ -7,6 +7,7 @@ doc_type: reference
 audience: "Solidiom contributors, recipe emitter authors"
 tags: [recipes, contract, tokens, styling, css, tailwind, unocss]
 lifecycle: current
+maturity: ga
 ---
 
 > **Purpose:** the normative reference for the canonical recipe contract. One definition per recipe; the CSS, Tailwind, and UnoCSS emitters generate every output from it.

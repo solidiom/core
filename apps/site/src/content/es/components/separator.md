@@ -4,7 +4,7 @@ title: Separator
 description: Primitiva de separador para divisores horizontales o verticales.
 keywords: [separator, divider, primitive, accessibility]
 locale: es
-maturity: beta
+maturity: ga
 product: Separator
 productLayer: component
 status: published
@@ -39,4 +39,4 @@ La primitiva emite atributos `data-*` semánticos y acepta las propiedades `clas
 
 ## Accesibilidad
 
-Por defecto, `Separator.Root` renderiza `role="separator"` y el `aria-orientation` seleccionado. Usa `decorative` para renderizarlo con `role="none"`. Consulta el [contrato de accesibilidad de la primitiva Separator](/primitives/separator/accessibility/).
+Por defecto, `Separator.Root` renderiza `role="separator"` y el `aria-orientation` seleccionado. Usa `decorative` para renderizarlo con `role="none"`. Consulta el [contrato de accesibilidad de la primitiva Separator](/es/primitives/separator/accessibility/).

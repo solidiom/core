@@ -8,6 +8,9 @@ date: 2026-07-19
 generated: true
 source_project: opencenter-solidiom
 lifecycle: current
+maturity: ga
+audience: Solidiom contributors and maintainers
+tags: [architecture, design, runtime]
 ---
 
 # openCenter Solidiom Design — Combined Documentation

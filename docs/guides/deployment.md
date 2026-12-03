@@ -5,6 +5,7 @@ doc_type: reference
 audience: "Solidiom operations engineers"
 tags: [ops, deployment, cloudflare, infrastructure, OPS-002, OPS-003]
 lifecycle: current
+maturity: ga
 date: 2026-07-29
 ---
 

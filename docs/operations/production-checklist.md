@@ -5,6 +5,7 @@ doc_type: operations
 audience: "Solidiom operations engineers"
 tags: [operations, production, OPS-004]
 lifecycle: current
+maturity: ga
 date: 2026-08-08
 ---
 

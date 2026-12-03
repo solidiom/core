@@ -4,7 +4,7 @@ title: Toggle Group
 description: Styled toggle group component — the recipe wrapper for the css, tailwind, unocss profile(s) using the toggle-group primitive.
 keywords: [toggle-group, button-group, segmented, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Toggle Group
 productLayer: component
 status: published

@@ -4,7 +4,7 @@ title: Dialog
 description: Styled dialog component — the recipe wrapper for the css, tailwind, unocss profile(s) using the dialog primitive.
 keywords: [component, css, dialog, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Dialog
 productLayer: component
 status: published
@@ -61,4 +61,4 @@ Dialog se renderiza como HTML semántico durante el renderizado en servidor. El 
 
 ## Accesibilidad
 
-Dialog delega la accesibilidad a `@solidiom/dialog`. Consulta el [contrato de accesibilidad del primitivo Dialog](/primitives/dialog/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Dialog delega la accesibilidad a `@solidiom/dialog`. Consulta el [contrato de accesibilidad del primitivo Dialog](/es/primitives/dialog/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

@@ -4,7 +4,7 @@ title: "AI Operations"
 description: "AI operations with model monitoring, deployments, and cost tracking."
 keywords: [ai-operations, template, starter, solid, mlops, monitoring, enterprise]
 locale: en
-maturity: beta
+maturity: ga
 product: "AI Operations"
 productLayer: template
 status: published

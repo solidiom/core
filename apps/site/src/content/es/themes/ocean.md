@@ -4,7 +4,7 @@ title: Tema Ocean
 description: A deep teal and cyan palette inspired by ocean depths.
 keywords: [ocean, tema, preset, tokens, estilos]
 locale: es
-maturity: beta
+maturity: ga
 product: Ocean
 productLayer: theme
 status: published

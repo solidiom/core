@@ -4,7 +4,7 @@ title: "Observability Console"
 description: "Consola de observabilidad con paneles, eventos y alertas."
 keywords: [observability-console, plantilla, inicio, solid, monitoreo, enterprise]
 locale: es
-maturity: beta
+maturity: ga
 product: "Observability Console"
 productLayer: template
 status: published

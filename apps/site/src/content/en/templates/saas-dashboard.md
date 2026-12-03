@@ -4,7 +4,7 @@ title: "SaaS Dashboard"
 description: "SaaS dashboard with navigation, metrics, and resource management."
 keywords: [saas-dashboard, template, starter, solid, dashboard]
 locale: en
-maturity: beta
+maturity: ga
 product: "SaaS Dashboard"
 productLayer: template
 status: published

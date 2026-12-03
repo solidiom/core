@@ -4,7 +4,7 @@ title: Vite + Solid Router Starter
 description: "Starter template for vite solid router projects."
 keywords: [vite-solid-router, template, starter, solid]
 locale: en
-maturity: beta
+maturity: ga
 product: Vite + Solid Router Starter
 productLayer: template
 status: published

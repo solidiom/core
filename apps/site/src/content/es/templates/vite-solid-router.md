@@ -4,7 +4,7 @@ title: Vite + Solid Router Starter
 description: "Plantilla de inicio para proyectos vite solid router."
 keywords: [vite-solid-router, plantilla, inicio, solid]
 locale: es
-maturity: beta
+maturity: ga
 product: Vite + Solid Router Starter
 productLayer: template
 status: published

@@ -4,7 +4,7 @@ title: Date Picker
 description: Styled date picker component — the recipe wrapper for the css, tailwind, unocss profile(s) using the date-picker primitive.
 keywords: [date-picker, date, input, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Date Picker
 productLayer: component
 status: published

@@ -1,3 +1,17 @@
+---
+id: vocabulary-exceptions-resolution
+title: "Vocabulary Exceptions — G5 Formal Acceptance"
+doc_type: evidence
+audience: Solidiom contributors, API reviewers
+tags: [evidence, vocabulary, naming, g5]
+lifecycle: current
+maturity: ga
+date: 2026-08-03
+verified_at: 2026-08-03
+tested_with:
+  - manual review
+---
+
 # Vocabulary Exceptions — G5 Formal Acceptance
 
 **Date:** 2026-08-08

@@ -4,7 +4,7 @@ title: "Authentication Starter"
 description: "Plantilla de autenticación con inicio de sesión, registro y restablecimiento de contraseña."
 keywords: [auth-starter, plantilla, inicio, solid, autenticacion]
 locale: es
-maturity: beta
+maturity: ga
 product: "Authentication Starter"
 productLayer: template
 status: published

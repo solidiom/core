@@ -4,7 +4,7 @@ title: "Marketing Site"
 description: "Sitio de marketing con página de aterrizaje, funcionalidades y precios."
 keywords: [marketing-site, plantilla, inicio, solid, marketing, landing, precios]
 locale: es
-maturity: beta
+maturity: ga
 product: "Marketing Site"
 productLayer: template
 status: published

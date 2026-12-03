@@ -4,7 +4,7 @@ title: Navigation Menu
 description: Styled navigation menu component — the recipe wrapper for the css, tailwind, unocss profile(s) using the navigation-menu primitive.
 keywords: [navigation, menu, nav, menu bar, dropdown, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Navigation Menu
 productLayer: component
 status: published
@@ -70,4 +70,4 @@ Navigation Menu se renderiza como HTML semántico durante el renderizado en serv
 
 ## Accesibilidad
 
-Navigation Menu delega la accesibilidad a `@solidiom/navigation-menu`. El primitivo implementa el patrón WAI-ARIA navigation menu con navegación por teclado y soporte para lector de pantalla. Consulta el [contrato de accesibilidad del primitivo Navigation Menu](/primitives/navigation-menu/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Navigation Menu delega la accesibilidad a `@solidiom/navigation-menu`. El primitivo implementa el patrón WAI-ARIA navigation menu con navegación por teclado y soporte para lector de pantalla. Consulta el [contrato de accesibilidad del primitivo Navigation Menu](/es/primitives/navigation-menu/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

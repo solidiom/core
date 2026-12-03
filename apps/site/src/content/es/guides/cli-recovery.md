@@ -5,7 +5,7 @@ description: "Cómo gestionar fallos de instalación, recuperación con rollback
 keywords:
   [recuperación, rollback, sin conexión, offline, air-gapped, registro privado, fallos, integridad]
 locale: es
-maturity: beta
+maturity: ga
 order: 8
 audience: intermediate
 translationSourceHash: "afd97254da709b98cd792db911527d59e5c57daa8609c48e203661b625942c0c"

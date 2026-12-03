@@ -6,6 +6,7 @@ doc_type: architecture
 audience: "Solidiom project leads, platform engineers, frontend engineers, content authors"
 tags: [website, architecture, astro, solid2, governance, content]
 lifecycle: current
+maturity: ga
 authority: canonical
 volatility: controlled
 date: 2026-07-27

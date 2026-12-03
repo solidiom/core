@@ -2,6 +2,21 @@
 
 Solid 2-native UI primitive system. Behavior-first, runtime-first, zero mandatory styling dependencies.
 
+Solidiom is **GA at v1.0.0** — 103 packages on npm under `latest`, built on Solid 2 stable.
+
+```sh
+npx @solidiom/cli create my-app --template saas-dashboard   # scaffold a full app
+npx @solidiom/cli add dialog                                 # or add primitives to an existing project
+pnpm add @solidiom/themes                                    # optional: theme CSS/Tailwind/UnoCSS packages
+```
+
+```ts
+import * as Dialog from "@solidiom/dialog" // behavior-only primitive
+import { StyledDialog } from "@solidiom/recipes-css" // pre-styled wrapper — or import its raw CSS
+```
+
+Docs: https://solidiom.org · Contributor docs start at [`docs/README.md`](docs/README.md).
+
 ```
 primitives own behavior · adapters provide algorithms · recipes provide styling
 ```

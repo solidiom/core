@@ -4,7 +4,7 @@ title: "Search Application"
 description: "Full-text search application with results, saved searches, and analytics."
 keywords: [search-application, template, starter, solid, search, analytics]
 locale: en
-maturity: beta
+maturity: ga
 product: "Search Application"
 productLayer: template
 status: published

@@ -4,7 +4,7 @@ title: "Multi-tenant Admin"
 description: "Administración multi-inquilino con gestión de equipos, RBAC y auditoría."
 keywords: [multi-tenant-admin, plantilla, inicio, solid, admin, enterprise]
 locale: es
-maturity: beta
+maturity: ga
 product: "Multi-tenant Admin"
 productLayer: template
 status: published

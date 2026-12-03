@@ -7,6 +7,7 @@ doc_type: how-to
 audience: "Solidiom maintainers"
 tags: [release, publishing, ci, deployment, guide]
 lifecycle: current
+maturity: ga
 ---
 
 > **Release policy:** the GitHub Actions workflow is the production release path for trusted Version PR merge dispatches and manual escape hatches. `scripts/release.sh` runs the same package/site pipeline locally by default; pass `--prepare-version` to consume committed Changesets, create the version/artifact commit, and continue through local publication in one invocation, or pass `--dispatch` to invoke `release.yml` manually instead.

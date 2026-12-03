@@ -4,7 +4,7 @@ title: Scroll Area
 description: Styled scroll area component — the recipe wrapper for the css, tailwind, unocss profile(s) using the scroll-area primitive.
 keywords: [scroll-area, scroll, scrollbar, overflow, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Scroll Area
 productLayer: component
 status: published

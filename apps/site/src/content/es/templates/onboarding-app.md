@@ -4,7 +4,7 @@ title: "Onboarding App"
 description: "Aplicación de incorporación con asistentes de varios pasos y configuración guiada."
 keywords: [onboarding-app, plantilla, inicio, solid, incorporacion]
 locale: es
-maturity: beta
+maturity: ga
 product: "Onboarding App"
 productLayer: template
 status: published

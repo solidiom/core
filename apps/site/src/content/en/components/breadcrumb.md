@@ -4,7 +4,7 @@ title: Breadcrumb
 description: Styled breadcrumb component — the recipe wrapper for the css, tailwind, unocss profile(s) using the breadcrumb primitive.
 keywords: [breadcrumb, navigation, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Breadcrumb
 productLayer: component
 status: published

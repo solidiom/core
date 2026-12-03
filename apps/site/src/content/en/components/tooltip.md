@@ -4,7 +4,7 @@ title: Tooltip
 description: Styled tooltip component — the recipe wrapper for the css, tailwind, unocss profile(s) using the tooltip primitive.
 keywords: [component, css, tailwind, tooltip, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Tooltip
 productLayer: component
 status: published

@@ -5,6 +5,7 @@ doc_type: reference
 audience: "Solidiom operations engineers"
 tags: [ops, rollback, cloudflare, BETA-003]
 lifecycle: current
+maturity: ga
 date: 2026-08-01
 ---
 

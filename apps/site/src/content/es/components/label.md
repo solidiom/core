@@ -4,7 +4,7 @@ title: Label
 description: Primitiva de etiqueta sin estilos para asociar texto con un control de formulario.
 keywords: [label, form, input, primitive, accessibility]
 locale: es
-maturity: beta
+maturity: ga
 product: Label
 productLayer: component
 status: published
@@ -39,4 +39,4 @@ La primitiva emite los atributos semánticos `data-scope="label"` y `data-part="
 
 ## Accesibilidad
 
-`Label.Root` renderiza un `<label>` nativo y lo vincula a un control mediante `htmlFor`. Consulta el [contrato de accesibilidad de la primitiva Label](/primitives/label/accessibility/).
+`Label.Root` renderiza un `<label>` nativo y lo vincula a un control mediante `htmlFor`. Consulta el [contrato de accesibilidad de la primitiva Label](/es/primitives/label/accessibility/).

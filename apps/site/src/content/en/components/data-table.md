@@ -4,7 +4,7 @@ title: Data Table
 description: Styled data table component — the recipe wrapper for the css, tailwind, unocss profile(s) using the data-table primitive.
 keywords: [data-table, table, sortable, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Data Table
 productLayer: component
 status: published

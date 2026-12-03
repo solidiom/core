@@ -4,7 +4,7 @@ title: "Support Operations"
 description: "Operaciones de soporte con cola de tickets, base de conocimiento y métricas."
 keywords: [support-operations, plantilla, inicio, solid, soporte, tickets, enterprise]
 locale: es
-maturity: beta
+maturity: ga
 product: "Support Operations"
 productLayer: template
 status: published

@@ -4,7 +4,7 @@ title: Alert
 description: Styled alert component — the recipe wrapper for the css, tailwind, unocss profile(s) using the alert primitive.
 keywords: [alert, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Alert
 productLayer: component
 status: published

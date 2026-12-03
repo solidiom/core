@@ -4,7 +4,7 @@ title: Menu
 description: Styled menu component — the recipe wrapper for the css, tailwind, unocss profile(s) using the menu primitive.
 keywords: [component, css, menu, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Menu
 productLayer: component
 status: published
@@ -59,4 +59,4 @@ Menu se renderiza como HTML semántico durante el renderizado en servidor. El co
 
 ## Accesibilidad
 
-Menu delega la accesibilidad a `@solidiom/menu`. Consulta el [contrato de accesibilidad del primitivo Menu](/primitives/menu/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Menu delega la accesibilidad a `@solidiom/menu`. Consulta el [contrato de accesibilidad del primitivo Menu](/es/primitives/menu/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

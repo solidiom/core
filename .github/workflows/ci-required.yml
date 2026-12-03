@@ -143,6 +143,8 @@ jobs:
         run: pnpm nx run-many -t build --exclude=@solidiom/site
       - name: Fast structural release gate
         run: pnpm run gate:quick
+      - name: Doc metadata contract
+        run: pnpm run docs:contract
       - name: Prepare clean-checkout catalog inputs
         run: pnpm run api:generate
       - name: Primitive catalog release gate

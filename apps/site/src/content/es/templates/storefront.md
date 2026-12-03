@@ -4,7 +4,7 @@ title: "Storefront"
 description: "Tienda en línea con catálogo de productos, carrito y checkout."
 keywords: [storefront, plantilla, inicio, solid, ecommerce, comercio, tienda]
 locale: es
-maturity: beta
+maturity: ga
 product: "Storefront"
 productLayer: template
 status: published

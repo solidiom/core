@@ -14,7 +14,7 @@ keywords:
   - lockfile
   - provenance
 locale: es
-maturity: beta
+maturity: ga
 order: 11
 audience: intermediate
 translationSourceHash: "abafa5b1117a1ba0c65917717e2ffb86869cc807e1c6a89b28dd3336d2da8ad7"
@@ -120,6 +120,6 @@ La verificación está deshabilitada. Los archivos fuente aún se hashean y se c
 
 ## Guías Relacionadas
 
-- [Vista general del CLI](/es/guides/cli-overview) — Comandos, flags y configuración
-- [Verificar Artefactos y Registro](/es/guides/cli-verify) — `solidiom verify` en detalle
-- [Añadir un Primitivo](/es/guides/cli-add) — Modo paquete y fuente
+- [Vista general del CLI](/es/guides/cli-overview/) — Comandos, flags y configuración
+- [Verificar Artefactos y Registro](/es/guides/cli-verify/) — `solidiom verify` en detalle
+- [Añadir un Primitivo](/es/guides/cli-add/) — Modo paquete y fuente

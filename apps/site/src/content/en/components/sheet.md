@@ -4,7 +4,7 @@ title: Sheet
 description: Styled sheet component — the recipe wrapper for the css, tailwind, unocss profile(s) using the sheet primitive.
 keywords: [sheet, side-panel, dialog, overlay, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Sheet
 productLayer: component
 status: published

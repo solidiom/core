@@ -4,7 +4,7 @@ title: Switch
 description: Styled switch component — the recipe wrapper for the css, tailwind, unocss profile(s) using the switch primitive.
 keywords: [component, css, switch, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Switch
 productLayer: component
 status: published
@@ -59,4 +59,4 @@ Switch se renderiza como HTML semántico durante el renderizado en servidor. El 
 
 ## Accesibilidad
 
-Switch delega la accesibilidad a `@solidiom/switch`. Consulta el [contrato de accesibilidad del primitivo Switch](/primitives/switch/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Switch delega la accesibilidad a `@solidiom/switch`. Consulta el [contrato de accesibilidad del primitivo Switch](/es/primitives/switch/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

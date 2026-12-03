@@ -4,7 +4,7 @@ title: Empty State
 description: Styled empty state component — the recipe wrapper for the css, tailwind, unocss profile(s) using the empty-state primitive.
 keywords: [empty-state, placeholder, no-data, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Empty State
 productLayer: component
 status: published
@@ -66,4 +66,4 @@ Empty State se renderiza como HTML semántico durante el renderizado en servidor
 
 ## Accesibilidad
 
-Empty State delega la accesibilidad a `@solidiom/empty-state`. Consulta el [contrato de accesibilidad del primitivo Empty State](/primitives/empty-state/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Empty State delega la accesibilidad a `@solidiom/empty-state`. Consulta el [contrato de accesibilidad del primitivo Empty State](/es/primitives/empty-state/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

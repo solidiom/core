@@ -4,7 +4,7 @@ title: "Authentication Starter"
 description: "Authentication starter with sign-in, sign-up, and password reset flows."
 keywords: [auth-starter, template, starter, solid, authentication]
 locale: en
-maturity: beta
+maturity: ga
 product: "Authentication Starter"
 productLayer: template
 status: published

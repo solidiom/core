@@ -7,6 +7,7 @@ doc_type: reference
 audience: "Solidiom contributors, block implementers, template authors"
 tags: [blocks, catalog, manifest, contract, composition]
 lifecycle: current
+maturity: ga
 ---
 
 > **Purpose:** the normative block catalog manifest. Assigns a concrete name, product outcome, required states, component dependencies, and data boundary to every reserved slot. Supersedes placeholder category labels in `docs/plans/consolidated-plan.md` §9.3. No placeholder name ships per Block DoD §8.3.

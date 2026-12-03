@@ -4,6 +4,7 @@ packages:
   - "registry/*"
   - "tests/*"
   - "tools/*"
+  - "!tools/github-runner"
   - "templates/*"
 
 catalog:

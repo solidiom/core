@@ -4,7 +4,7 @@ title: Solidiom Default Theme
 description: The canonical Solidiom theme with a cool slate canvas and indigo primary.
 keywords: [solidiom-default, theme, preset, tokens, styling]
 locale: en
-maturity: beta
+maturity: ga
 product: Solidiom Default
 productLayer: theme
 status: published

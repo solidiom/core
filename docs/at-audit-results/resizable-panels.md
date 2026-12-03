@@ -5,6 +5,10 @@ doc_type: reference
 audience: "Solidiom contributors, accessibility reviewers"
 tags: [accessibility, AT, verification, resizable-panels]
 lifecycle: current
+maturity: ga
+verified_at: 2026-08-03
+tested_with:
+  - voiceover
 ---
 
 # AT Verification Record: Resizable panels

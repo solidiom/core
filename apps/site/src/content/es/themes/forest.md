@@ -4,7 +4,7 @@ title: Tema Forest
 description: An earthy green palette with warm undertones.
 keywords: [forest, tema, preset, tokens, estilos]
 locale: es
-maturity: beta
+maturity: ga
 product: Forest
 productLayer: theme
 status: published

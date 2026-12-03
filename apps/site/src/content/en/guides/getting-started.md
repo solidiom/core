@@ -4,7 +4,7 @@ title: "Getting Started"
 description: "Install Solidiom and create your first project in under 5 minutes."
 keywords: [getting-started, install, quickstart, tutorial, guide]
 locale: en
-maturity: beta
+maturity: ga
 product: "Solidiom"
 productLayer: guide
 status: draft

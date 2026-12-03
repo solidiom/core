@@ -4,7 +4,7 @@ title: Alert Dialog
 description: Styled alert dialog component — the recipe wrapper for the css, tailwind, unocss profile(s) using the alert-dialog primitive.
 keywords: [alert-dialog, modal, confirmation, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Alert Dialog
 productLayer: component
 status: published
@@ -71,4 +71,4 @@ Alert Dialog se renderiza como HTML semántico durante el renderizado en servido
 
 ## Accesibilidad
 
-Alert Dialog delega la accesibilidad a `@solidiom/alert-dialog`. Consulta el [contrato de accesibilidad del primitivo Alert Dialog](/primitives/alert-dialog/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Alert Dialog delega la accesibilidad a `@solidiom/alert-dialog`. Consulta el [contrato de accesibilidad del primitivo Alert Dialog](/es/primitives/alert-dialog/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

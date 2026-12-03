@@ -10,7 +10,7 @@ keywords:
   - offline
   - capability graph
 locale: en
-maturity: beta
+maturity: ga
 order: 5
 audience: intermediate
 ---

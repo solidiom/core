@@ -4,7 +4,7 @@ title: Card
 description: Container component with header, title, description, content, and footer areas.
 keywords: [card, container, layout, header, footer, content]
 locale: es
-maturity: beta
+maturity: ga
 product: Card
 productLayer: component
 status: published
@@ -72,4 +72,4 @@ Card se renderiza como elementos HTML semánticos `<div>`, `<h3>` y `<p>` durant
 
 ## Accesibilidad
 
-Card delega la accesibilidad a `@solidiom/card`. El primitivo renderiza elementos HTML semánticos con roles apropiados. El envoltorio no añade cambios de comportamiento que afecten la accesibilidad. Consulta el [contrato de accesibilidad del primitivo Card](/primitives/card/accessibility/) para el contrato completo de teclado, foco y ARIA.
+Card delega la accesibilidad a `@solidiom/card`. El primitivo renderiza elementos HTML semánticos con roles apropiados. El envoltorio no añade cambios de comportamiento que afecten la accesibilidad. Consulta el [contrato de accesibilidad del primitivo Card](/es/primitives/card/accessibility/) para el contrato completo de teclado, foco y ARIA.

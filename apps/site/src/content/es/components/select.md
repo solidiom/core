@@ -4,7 +4,7 @@ title: Select
 description: Styled select component — the recipe wrapper for the css, tailwind, unocss profile(s) using the select primitive.
 keywords: [component, css, select, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Select
 productLayer: component
 status: published
@@ -59,4 +59,4 @@ Select se renderiza como HTML semántico durante el renderizado en servidor. El 
 
 ## Accesibilidad
 
-Select delega la accesibilidad a `@solidiom/select`. Consulta el [contrato de accesibilidad del primitivo Select](/primitives/select/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Select delega la accesibilidad a `@solidiom/select`. Consulta el [contrato de accesibilidad del primitivo Select](/es/primitives/select/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

@@ -4,7 +4,7 @@ title: "Compliance Center"
 description: "Centro de cumplimiento con seguimiento de marcos, evaluación de controles y recopilación de evidencia."
 keywords: [compliance-center, plantilla, inicio, solid, cumplimiento, auditoría, enterprise]
 locale: es
-maturity: beta
+maturity: ga
 product: "Compliance Center"
 productLayer: template
 status: published

@@ -4,7 +4,7 @@ title: Forest Theme
 description: An earthy green palette with warm undertones.
 keywords: [forest, theme, preset, tokens, styling]
 locale: en
-maturity: beta
+maturity: ga
 product: Forest
 productLayer: theme
 status: published

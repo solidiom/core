@@ -4,7 +4,7 @@ title: Label
 description: Headless label primitive for associating text with a form control.
 keywords: [label, form, input, primitive, accessibility]
 locale: en
-maturity: beta
+maturity: ga
 product: Label
 productLayer: component
 status: published

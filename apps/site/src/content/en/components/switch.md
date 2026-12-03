@@ -4,7 +4,7 @@ title: Switch
 description: Styled switch component — the recipe wrapper for the css, tailwind, unocss profile(s) using the switch primitive.
 keywords: [component, css, switch, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Switch
 productLayer: component
 status: published

@@ -4,7 +4,7 @@ title: Visually Hidden
 description: Styled visually hidden component — the recipe wrapper for the css, tailwind, unocss profile(s) using the visually-hidden primitive.
 keywords: [visually-hidden, sr-only, accessibility, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Visually Hidden
 productLayer: component
 status: published

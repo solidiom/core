@@ -4,7 +4,7 @@ title: Avatar
 description: Styled avatar component — the recipe wrapper for the css, tailwind, unocss profile(s) using the avatar primitive.
 keywords: [avatar, image, user, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Avatar
 productLayer: component
 status: published

@@ -4,7 +4,7 @@ title: Checkbox
 description: Styled checkbox component — the recipe wrapper for the css, tailwind, unocss profile(s) using the checkbox primitive.
 keywords: [checkbox, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Checkbox
 productLayer: component
 status: published
@@ -59,4 +59,4 @@ Checkbox se renderiza como HTML semántico durante el renderizado en servidor. E
 
 ## Accesibilidad
 
-Checkbox delega la accesibilidad a `@solidiom/checkbox`. Consulta el [contrato de accesibilidad del primitivo Checkbox](/primitives/checkbox/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Checkbox delega la accesibilidad a `@solidiom/checkbox`. Consulta el [contrato de accesibilidad del primitivo Checkbox](/es/primitives/checkbox/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

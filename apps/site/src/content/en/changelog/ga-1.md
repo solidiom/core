@@ -118,7 +118,7 @@ npm update @solidiom/*
 
 ## Known Limitations
 
-Solid 2.0.0-beta.26 is the underlying dependency and is not GA. No semver guarantees until v1.0 stable (Phase 4). Full AT coverage (NVDA, JAWS, TalkBack), the interactive playground, analytics, and newsletter are deferred to later milestones. See the [Limitations](/articles/limitations) page for details.
+Solidiom 1.0.0 runs on Solid 2 stable (`solid-js` / `@solidjs/web` 2.0.4) and honors semantic versioning from this release. Full assistive-technology coverage beyond the automated + sampled matrix, the interactive playground, analytics, and newsletter remain open work tracked on GitHub. See the [Limitations](/blog/limitations/) page for details.
 
 ## Feedback
 

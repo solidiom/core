@@ -4,7 +4,7 @@ title: Accordion
 description: Styled accordion component — the recipe wrapper for the css, tailwind, unocss profile(s) using the accordion primitive.
 keywords: [accordion, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Accordion
 productLayer: component
 status: published
@@ -59,4 +59,4 @@ Accordion se renderiza como HTML semántico durante el renderizado en servidor. 
 
 ## Accesibilidad
 
-Accordion delega la accesibilidad a `@solidiom/accordion`. Consulta el [contrato de accesibilidad del primitivo Accordion](/primitives/accordion/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Accordion delega la accesibilidad a `@solidiom/accordion`. Consulta el [contrato de accesibilidad del primitivo Accordion](/es/primitives/accordion/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

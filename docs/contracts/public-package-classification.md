@@ -4,6 +4,8 @@ title: "Public-package classification — every publishable-but-untracked packag
 doc_type: contract
 tags: [packages, classification, C11]
 lifecycle: current
+maturity: ga
+audience: Solidiom contributors, package maintainers
 ---
 
 # Public-package classification

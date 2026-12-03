@@ -4,7 +4,7 @@ title: "Performance"
 description: "Benchmark results, bundle budgets, and interaction metrics for Solidiom primitives."
 keywords: [performance, benchmark, bundle, metrics, throughput]
 locale: en
-maturity: beta
+maturity: ga
 ---
 
 # Performance

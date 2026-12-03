@@ -4,7 +4,7 @@ title: "AI Chat"
 description: "AI chat with conversational interface, prompts, and workflows."
 keywords: [ai-chat, template, starter, solid, ai, chat]
 locale: en
-maturity: beta
+maturity: ga
 product: "AI Chat"
 productLayer: template
 status: published

@@ -4,7 +4,7 @@ title: "API Management"
 description: "Gestión de APIs con catálogo de endpoints, gestión de claves y analítica de uso."
 keywords: [api-management, plantilla, inicio, solid, api, claves, enterprise]
 locale: es
-maturity: beta
+maturity: ga
 product: "API Management"
 productLayer: template
 status: published

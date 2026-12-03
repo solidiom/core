@@ -4,7 +4,7 @@ title: Astro + Solid Starter
 description: "Plantilla de inicio para proyectos Astro con islas Solid usando la integracion Solidiom."
 keywords: [astro-solid, plantilla, inicio, solid, astro, islands, ssr]
 locale: es
-maturity: beta
+maturity: ga
 product: Astro + Solid Starter
 productLayer: template
 status: published

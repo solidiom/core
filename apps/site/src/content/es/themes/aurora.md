@@ -4,7 +4,7 @@ title: Tema Aurora
 description: A vibrant purple and pink gradient palette.
 keywords: [aurora, tema, preset, tokens, estilos]
 locale: es
-maturity: beta
+maturity: ga
 product: Aurora
 productLayer: theme
 status: published

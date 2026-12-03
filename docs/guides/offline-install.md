@@ -5,6 +5,7 @@ doc_type: how-to
 audience: "Enterprise platform teams"
 tags: [enterprise, offline, installation, registry]
 lifecycle: current
+maturity: ga
 ---
 
 # Enterprise Offline Installation

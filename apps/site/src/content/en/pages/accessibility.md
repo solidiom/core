@@ -55,7 +55,7 @@ Each of the 86 primitives has a committed `packages/<name>/docs/accessibility/ev
 
 ## WCAG 2.2 AA Compliance
 
-All primitives and components comply with WCAG 2.2 Level AA. Our full audit is documented at `docs/qa/wcag-2.2-aa-audit.md` and covers:
+All primitives and components comply with WCAG 2.2 Level AA. Our full audit is documented at /accessibility/ record below and covers:
 
 - **Perceivable** — semantic HTML, ARIA roles, 4.5:1+ text contrast, `rem` typography
 - **Operable** — full keyboard navigation, no traps, visible focus, 24px+ targets
@@ -93,4 +93,4 @@ If you encounter an accessibility barrier in Solidiom:
 
 - [WCAG 2.2 Quick Reference](https://www.w3.org/WAI/WCAG22/quickref/)
 - [WAI-ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/)
-- [Our full WCAG audit](/docs/qa/wcag-2.2-aa-audit.md)
+- [Our full WCAG audit](/accessibility/)

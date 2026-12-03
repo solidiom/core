@@ -4,7 +4,7 @@ title: Field
 description: Form field wrapper with label, control, description, and error message styling.
 keywords: [field, form, label, validation, error]
 locale: es
-maturity: beta
+maturity: ga
 product: Field
 productLayer: component
 status: published
@@ -77,4 +77,4 @@ Field se renderiza como elementos HTML semánticos `<div>` y `<label>` durante e
 
 ## Accesibilidad
 
-Field delega la accesibilidad a `@solidiom/field`. El primitivo automáticamente cablea relaciones ARIA entre etiqueta, control, descripción y elementos de error usando `createFormControl` desde `@solidiom/runtime`. Los mensajes de error se renderizan con `role="alert"` y `aria-live="assertive"` para anuncios del lector de pantalla. Consulta el [contrato de accesibilidad del primitivo Field](/primitives/field/accessibility/) para el contrato completo de teclado, foco y ARIA.
+Field delega la accesibilidad a `@solidiom/field`. El primitivo automáticamente cablea relaciones ARIA entre etiqueta, control, descripción y elementos de error usando `createFormControl` desde `@solidiom/runtime`. Los mensajes de error se renderizan con `role="alert"` y `aria-live="assertive"` para anuncios del lector de pantalla. Consulta el [contrato de accesibilidad del primitivo Field](/es/primitives/field/accessibility/) para el contrato completo de teclado, foco y ARIA.

@@ -5,6 +5,7 @@ doc_type: index
 audience: "Solidiom project leads, contributors"
 tags: [plans, status, navigation]
 lifecycle: active
+maturity: ga
 authority: read-first navigation and priority summary
 volatility: medium
 ---

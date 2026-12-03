@@ -4,7 +4,7 @@ title: Button
 description: Styled button component — the recipe wrapper for the css, tailwind, unocss profile(s) using the button primitive.
 keywords: [button, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Button
 productLayer: component
 status: published
@@ -59,4 +59,4 @@ Button se renderiza como HTML semántico durante el renderizado en servidor. El 
 
 ## Accesibilidad
 
-Button delega la accesibilidad a `@solidiom/button`. Consulta el [contrato de accesibilidad del primitivo Button](/primitives/button/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Button delega la accesibilidad a `@solidiom/button`. Consulta el [contrato de accesibilidad del primitivo Button](/es/primitives/button/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

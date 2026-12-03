@@ -4,7 +4,7 @@ title: Alert
 description: Styled alert component — the recipe wrapper for the css, tailwind, unocss profile(s) using the alert primitive.
 keywords: [alert, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Alert
 productLayer: component
 status: published
@@ -59,4 +59,4 @@ Alert se renderiza como HTML semántico durante el renderizado en servidor. El c
 
 ## Accesibilidad
 
-Alert delega la accesibilidad a `@solidiom/alert`. Consulta el [contrato de accesibilidad del primitivo Alert](/primitives/alert/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Alert delega la accesibilidad a `@solidiom/alert`. Consulta el [contrato de accesibilidad del primitivo Alert](/es/primitives/alert/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

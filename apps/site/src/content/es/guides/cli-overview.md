@@ -4,7 +4,7 @@ title: "Vista general de la CLI de Solidiom"
 description: "Introducción a la interfaz de línea de comandos de Solidiom: instalación, configuración, y los comandos principales disponibles para gestionar primitivos en tu proyecto."
 keywords: [cli, solidiom, comandos, instalación, primitivos, línea de comandos, gestor de paquetes]
 locale: es
-maturity: beta
+maturity: ga
 order: 1
 audience: beginner
 translationSourceHash: "d97b7a12a83b3c0421f8868f43b47a6faef92aab5605302b07f2e42c2c45fff5"

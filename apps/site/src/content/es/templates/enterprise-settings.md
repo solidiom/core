@@ -4,7 +4,7 @@ title: "Enterprise Settings"
 description: "Configuración empresarial con organización, seguridad e integraciones."
 keywords: [enterprise-settings, plantilla, inicio, solid, configuración, enterprise, sso]
 locale: es
-maturity: beta
+maturity: ga
 product: "Enterprise Settings"
 productLayer: template
 status: published

@@ -4,7 +4,7 @@ title: "Marketplace"
 description: "Marketplace multi-vendedor con navegación, panel de vendedor y detalle de listado."
 keywords: [marketplace, plantilla, inicio, solid, ecommerce, vendedores, listados]
 locale: es
-maturity: beta
+maturity: ga
 product: "Marketplace"
 productLayer: template
 status: published

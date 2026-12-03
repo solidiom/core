@@ -7,6 +7,7 @@ doc_type: how-to
 audience: "Solidiom contributors, recipe authors"
 tags: [recipes, css, tailwind, unocss, authoring, styling]
 lifecycle: current
+maturity: ga
 ---
 
 > **Purpose:** For Solidiom contributors, shows how to author a canonical recipe definition and generate its output for `recipes-css`, `recipes-tailwind`, and `recipes-unocss`.

@@ -10,7 +10,7 @@ keywords:
   - merge
   - lockfile
 locale: en
-maturity: beta
+maturity: ga
 order: 7
 audience: intermediate
 ---

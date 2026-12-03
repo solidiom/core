@@ -4,7 +4,7 @@ title: Toolbar
 description: Styled toolbar component — the recipe wrapper for the css, tailwind, unocss profile(s) using the toolbar primitive.
 keywords: [toolbar, button, actions, controls, horizontal, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Toolbar
 productLayer: component
 status: published

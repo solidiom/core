@@ -4,7 +4,7 @@ title: Meter
 description: Styled meter component — the recipe wrapper for the css, tailwind, unocss profile(s) using the meter primitive.
 keywords: [meter, measurement, gauge, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Meter
 productLayer: component
 status: published

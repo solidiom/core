@@ -4,7 +4,7 @@ title: "Content Studio"
 description: "Estudio de gestión de contenido con editor, biblioteca y flujo de publicación."
 keywords: [content-studio, plantilla, inicio, solid, cms, editor, contenido]
 locale: es
-maturity: beta
+maturity: ga
 product: "Content Studio"
 productLayer: template
 status: published

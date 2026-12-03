@@ -4,7 +4,7 @@ title: "Settings Portal"
 description: "Portal de configuración con cuenta, notificaciones y zona de peligro."
 keywords: [settings-portal, plantilla, inicio, solid, configuracion]
 locale: es
-maturity: beta
+maturity: ga
 product: "Settings Portal"
 productLayer: template
 status: published

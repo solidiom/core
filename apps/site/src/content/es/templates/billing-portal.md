@@ -4,7 +4,7 @@ title: "Billing Portal"
 description: "Portal de facturación con suscripciones, pagos y facturas."
 keywords: [billing-portal, plantilla, inicio, solid, facturacion]
 locale: es
-maturity: beta
+maturity: ga
 product: "Billing Portal"
 productLayer: template
 status: published

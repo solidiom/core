@@ -5,6 +5,7 @@ doc_type: index
 audience: "Solidiom contributors and maintainers"
 tags: [documentation, navigation, toc]
 lifecycle: current
+maturity: ga
 authority: documentation table of contents
 volatility: medium
 ---
@@ -92,7 +93,7 @@ Binding schemas, rules, and policies.
 - [`contracts/block-catalog-manifest.md`](contracts/block-catalog-manifest.md) — Block Catalog Manifest: names, outcomes, required states, component dependencies, and data boundaries for all 36 block slots. (Machine-readable companion: [`contracts/block-catalog-manifest.json`](contracts/block-catalog-manifest.json).)
 - [`contracts/posthog-event-schema.md`](contracts/posthog-event-schema.md) — PostHog Event Schema — Privacy Allowlist: the governed analytics event allowlist (GOV-004).
 - [`contracts/translation-policy.md`](contracts/translation-policy.md) — Website Translation Lifecycle Policy: the i18n/translation lifecycle for website content.
-- [`contracts/beta-coverage-matrix.md`](contracts/beta-coverage-matrix.md) — Beta Coverage Matrix: what "beta" means — included, excluded, and the path to GA; source of truth for maturity labels.
+- [`contracts/beta-coverage-matrix.md`](contracts/beta-coverage-matrix.md) — Beta Coverage Matrix (historical): the beta-era definition of "beta" and the path to GA; kept for provenance of the maturity vocabulary. The live source of truth for maturity labels is now `apps/site/src/lib/maturity.ts` (all areas `stable` at v1.0.0) plus per-doc `maturity` frontmatter.
 
 Machine-readable manifests in this directory:
 [`contracts/block-catalog-manifest.json`](contracts/block-catalog-manifest.json),
@@ -172,7 +173,7 @@ file in this directory (`accordion.md`, `alert.md`, `alert-dialog.md`, …,
 
 ## Release notes — `releases/`
 
-- [`1.0.0.md`](1.0.0.md) — Release v1.0.0 (Solid 2 stable GA, 2026-12-03): all packages moved to 1.0.0 on Solid 2 stable (`solid-js`/`@solidjs/web` 2.0.4, `@solidjs/vite-plugin` 3.0.1); Release Gate 321/0 incl. stable-v1 acceptance gate. 101/103 packages published to npm `latest`; `popover`/`time-input` pending npm 2FA approval (see record).
+- [`releases/1.0.0.md`](releases/1.0.0.md) — Release v1.0.0 (Solid 2 stable GA, 2026-12-03): all packages moved to 1.0.0 on Solid 2 stable (`solid-js`/`@solidjs/web` 2.0.4, `@solidjs/vite-plugin` 3.0.1); Release Gate 321/0 incl. stable-v1 acceptance gate. 101/103 packages published to npm `latest`; `popover`/`time-input` pending npm 2FA approval (see record).
 - [`0.7.0.md`](0.7.0.md) — Release 0.7.0: coordinated workspace-wide minor bump moving all 103 packages to 0.7.0; Solid 2 window to the rc.21 tier (peer floor rc.18); all 30 Router templates migrated to Router 2.x; compat-matrix tooling repairs.
 - [`releases/0.5.0.md`](releases/0.5.0.md) — Release 0.5.0: coordinated workspace-wide minor bump moving all 103 packages to 0.5.0; catalog grows to 86 primitives; axe scan extended to the full catalog; recipe contract widened to 60 token identities.
 - [`releases/ga-2026-08-07.md`](releases/ga-2026-08-07.md) — Solidiom GA Release Notes: full catalog, signed V3 registry, production CLI, cross-browser certification, and the live solidiom.org site.

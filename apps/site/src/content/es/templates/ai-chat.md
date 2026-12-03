@@ -4,7 +4,7 @@ title: "AI Chat"
 description: "Chat IA con interfaz conversacional, prompts y flujos de trabajo."
 keywords: [ai-chat, plantilla, inicio, solid, ia, chat]
 locale: es
-maturity: beta
+maturity: ga
 product: "AI Chat"
 productLayer: template
 status: published

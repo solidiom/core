@@ -4,7 +4,7 @@ title: Resizable Panels
 description: Styled resizable panels component — the recipe wrapper for the css, tailwind, unocss profile(s) using the resizable-panels primitive.
 keywords: [resizable, panels, panel, split, layout, resize, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Resizable Panels
 productLayer: component
 status: published
@@ -65,4 +65,4 @@ Resizable Panels se renderiza como HTML semántico durante el renderizado en ser
 
 ## Accesibilidad
 
-Resizable Panels delega la accesibilidad a `@solidiom/resizable-panels`. El primitivo proporciona controladores de redimensionamiento accesibles por teclado y estructura semántica de paneles. Consulta el [contrato de accesibilidad del primitivo Resizable Panels](/primitives/resizable-panels/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Resizable Panels delega la accesibilidad a `@solidiom/resizable-panels`. El primitivo proporciona controladores de redimensionamiento accesibles por teclado y estructura semántica de paneles. Consulta el [contrato de accesibilidad del primitivo Resizable Panels](/es/primitives/resizable-panels/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

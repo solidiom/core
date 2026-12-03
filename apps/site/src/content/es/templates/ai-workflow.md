@@ -4,7 +4,7 @@ title: "AI Workflow"
 description: "Automatización de flujos de trabajo IA con constructor de pipelines, registro de modelos y logs de ejecución."
 keywords: [ai-workflow, plantilla, inicio, solid, ia, pipelines, automatización]
 locale: es
-maturity: beta
+maturity: ga
 product: "AI Workflow"
 productLayer: template
 status: published

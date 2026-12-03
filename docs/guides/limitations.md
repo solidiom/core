@@ -5,6 +5,7 @@ doc_type: reference
 audience: "developers"
 tags: [limitations, CUT-005]
 lifecycle: current
+maturity: ga
 date: 2026-08-07
 ---
 
@@ -30,16 +31,16 @@ Solidiom is built on the Solid 2 stable line (`solid-js` / `@solidjs/web` 2.0.4)
 
 ## API Stability
 
-**Severity:** Medium
-**Target:** Phase 4 (v1.0 stable)
+**Severity:** Low
+**Status:** Resolved at v1.0.0
 
-Solidiom GA does not provide semantic versioning guarantees. The public API may change between releases until v1.0 stable is reached in Phase 4.
+Solidiom honors semantic versioning from v1.0.0: `MAJOR` bumps carry breaking public-API changes, `MINOR` bumps add capability additively, `PATCH` bumps are fixes only. The public API surface is everything exported from a package's entry points plus the JSON files in `registry/`.
 
-- No semver guarantees for the 0.x track
-- Breaking changes will be documented in changelogs but are not blocked by version policy
-- Internal APIs (not exported) may change without notice
+- Internal APIs (not exported) may change without notice — they are not public API
+- The recipe contract carries its own compatibility token (`CONTRACT_VERSION`), bumped independently of package versions (`pnpm contract:bump`, history via `pnpm contract:history`)
+- Every breaking change ships with a changelog migration entry; a codemod accompanies it where one is feasible
 
-**Mitigation:** Pin exact versions in production. Subscribe to the changelog feed. Review changelog before each update.
+**Mitigation:** Semver ranges (`^1.0.0`) are safe for upgrades; review the changelog on major boundaries.
 
 ## Browser Support
 

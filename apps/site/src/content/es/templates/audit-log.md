@@ -4,7 +4,7 @@ title: "Audit Log"
 description: "Visor de log de auditoría con flujo de eventos, filtros y exportación."
 keywords: [audit-log, plantilla, inicio, solid, auditoría, cumplimiento, enterprise]
 locale: es
-maturity: beta
+maturity: ga
 product: "Audit Log"
 productLayer: template
 status: published

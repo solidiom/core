@@ -4,7 +4,7 @@ title: Navigation Menu
 description: Styled navigation menu component — the recipe wrapper for the css, tailwind, unocss profile(s) using the navigation-menu primitive.
 keywords: [navigation-menu, nav, dropdown, menu, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Navigation Menu
 productLayer: component
 status: published

@@ -4,7 +4,7 @@ title: Date Picker
 description: Styled date picker component — the recipe wrapper for the css, tailwind, unocss profile(s) using the date-picker primitive.
 keywords: [date-picker, date, input, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Date Picker
 productLayer: component
 status: published
@@ -69,4 +69,4 @@ Date Picker se renderiza como HTML semántico durante el renderizado en servidor
 
 ## Accesibilidad
 
-Date Picker delega la accesibilidad a `@solidiom/date-picker`. Consulta el [contrato de accesibilidad del primitivo Date Picker](/primitives/date-picker/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Date Picker delega la accesibilidad a `@solidiom/date-picker`. Consulta el [contrato de accesibilidad del primitivo Date Picker](/es/primitives/date-picker/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

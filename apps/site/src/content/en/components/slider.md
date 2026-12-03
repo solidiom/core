@@ -4,7 +4,7 @@ title: Slider
 description: Styled slider component — the recipe wrapper for the css, tailwind, unocss profile(s) using the slider primitive.
 keywords: [slider, range, input, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Slider
 productLayer: component
 status: published

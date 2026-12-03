@@ -4,7 +4,7 @@ title: Accordion
 description: Styled accordion component — the recipe wrapper for the css, tailwind, unocss profile(s) using the accordion primitive.
 keywords: [accordion, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Accordion
 productLayer: component
 status: published

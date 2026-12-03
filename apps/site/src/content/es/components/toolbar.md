@@ -4,7 +4,7 @@ title: Toolbar
 description: Styled toolbar component — the recipe wrapper for the css, tailwind, unocss profile(s) using the toolbar primitive.
 keywords: [toolbar, tools, actions, group, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Toolbar
 productLayer: component
 status: published
@@ -67,4 +67,4 @@ Toolbar se renderiza como HTML semántico durante el renderizado en servidor. La
 
 ## Accesibilidad
 
-Toolbar delega la accesibilidad a `@solidiom/toolbar`. El primitivo implementa el patrón WAI-ARIA toolbar con navegación por teclado roving tabindex. Consulta el [contrato de accesibilidad del primitivo Toolbar](/primitives/toolbar/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Toolbar delega la accesibilidad a `@solidiom/toolbar`. El primitivo implementa el patrón WAI-ARIA toolbar con navegación por teclado roving tabindex. Consulta el [contrato de accesibilidad del primitivo Toolbar](/es/primitives/toolbar/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

@@ -4,7 +4,7 @@ title: Badge
 description: Styled badge component — the recipe wrapper for the css, tailwind, unocss profile(s) using the badge primitive.
 keywords: [badge, component, css, tailwind, unocss]
 locale: en
-maturity: beta
+maturity: ga
 product: Badge
 productLayer: component
 status: published

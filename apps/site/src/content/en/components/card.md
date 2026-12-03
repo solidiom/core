@@ -4,7 +4,7 @@ title: Card
 description: Container component with header, title, description, content, and footer areas.
 keywords: [card, container, layout, header, footer, content]
 locale: en
-maturity: beta
+maturity: ga
 product: Card
 productLayer: component
 status: published

@@ -18,6 +18,7 @@
 import {
   check,
   summarize,
+  run,
   runTests,
   runTypecheck,
   runBuild,
@@ -349,6 +350,14 @@ console.log("\n§14 Solid stable window and compiler metadata:")
     'scaffold-primitive.ts must emit "catalog:" for both Solid peers — a hardcoded ">=2.0.0-beta" makes every newly scaffolded primitive mint a prerelease peer',
   )
 }
+
+// ─── 25. Documentation link + metadata gate ───────────────────────────────
+console.log("\n§25 Documentation links:")
+check(
+  "docs links + metadata contract",
+  run("pnpm run docs:contract").ok,
+  "Run `pnpm run docs:links` for the full link + contract report",
+)
 
 // ─── Summary ────────────────────────────────────────────────────────────
 summarize("Structural Gate")

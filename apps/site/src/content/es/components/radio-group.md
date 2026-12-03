@@ -4,7 +4,7 @@ title: Radio Group
 description: Styled radio group component — the recipe wrapper for the css, tailwind, unocss profile(s) using the radio-group primitive.
 keywords: [radio, group, selection, single, component, css, tailwind, unocss]
 locale: es
-maturity: beta
+maturity: ga
 product: Radio Group
 productLayer: component
 status: published
@@ -69,4 +69,4 @@ Radio Group se renderiza como HTML semántico durante el renderizado en servidor
 
 ## Accesibilidad
 
-Radio Group delega la accesibilidad a `@solidiom/radio-group`. El primitivo implementa el patrón WAI-ARIA radiogroup con navegación por teclado roving tabindex donde las teclas de flecha mueven el foco y seleccionan. Consulta el [contrato de accesibilidad del primitivo Radio Group](/primitives/radio-group/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.
+Radio Group delega la accesibilidad a `@solidiom/radio-group`. El primitivo implementa el patrón WAI-ARIA radiogroup con navegación por teclado roving tabindex donde las teclas de flecha mueven el foco y seleccionan. Consulta el [contrato de accesibilidad del primitivo Radio Group](/es/primitives/radio-group/accessibility/) para el contrato completo de teclado, foco y ARIA. El envoltorio de receta no introduce nuevas semánticas ni interactúa con el árbol de accesibilidad más allá del estilo.

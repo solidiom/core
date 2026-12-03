@@ -56,6 +56,10 @@ run = "pnpm --filter @solidiom/site run i18n:validate"
 description = "Check documentation links on both doc surfaces (repo docs + published site routes)"
 run = "pnpm run docs:links"
 
+[tasks."docs:contract"]
+description = "Check only the doc metadata contract (fast pre-commit check)"
+run = "pnpm run docs:contract"
+
 [tasks."dev:site"]
 description = "Start the site development server"
 run = "pnpm --filter @solidiom/site run dev --host 0.0.0.0"

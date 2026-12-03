@@ -4,7 +4,7 @@ title: "Enterprise Settings"
 description: "Enterprise settings with organization config, security, and integrations."
 keywords: [enterprise-settings, template, starter, solid, settings, enterprise, sso]
 locale: en
-maturity: beta
+maturity: ga
 product: "Enterprise Settings"
 productLayer: template
 status: published

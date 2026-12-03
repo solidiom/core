@@ -4,7 +4,7 @@ title: "Data Governance"
 description: "Gobernanza de datos con catálogo, linaje y políticas de clasificación."
 keywords: [data-governance, plantilla, inicio, solid, datos, catálogo, linaje, enterprise]
 locale: es
-maturity: beta
+maturity: ga
 product: "Data Governance"
 productLayer: template
 status: published
