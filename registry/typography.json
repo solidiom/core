@@ -1,6 +1,6 @@
 {
   "name": "typography",
-  "version": "0.7.0",
+  "version": "1.0.0",
   "package": "@solidiom/typography",
   "capabilities": [],
   "dependencies": [

@@ -1,5 +1,20 @@
 # @solidiom/adapter-carousel-embla
 
+## 1.0.0
+
+### Major Changes
+
+- [#26](https://github.com/solidiom/core/pull/26) [`38a2b53`](https://github.com/solidiom/core/commit/38a2b536a1be96757149e4307576c88af3383683) Thanks [@devx](https://github.com/devx)! - First stable release (v1.0.0). These packages ride the coordinated Solid 2 stable
+  transition alongside the primitives and recipes, so they join the workspace-wide
+  1.0.0 baseline.
+
+  - `@solidiom/cli` — resolves `solid-js`/`@solidjs/web` peers to stable `2.0.4` and
+    materializes Solid 2 templates.
+  - `@solidiom/vite-plugin` — Solid 2 stable compiler chain (`@solidjs/vite-plugin`).
+  - Adapters (`carousel-embla`, `date-internationalized`, `positioning-floating-ui`,
+    `positioning-minimal`, `table-tanstack`, `virtualization-tanstack`) — Solid 2 native.
+  - `@solidiom/themes`, `@solidiom/unocss-preset` — stable token/styling line.
+
 ## 0.7.0
 
 ### Minor Changes

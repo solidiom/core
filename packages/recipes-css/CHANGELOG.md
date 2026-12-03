@@ -1,5 +1,66 @@
 # @solidiom/recipes-css
 
+## 1.0.0
+
+### Major Changes
+
+- [#23](https://github.com/solidiom/core/pull/23) [`2d6c172`](https://github.com/solidiom/core/commit/2d6c1728974522ca614b470a4da92288271051d4) Thanks [@devx](https://github.com/devx)! - Solid 2 is stable. The runtime pair (`solid-js`, `@solidjs/web`) and the JSX
+  plugin (`@solidjs/vite-plugin`) move to stable pins in the pnpm catalog, and
+  every package's Solid peer now resolves to `solid-js`/`@solidjs/web` **2.0.4**
+  instead of a `2.0.0-rc.x` prerelease.
+
+  Published `peerDependencies` text changes because the peers are `catalog:` and
+  the catalog is now an exact stable pin: the substituted peer is `2.0.4`, not a
+  range. The prerelease `babel-preset-solid` dependency is retired (no stable 2.x
+  exists); the compiler is pulled transitively by `@solidjs/vite-plugin` and is
+  never pinned or overridden directly. Support window: `2.0.0` / `2.0.2` / `2.0.4`
+  (`peerRange ^2.0.0`), tested in nightly CI.
+
+  Mostly behavior-preserving: the prerelease-to-stable pin move is not an API change.
+  One fix rides along: `@solidiom/message-scroller` no longer attaches its scroll
+  anchor from a JSX `ref` callback — Solid 2 stable throws
+  `[CLEANUP_IN_FORBIDDEN_SCOPE]` for `onCleanup` registered there, so `MessageScroller.Root`
+  crashed on mount. Attachment now happens in a `createEffect` (owner scope). This was
+  the single behavior change the stable runtime surfaced across the primitive surface.
+  `@solidiom/astrojs-solid-next` carries its own changeset (compiler dep rename + peer narrowing).
+
+### Patch Changes
+
+- Updated dependencies [[`2d6c172`](https://github.com/solidiom/core/commit/2d6c1728974522ca614b470a4da92288271051d4)]:
+  - @solidiom/accordion@1.0.0
+  - @solidiom/alert@1.0.0
+  - @solidiom/avatar@1.0.0
+  - @solidiom/badge@1.0.0
+  - @solidiom/breadcrumb@1.0.0
+  - @solidiom/button@1.0.0
+  - @solidiom/card@1.0.0
+  - @solidiom/checkbox@1.0.0
+  - @solidiom/combobox@1.0.0
+  - @solidiom/command-palette@1.0.0
+  - @solidiom/data-table@1.0.0
+  - @solidiom/dialog@1.0.0
+  - @solidiom/field@1.0.0
+  - @solidiom/input@1.0.0
+  - @solidiom/kbd@1.0.0
+  - @solidiom/menu@1.0.0
+  - @solidiom/meter@1.0.0
+  - @solidiom/navigation-menu@1.0.0
+  - @solidiom/pagination@1.0.0
+  - @solidiom/popover@1.0.0
+  - @solidiom/progress@1.0.0
+  - @solidiom/radio-group@1.0.0
+  - @solidiom/resizable-panels@1.0.0
+  - @solidiom/runtime@1.0.0
+  - @solidiom/scroll-area@1.0.0
+  - @solidiom/select@1.0.0
+  - @solidiom/sheet@1.0.0
+  - @solidiom/spinner@1.0.0
+  - @solidiom/switch@1.0.0
+  - @solidiom/tabs@1.0.0
+  - @solidiom/toast@1.0.0
+  - @solidiom/toolbar@1.0.0
+  - @solidiom/tooltip@1.0.0
+
 ## 0.7.0
 
 ### Minor Changes
