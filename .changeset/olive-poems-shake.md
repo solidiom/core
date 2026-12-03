@@ -1,5 +1,5 @@
 ---
-"@solidiom/astrojs-solid-next": minor
+"@solidiom/astrojs-solid-next": major
 ---
 
 Build the Solid 2 renderer with `@solidjs/vite-plugin@^3.0.1` instead of the `vite-plugin-solid@3.0.0-next.27` prerelease shim. The stable Solid 2 line renamed the plugin, and the old package has no stable 3.x release (`latest` is 2.1.17, the Solid 1 line), so nothing on the stable toolchain can satisfy it.
