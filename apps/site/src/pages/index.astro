@@ -3,7 +3,7 @@
  * Homepage — redesigned landing page.
  *
  * Showcases Solidiom's value proposition with a dark hero, feature pills,
- * a starting-layer chooser, trust logos, and ownership-focused messaging.
+ * a starting-layer chooser, a supporters section, and ownership-focused messaging.
  */
 import BaseLayout from "../layouts/BaseLayout.astro"
 import type { Locale } from "../lib/locale"
@@ -299,18 +299,12 @@ const locale: Locale = resolveLocale(Astro.url.pathname)
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════════════
-         TRUSTED BY DEVELOPERS
+         SUPPORTERS
          ═══════════════════════════════════════════════════════════════════ -->
-    <section class="trust">
-      <p class="trust__label">Trusted by developers</p>
-      <p class="trust__sublabel">Loved by the Solid community.</p>
-      <div class="trust__logos">
-        <span class="trust__logo">Startree</span>
-        <span class="trust__logo">vinxi</span>
-        <span class="trust__logo">solidstart</span>
-        <span class="trust__logo">TanStack</span>
-        <span class="trust__logo">effect</span>
-        <span class="trust__logo">deedle</span>
+    <section class="supporters">
+      <p class="supporters__label">Thank you to our supporters</p>
+      <div class="supporters__logos">
+        <a href="https://erebine.ai/" class="supporters__logo" rel="noopener">Erebine</a>
       </div>
     </section>
 

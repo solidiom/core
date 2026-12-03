@@ -381,8 +381,8 @@
   text-decoration: underline;
 }
 
-/* ─── TRUST ─── */
-.trust {
+/* ─── SUPPORTERS ─── */
+.supporters {
   max-width: 72rem;
   margin: 0 auto;
   padding: 3rem 1.5rem;
@@ -390,21 +390,15 @@
   border-top: 1px solid var(--sol-border-muted);
 }
 
-.trust__label {
-  margin: 0 0 0.25rem;
+.supporters__label {
+  margin: 0 0 2rem;
   font-family: var(--font-display);
   font-size: 1.25rem;
   font-weight: 700;
   color: var(--sol-foreground);
 }
 
-.trust__sublabel {
-  margin: 0 0 2rem;
-  font-size: 0.875rem;
-  color: var(--sol-foreground-muted);
-}
-
-.trust__logos {
+.supporters__logos {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -412,17 +406,19 @@
   gap: 2rem 3rem;
 }
 
-.trust__logo {
+.supporters__logo {
   font-family: var(--font-body);
   font-size: 1rem;
   font-weight: 600;
   color: var(--sol-foreground-muted);
+  text-decoration: none;
   opacity: 0.85;
   transition: opacity 0.15s ease;
 }
 
-.trust__logo:hover {
+.supporters__logo:hover {
   opacity: 1;
+  text-decoration: underline;
 }
 
 /* ─── OWNERSHIP ─── */
@@ -532,7 +528,7 @@
     text-align: left;
   }
 
-  .trust__logos {
+  .supporters__logos {
     gap: 1.5rem 2rem;
   }
 }
