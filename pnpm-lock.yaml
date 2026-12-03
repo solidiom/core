@@ -83,6 +83,9 @@ importers:
       expect-type:
         specifier: ^1.4.0
         version: 1.4.0
+      github-slugger:
+        specifier: 2.0.0
+        version: 2.0.0
       jsdom:
         specifier: ^30.1.1
         version: 30.1.3
