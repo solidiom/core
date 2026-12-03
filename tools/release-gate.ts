@@ -39,7 +39,6 @@
  * Or:      pnpm exec tsx tools/release-gate.ts
  */
 
-import { readdirSync } from "node:fs"
 import { join } from "node:path"
 import {
   check,
@@ -54,6 +53,7 @@ import {
   initializeGateDiagnostics,
   ROOT,
 } from "./gate-helpers"
+import { auditV1Acceptance, type V1GateFailure } from "./v1-acceptance-gate"
 
 initializeGateDiagnostics()
 console.log("Release Gate (gate:full)\n")
@@ -656,6 +656,50 @@ check(
   acResult.timedOut
     ? "acceptance-criteria.ts timed out"
     : "All automated §23 acceptance criteria must pass — run: pnpm exec tsx tools/acceptance-criteria.ts",
+)
+
+// ─── §18 Stable v1 acceptance gate (Task 70) ────────────────────────────
+// The durable checks that promote Solidiom from 0.x beta to a 1.0.0 GA line.
+// These are the v1-specific assertions the plan (docs/plans/ga-plan.md, Task 70)
+// names — no prerelease deps, full docs, AT audit — evaluated against the
+// authoritative registry metadata (registry/index.json), which already tracks
+// per-primitive status / documentationStatus / hasAccessibilityEvidence. The
+// gate asserts the *maintained invariant*: a primitive shipped as `stable` must
+// carry complete docs and a passing AT record. Primitives still marked
+// `experimental` are legitimately not yet GA-ready and are excluded.
+console.log("\n§18 Stable v1 acceptance gate (Task 70):")
+// All logic lives in tools/v1-acceptance-gate.ts (unit-tested); here we surface
+// each failure family as a distinct gate check so the report stays actionable.
+const v1Report = auditV1Acceptance(ROOT)
+const v1ByCategory = (category: V1GateFailure["category"]): V1GateFailure[] =>
+  v1Report.failures.filter((failure) => failure.category === category)
+const detail = (failures: V1GateFailure[]): string | undefined =>
+  failures.length ? failures.map((f) => `${f.subject}: ${f.message}`).join("; ") : undefined
+const registrySubjects = v1Report.failures.filter((f) => f.subject === "registry").length
+check(
+  "registry/index.json is present with a non-empty primitives array",
+  registrySubjects === 0,
+  detail(v1Report.failures.filter((f) => f.subject === "registry")),
+)
+check(
+  "no prerelease runtime deps outside the documented exceptions",
+  v1ByCategory("prerelease-deps").length === 0,
+  detail(v1ByCategory("prerelease-deps")),
+)
+check(
+  "Solid toolchain pins are all stable (no beta/rc/next in catalog/overrides)",
+  v1ByCategory("solid-pins").length === 0,
+  detail(v1ByCategory("solid-pins")),
+)
+check(
+  "every stable primitive declares documentationStatus=complete with docs on disk",
+  v1ByCategory("docs").filter((f) => f.subject !== "registry").length === 0,
+  detail(v1ByCategory("docs").filter((f) => f.subject !== "registry")),
+)
+check(
+  "every stable primitive has a passing AT verification record",
+  v1ByCategory("at-audit").length === 0,
+  detail(v1ByCategory("at-audit")),
 )
 
 // ─── Summary ────────────────────────────────────────────────────────────
