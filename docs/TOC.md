@@ -172,6 +172,7 @@ file in this directory (`accordion.md`, `alert.md`, `alert-dialog.md`, …,
 
 ## Release notes — `releases/`
 
+- [`1.0.0.md`](1.0.0.md) — Release v1.0.0 (Solid 2 stable GA, 2026-12-03): all packages moved to 1.0.0 on Solid 2 stable (`solid-js`/`@solidjs/web` 2.0.4, `@solidjs/vite-plugin` 3.0.1); Release Gate 321/0 incl. stable-v1 acceptance gate. 101/103 packages published to npm `latest`; `popover`/`time-input` pending npm 2FA approval (see record).
 - [`0.7.0.md`](0.7.0.md) — Release 0.7.0: coordinated workspace-wide minor bump moving all 103 packages to 0.7.0; Solid 2 window to the rc.21 tier (peer floor rc.18); all 30 Router templates migrated to Router 2.x; compat-matrix tooling repairs.
 - [`releases/0.5.0.md`](releases/0.5.0.md) — Release 0.5.0: coordinated workspace-wide minor bump moving all 103 packages to 0.5.0; catalog grows to 86 primitives; axe scan extended to the full catalog; recipe contract widened to 60 token identities.
 - [`releases/ga-2026-08-07.md`](releases/ga-2026-08-07.md) — Solidiom GA Release Notes: full catalog, signed V3 registry, production CLI, cross-browser certification, and the live solidiom.org site.

@@ -1,6 +1,6 @@
 {
   "name": "message-scroller",
-  "version": "0.7.0",
+  "version": "1.0.0",
   "package": "@solidiom/message-scroller",
   "capabilities": [],
   "dependencies": [
@@ -64,9 +64,9 @@
   },
   "integrity": {
     "algorithm": "sha256",
-    "filesHash": "4929f4dbc50218d46fca371a3aa12272cc954b1f8d17e0075ec14db93c240051",
+    "filesHash": "e0d41536af6ad56734d62c8665e0e9143f40013f7fbef3011dc3a2fe2a4d9ade",
     "fileDigests": {
-      "src/index.tsx": "3473e3109f26a5104f09282184ba5c8482b4f1f7d8244c542cc6130baf1377c0"
+      "src/index.tsx": "104d3199fdaebfd98a288980856971e0bb383fc430a7bad39f195dea7cb6c57d"
     }
   },
   "provenance": {

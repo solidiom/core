@@ -1,5 +1,120 @@
 # @solidiom/primitives
 
+## 1.0.0
+
+### Major Changes
+
+- [#23](https://github.com/solidiom/core/pull/23) [`2d6c172`](https://github.com/solidiom/core/commit/2d6c1728974522ca614b470a4da92288271051d4) Thanks [@devx](https://github.com/devx)! - Solid 2 is stable. The runtime pair (`solid-js`, `@solidjs/web`) and the JSX
+  plugin (`@solidjs/vite-plugin`) move to stable pins in the pnpm catalog, and
+  every package's Solid peer now resolves to `solid-js`/`@solidjs/web` **2.0.4**
+  instead of a `2.0.0-rc.x` prerelease.
+
+  Published `peerDependencies` text changes because the peers are `catalog:` and
+  the catalog is now an exact stable pin: the substituted peer is `2.0.4`, not a
+  range. The prerelease `babel-preset-solid` dependency is retired (no stable 2.x
+  exists); the compiler is pulled transitively by `@solidjs/vite-plugin` and is
+  never pinned or overridden directly. Support window: `2.0.0` / `2.0.2` / `2.0.4`
+  (`peerRange ^2.0.0`), tested in nightly CI.
+
+  Mostly behavior-preserving: the prerelease-to-stable pin move is not an API change.
+  One fix rides along: `@solidiom/message-scroller` no longer attaches its scroll
+  anchor from a JSX `ref` callback — Solid 2 stable throws
+  `[CLEANUP_IN_FORBIDDEN_SCOPE]` for `onCleanup` registered there, so `MessageScroller.Root`
+  crashed on mount. Attachment now happens in a `createEffect` (owner scope). This was
+  the single behavior change the stable runtime surfaced across the primitive surface.
+  `@solidiom/astrojs-solid-next` carries its own changeset (compiler dep rename + peer narrowing).
+
+### Patch Changes
+
+- Updated dependencies [[`2d6c172`](https://github.com/solidiom/core/commit/2d6c1728974522ca614b470a4da92288271051d4)]:
+  - @solidiom/accordion@1.0.0
+  - @solidiom/alert-dialog@1.0.0
+  - @solidiom/alert@1.0.0
+  - @solidiom/app-shell@1.0.0
+  - @solidiom/aspect-ratio@1.0.0
+  - @solidiom/attachment@1.0.0
+  - @solidiom/avatar-group@1.0.0
+  - @solidiom/avatar@1.0.0
+  - @solidiom/badge@1.0.0
+  - @solidiom/banner@1.0.0
+  - @solidiom/breadcrumb@1.0.0
+  - @solidiom/button@1.0.0
+  - @solidiom/calendar@1.0.0
+  - @solidiom/card@1.0.0
+  - @solidiom/carousel@1.0.0
+  - @solidiom/chart@1.0.0
+  - @solidiom/chat-composer@1.0.0
+  - @solidiom/chat-layout@1.0.0
+  - @solidiom/chat-message-metadata@1.0.0
+  - @solidiom/chat-message@1.0.0
+  - @solidiom/chat-system-message@1.0.0
+  - @solidiom/chat-tool-calls@1.0.0
+  - @solidiom/checkbox@1.0.0
+  - @solidiom/code-block@1.0.0
+  - @solidiom/collapsible@1.0.0
+  - @solidiom/combobox@1.0.0
+  - @solidiom/command-palette@1.0.0
+  - @solidiom/context-menu@1.0.0
+  - @solidiom/data-table@1.0.0
+  - @solidiom/date-picker@1.0.0
+  - @solidiom/date-range-input@1.0.0
+  - @solidiom/dialog@1.0.0
+  - @solidiom/direction@1.0.0
+  - @solidiom/drawer@1.0.0
+  - @solidiom/empty-state@1.0.0
+  - @solidiom/field@1.0.0
+  - @solidiom/file-input@1.0.0
+  - @solidiom/grid@1.0.0
+  - @solidiom/hover-card@1.0.0
+  - @solidiom/input-group@1.0.0
+  - @solidiom/input-otp@1.0.0
+  - @solidiom/input@1.0.0
+  - @solidiom/kbd@1.0.0
+  - @solidiom/label@1.0.0
+  - @solidiom/lightbox@1.0.0
+  - @solidiom/link@1.0.0
+  - @solidiom/listbox@1.0.0
+  - @solidiom/mega-menu@1.0.0
+  - @solidiom/menu@1.0.0
+  - @solidiom/menubar@1.0.0
+  - @solidiom/message-scroller@1.0.0
+  - @solidiom/meter@1.0.0
+  - @solidiom/multi-selector@1.0.0
+  - @solidiom/navigation-menu@1.0.0
+  - @solidiom/number-input@1.0.0
+  - @solidiom/pagination@1.0.0
+  - @solidiom/popover@1.0.0
+  - @solidiom/progress@1.0.0
+  - @solidiom/questionnaire@1.0.0
+  - @solidiom/radio-group@1.0.0
+  - @solidiom/resizable-panels@1.0.0
+  - @solidiom/scroll-area@1.0.0
+  - @solidiom/segmented-control@1.0.0
+  - @solidiom/select@1.0.0
+  - @solidiom/separator@1.0.0
+  - @solidiom/sheet@1.0.0
+  - @solidiom/sidebar@1.0.0
+  - @solidiom/skeleton@1.0.0
+  - @solidiom/slider@1.0.0
+  - @solidiom/spinner@1.0.0
+  - @solidiom/stack@1.0.0
+  - @solidiom/status-dot@1.0.0
+  - @solidiom/switch@1.0.0
+  - @solidiom/table@1.0.0
+  - @solidiom/tabs@1.0.0
+  - @solidiom/textarea@1.0.0
+  - @solidiom/time-input@1.0.0
+  - @solidiom/toast@1.0.0
+  - @solidiom/toggle-group@1.0.0
+  - @solidiom/toggle@1.0.0
+  - @solidiom/tokenizer@1.0.0
+  - @solidiom/toolbar@1.0.0
+  - @solidiom/tooltip@1.0.0
+  - @solidiom/tree@1.0.0
+  - @solidiom/typography@1.0.0
+  - @solidiom/virtual-list@1.0.0
+  - @solidiom/visually-hidden@1.0.0
+
 ## 0.7.0
 
 ### Minor Changes
